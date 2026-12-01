@@ -7,7 +7,7 @@ from collections import defaultdict
 import pandas as pd
 from rapidfuzz import fuzz, process
 from rapidfuzz.distance import OSA
-from . import config
+from . import config, scope
 
 sys.path.insert(0, str(config.ROOT / "scripts"))
 from drug_linker import SUBST, normalize as ar_normalize, skeleton as ar_skeleton, strip_prefix_ar, AR_RANGE  # noqa: E402
@@ -23,6 +23,9 @@ def _scope_rx():
     out = {}
     for sid, (names, _) in SUBST.items():
         pats = {norm(n) for n in names} | set(EXTRA_SCOPE.get(sid, []))
+        out[sid] = re.compile(r"(?<![A-Z])(" + "|".join(re.escape(p) for p in pats if p) + r")")
+    for sid, m in scope.extra().items():          # molécules ajoutées (notices BDPM)
+        pats = {norm(n) for n in m["names"]}
         out[sid] = re.compile(r"(?<![A-Z])(" + "|".join(re.escape(p) for p in pats if p) + r")")
     return out
 

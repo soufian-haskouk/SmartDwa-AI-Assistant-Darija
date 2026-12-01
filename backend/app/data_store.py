@@ -1,6 +1,6 @@
 """تحميل الجداول مرة واحدة عند التشغيل (الأداء) مع إمكانية إعادة التحميل بعد تحديث البيانات."""
 import pandas as pd
-from . import config
+from . import config, scope
 from .catalog import Catalog
 
 class DataStore:
@@ -12,6 +12,10 @@ class DataStore:
         self.master = pd.read_csv(P / "drug_master.csv", encoding="utf-8-sig")
         self.pairs = pd.read_csv(P / "interaction_pairs.csv", encoding="utf-8-sig")
         self.pairs_idx = {r.pair: r for r in self.pairs.itertuples(index=False)}
+        extra = P / "interaction_pairs_extra.csv"        # paires des 80 molécules ajoutées (lecture IA non validée) ; la table d'origine (29 paires) prime
+        self.pairs_extra = pd.read_csv(extra, encoding="utf-8-sig") if extra.exists() else pd.DataFrame()
+        for r in self.pairs_extra.itertuples(index=False):
+            self.pairs_idx.setdefault(r.pair, r)
         ammps = P / "ammps_clean.csv"
         self.ammps = pd.read_csv(ammps) if ammps.exists() else pd.DataFrame()
         cw = P / "common_words.txt"
@@ -39,4 +43,6 @@ class DataStore:
 
     def display_name(self, substance_id: str) -> str:
         r = self.master[self.master.substance_id == substance_id]
-        return str(r.iloc[0]["name"]) if len(r) else substance_id.title()
+        if len(r): return str(r.iloc[0]["name"])
+        e = scope.extra().get(substance_id)
+        return e["display"] if e else substance_id.title()

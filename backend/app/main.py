@@ -25,7 +25,7 @@ class Msg(BaseModel):
 def health():
     s = state["store"]
     return dict(status="ok", rag_chunks=len(rag.get().chunks) if rag.is_ready() else 0, drugs_master=len(s.master), ammps_rows=len(s.ammps), catalog_brands=len(s.catalog.brand_idx) if s.catalog else 0,
-                interaction_pairs=len(s.pairs), rag_ready=rag.is_ready(),
+                interaction_pairs=len(s.pairs), interaction_pairs_extra=len(s.pairs_extra), rag_ready=rag.is_ready(),
                 intent_model_ready=state["orch"].intent.ready, intent_model_error=state["orch"].intent.error,
                 intent_backend=config.INTENT_BACKEND, intent_remote_error=state["orch"].intent.remote_error)
 

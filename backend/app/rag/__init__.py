@@ -2,7 +2,7 @@
 retrieve_for(text, own_ids) -> passages (list[dict]) ؛ pair_passages(a, b) -> مقتطف من §4.5 لـ a يذكر b."""
 import os
 from pathlib import Path
-from .. import config
+from .. import config, scope
 from . import lexicon
 from .retriever import Retriever
 
@@ -18,6 +18,8 @@ def _terms():
         spec = importlib.util.spec_from_file_location("ers", config.ROOT / "scripts" / "extract_rcp_sections.py")
         m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
         _TERMS = {k: " ".join(t for t, _ in v) for k, v in m.TERMS.items()}
+        for k, e in scope.extra().items():                       # molécules ajoutées : noms + termes de classe
+            _TERMS[k] = " ".join(t for t, _ in e["terms"])
     return _TERMS
 
 def is_ready() -> bool:
@@ -38,7 +40,7 @@ def reset():
 
 def _pack(h):
     return dict(source=h["source"], section=h["section"], category=h["category"], product=h["product"],
-                substance_id=h["substance_id"], text=h["text"], score=h["score"])
+                substance_id=h["substance_id"], text=h["text"], score=h["score"], doc=h.get("doc", "rcp"))
 
 def retrieve(query: str, substance_ids: list[str], k: int = 2, intent: str | None = None) -> list[dict]:
     """سؤال حول دواء واحد، أو عدة أدوية: لكل دواء A نبحث في §4.5 عن مقطع يذكر الأدوية الأخرى."""

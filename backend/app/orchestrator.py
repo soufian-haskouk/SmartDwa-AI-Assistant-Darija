@@ -133,16 +133,24 @@ class Orchestrator:
 
         chunks = [] if (intent in ("price", "alternative", "side_effects") and len(ids) == 1) else rag.retrieve(text, ids, intent=intent)
         if res["route"] == "contraindication" and not chunks:
-            parts.append("ما لقيتش مقطع واضح فنشرة RCP لهاد السؤال. سول الصيدلي.")
+            parts.append("ما لقيتش مقطع واضح فنشرة الدوا لهاد السؤال. سول الصيدلي.")
         if chunks:
             res["rag_used"] = True
             res["passages"] = [dict(source=c["source"], product=c["product"], text=c["text"]) for c in chunks]
             facts += [c["text"] for c in chunks]
             res["sources"] += [c["source"] for c in chunks]
 
+        # مصدر الجواب: RCP (20 مادة الأصلية) أو نشرة BDPM الرسمية (المواد المضافة) : نسمّيه بصدق
+        docs = {c.get("doc", "rcp") for c in chunks}
+        src = "نشرة الدوا الرسمية (BDPM)" if docs == {"notice"} else ("نشرة RCP/BDPM" if len(docs) > 1 else "نشرة RCP")
+        if res["route"] == "interaction" and not res["interactions"] and chunks and len(ids) >= 2:
+            # لا خطر مسجَّل فالجدول المراجَع، ولكن النص الرسمي يذكر الدواء الآخر: لا نقول « ما كاينش تداخل »
+            parts = [(f"ما عنديش تقييم مراجَع لخطورة الجمع بين {' و '.join(names)}، ولكن النص الرسمي كيذكر هاد الأدوية مع بعض (شوف المقاطع تحت). ما تخلطهمش بلا ما تسول الصيدلي."
+                      if x.startswith("ما لقيتش تداخل مسجل") else x) for x in parts]
+        parts = [x.replace("نشرة RCP", src) for x in parts]
         template = " ".join(parts)
         if res["passages"]:
-            template += " (شوف المقاطع الحرفية من نشرة RCP الفرنسية تحت.)"
+            template += f" (شوف المقاطع الحرفية من {src} الفرنسية تحت.)"
         res["answer"] = llm.rewrite_in_darija(text, "\n".join(facts)) or template
         res["sources"] = list(dict.fromkeys(res["sources"]))
         return res

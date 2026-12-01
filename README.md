@@ -4,7 +4,7 @@ An intelligent medical guidance and pharmacy over-the-counter assistant tailored
 
 ---
 
-## ✨ Key Capabilities
+## ✨ Key Capabilitis
 
 * **Darija Medical & Pharmacy Guidance:** Designed to assist with Moroccan Darija queries around over-the-counter guidance, active substances, dosages, red-flag safety checks, and drug interactions (`interaction_pairs.csv`, `backend/app/safety/redflags.py`).
 * **AMMPS Catalog & Pricing:** Full normalization of AMMPS medication rows (9,755 rows) with search by brand name or active substance (`catalog.py`, `/catalog/search`) and Arabic alias mapping (`build_arabic_aliases.py`).

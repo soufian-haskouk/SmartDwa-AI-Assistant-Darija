@@ -1,0 +1,202 @@
+﻿key,dci,nb_produits,specialite,atc,form,reason,retenue
+PARACETAMOL,PARACETAMOL,112,"CLARADOL 500 mg, comprimé sécable",N02BE01,comprimé sécable,déjà couverte,False
+HYDROCHLOROTHIAZIDE,HYDROCHLOROTHIAZIDE,111,"ESIDREX 25 mg, comprimé sécable",C03AA03,comprimé sécable,,True
+AMLODIPINE,AMLODIPINE,108,"AMLODIPINE ALMUS 10 mg, gélule",C08CA01,gélule,déjà couverte,False
+AMOXICILLINE,AMOXICILLINE,95,"AMOXICILLINE ALMUS 1 g, comprimé dispersible",J01CA04,comprimé dispersible,déjà couverte,False
+VALSARTAN,VALSARTAN,84,"TAREG 40 mg, comprimé pelliculé sécable",C09CA03,comprimé pelliculé sécable,,True
+CIPROFLOXACINE,CIPROFLOXACINE,76,"CIFLOX 500 mg, comprimé pelliculé sécable",J01MA02,comprimé pelliculé sécable,,True
+LOSARTAN,LOSARTAN,66,"COZAAR 100 mg, comprimé pelliculé",C09CA01,comprimé pelliculé,,True
+DICLOFENAC,DICLOFENAC,53,"DICLOFENAC ARROW 50 mg, comprimé gastro-résistant",M01AB05,comprimé gastro-résistant,déjà couverte,False
+ROSUVASTATINE,ROSUVASTATINE,51,"CRESTOR 10 mg, comprimé pelliculé",,comprimé pelliculé,,True
+CARBOCYSTEINE,CARBOCYSTEINE,49,"CARBOCISTEINE BIOGARAN CONSEIL 2 % ENFANTS SANS SUCRE, solution buvable édulcorée à la saccharine sodique",R05CB03,solution buvable édulcorée à la saccharine sodique,,True
+ESCITALOPRAM,ESCITALOPRAM,48,"ESCITALOPRAM ALMUS 10 mg, comprimé pelliculé sécable",N06AB10,comprimé pelliculé sécable,,True
+METFORMINE,METFORMINE,45,"GLIMEZIT 1000 mg, comprimé effervescent",A10BA02,comprimé effervescent,déjà couverte,False
+RAMIPRIL,RAMIPRIL,42,"RAMIPRIL ALMUS 1,25 mg, comprimé",C09AA05,comprimé,,True
+IBUPROFENE,IBUPROFENE,41,"ADVIL 200 mg, comprimé enrobé",,comprimé enrobé,déjà couverte,False
+FLUCONAZOLE,FLUCONAZOLE,40,"BEAGYNE 150 mg, gélule",J02AC01,gélule,,True
+TIMOLOL,TIMOLOL,40,"TIMACOR 10 mg, comprimé sécable",C07DA06,comprimé sécable,,True
+OMEPRAZOLE,OMEPRAZOLE,38,"MOPRAL 10 mg, gélule gastro-résistante",A02BC01,gélule gastro-résistante,déjà couverte,False
+CEFTRIAXONE,CEFTRIAXONE,38,"CEFTRIAXONE ALMUS 1 g/3,5 mL, poudre et solvant pour solution injectable (IM)",J01DD04,poudre et solvant pour solution injectable (IM),usage hospitalier (injectable/perfusion),False
+AMOXICILLINE // ACIDE CLAVULANIQUE,AMOXICILLINE // ACIDE CLAVULANIQUE,38,"AMOXICILLINE ACIDE CLAVULANIQUE ALMUS 100 mg/12,5 mg par mL ENFANTS, poudre pour suspension buvable (rapport amoxicilline/acide clavulanique : 8/1)",J01CR02,poudre pour suspension buvable (rapport amoxicilline/acide clavulanique : 8/1),association (>=2 substances),False
+METRONIDAZOLE,METRONIDAZOLE,38,"FLAGYL 250 mg, comprimé pelliculé",J01XD01,comprimé pelliculé,,True
+OLANZAPINE,OLANZAPINE,36,"OLANZAPINE ACCORD 10 mg, comprimé enrobé",,comprimé enrobé,,True
+SIMVASTATINE,SIMVASTATINE,36,"SIMVASTATINE ALMUS 40 mg, comprimé pelliculé",C10AA01,comprimé pelliculé,,True
+SALBUTAMOL,SALBUTAMOL (SULFATE),35,"AIROMIR AUTOHALER 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé",R03AC02,suspension pour inhalation en flacon pressurisé,déjà couverte,False
+ACIDE ACETYLSALICYLIQUE,ACIDE ACETYLSALICYLIQUE,35,"ACIDE ACETYLSALICYLIQUE BIOGARAN 100 mg, comprimé gastro-résistant",B01AC06,comprimé gastro-résistant,déjà couverte,False
+QUETIAPINE,QUETIAPINE,32,"QUETIAPINE ACCORD LP 50 mg, comprimé à libération prolongée",N05AH04,comprimé à libération prolongée,,True
+INDAPAMIDE,INDAPAMIDE,32,"FLUDEX 1,5 mg, comprimé pelliculé à libération prolongée",C03BA11,comprimé pelliculé à libération prolongée,,True
+DOCETAXEL,DOCETAXEL,32,"DOCETAXEL ARROW 20 mg/mL, solution à diluer pour perfusion",L01CD02,solution à diluer pour perfusion,usage hospitalier (injectable/perfusion),False
+CLOPIDOGREL,CLOPIDOGREL,31,"CLOPIDOGREL BIOGARAN 75 mg, comprimé pelliculé",B01AC04,comprimé pelliculé,,True
+TRAMADOL,TRAMADOL,31,"BIODALGIC 50 mg, comprimé effervescent",N02AX02,comprimé effervescent,,True
+ESOMEPRAZOLE,ESOMEPRAZOLE,30,"ESOMEPRAZOLE ALMUS 20 mg, gélule gastro-résistante",A02BC05,gélule gastro-résistante,,True
+MELOXICAM,MELOXICAM,29,"MELOXICAM BIOGARAN 15 mg, comprimé sécable",M01AC06,comprimé sécable,,True
+LIDOCAINE,LIDOCAINE,28,"CHLORHYDRATE DE LIDOCAINE RENAUDIN 10 mg/mL, solution injectable",N01BB02,solution injectable,usage hospitalier (injectable/perfusion),False
+ATORVASTATINE,ATORVASTATINE,28,"ATORVASTATINE ALMUS PHARMA 10 mg, comprimé pelliculé",C10AA05,comprimé pelliculé,déjà couverte,False
+ETHINYLESTRADIOL,ETHINYLESTRADIOL,27,"ETHINYLOESTRADIOL EFFIK 50 microgrammes, comprimé",,comprimé,,True
+OXALIPLATINE,OXALIPLATINE,27,"OXALIPLATINE VIATRIS 5 mg/ml, poudre pour solution pour perfusion",L01XA03,poudre pour solution pour perfusion,usage hospitalier (injectable/perfusion),False
+DESLORATADINE,DESLORATADINE,27,"DESLORATADINE ALMUS 5 mg, comprimé pelliculé",,comprimé pelliculé,contre-indications absentes,False
+GENTAMICINE,GENTAMICINE,27,"GENTAMICINE PANPHARMA 10 mg, solution injectable",J01GB03,solution injectable,usage hospitalier (injectable/perfusion),False
+PREDNISOLONE,PREDNISOLONE,26,"HYDROCORTANCYL 2,5 POUR CENT, suspension injectable",H02AB06,suspension injectable,déjà couverte,False
+PACLITAXEL,PACLITAXEL,26,"BUGVI 5 mg/mL, poudre pour dispersion pour perfusion",L01CD01,poudre pour dispersion pour perfusion,usage hospitalier (injectable/perfusion),False
+GLIMEPIRIDE,GLIMEPIRIDE,26,"AMAREL 4 mg, comprimé",A10BB12,comprimé,,True
+DORZOLAMIDE,DORZOLAMIDE,26,"DORZOLAMIDE ARROW 2 %, collyre en solution",S01EC03,collyre en solution,,True
+DILTIAZEM,DILTIAZEM,25,"BI TILDIEM L.P. 120 mg, comprimé enrobé à libération prolongée",C08DB01,comprimé enrobé à libération prolongée,,True
+CARBOPLATINE,CARBOPLATINE,25,"CARBOPLATINE ACCORD 10 mg/ml, solution pour perfusion",L01XA02,solution pour perfusion,usage hospitalier (injectable/perfusion),False
+IRINOTECAN,IRINOTECAN,25,"IRINOTECAN ACCORD 20 mg/mL, solution à diluer pour perfusion",L01CE02,solution à diluer pour perfusion,usage hospitalier (injectable/perfusion),False
+ACICLOVIR,ACICLOVIR,24,"ACICLOVIR ALMUS 200 mg, comprimé",J05AB01,comprimé,contre-indications absentes,False
+SILDENAFIL,SILDENAFIL,23,"CETINOR 100 mg, comprimé pelliculé",,comprimé pelliculé,,True
+RISPERIDONE,RISPERIDONE,23,"RISPERDAL 1 mg, comprimé pelliculé",N05AX08,comprimé pelliculé,,True
+DEXAMETHASONE,DEXAMETHASONE,23,"DECTANCYL 0,5 mg, comprimé",H02AB02,comprimé,,True
+MOXIFLOXACINE,MOXIFLOXACINE (CHLORHYDRATE),21,"MOXIFLOXACINE ARROW 400 mg, comprimé pelliculé",J01MA14,comprimé pelliculé,interactions absentes,False
+BISOPROLOL,BISOPROLOL,21,"BISOPROLOL BIOGARAN 10 mg, comprimé pelliculé sécable",C07AB07,comprimé pelliculé sécable,déjà couverte,False
+CHLORURE DE SODIUM,CHLORURE DE SODIUM,20,"KALEORID LP 600 mg, comprimé à libération prolongée",A12BA01,comprimé à libération prolongée,exclusion manuelle : minéral générique,False
+TERBINAFINE,TERBINAFINE,20,"TERBINAFINE ALMUS 250 mg, comprimé sécable",D01BA02,comprimé sécable,,True
+LEVONORGESTREL,LEVONORGESTREL,20,"LEVONORGESTREL CRISTERS 1,5 mg, comprimé",,comprimé,contre-indications absentes,False
+OFLOXACINE,OFLOXACINE,20,"MONOFLOCET 200 mg, comprimé pelliculé",J01MA01,comprimé pelliculé,interactions absentes,False
+TRIMEBUTINE,TRIMEBUTINE,20,"DEBRICALM 100 mg, comprimé pelliculé",A03AA05,comprimé pelliculé,interactions absentes,False
+RIVAROXABAN,RIVAROXABAN,20,"RIVAROXABAN ALMUS 10 mg, comprimé pelliculé",B01AF01,comprimé pelliculé,,True
+AMBROXOL,AMBROXOL,19,"AMBROXOL BIOGARAN CONSEIL 30 mg, comprimé sécable",R05CB06,comprimé sécable,contre-indications absentes,False
+ACIDE ZOLEDRONIQUE,ACIDE ZOLEDRONIQUE,19,"ACIDE ZOLEDRONIQUE ALTAN 4 mg/100 ml, solution pour perfusion",M05BA08,solution pour perfusion,usage hospitalier (injectable/perfusion),False
+VALPROATE DE SODIUM,VALPROATE DE SODIUM,19,"DEPAKINE 200 mg, comprimé gastro-résistant",N03AG01,comprimé gastro-résistant,,True
+LATANOPROST,LATANOPROST,19,"LATANOPROST BGR 50 microgrammes/ml, collyre en solution",S01EE01,collyre en solution,contre-indications absentes,False
+BETAMETHASONE,BETAMETHASONE,19,"BETAMETHASONE ARROW 2 mg, comprimé dispersible sécable",H02AB01,comprimé dispersible sécable,,True
+METHOTREXATE,METHOTREXATE,18,"METHOTREXATE ACCORD 2,5 mg, comprimé",L04AX03,comprimé,,True
+CARVEDILOL,CARVEDILOL,18,"CARVEDILOL ARROW 12,5 mg, comprimé pelliculé sécable",C07AG02,comprimé pelliculé sécable,,True
+CLARITHROMYCINE,CLARITHROMYCINE,18,"CLARITHROMYCINE ACCORD 250 mg, comprimé pelliculé",J01FA09,comprimé pelliculé,déjà couverte,False
+PAROXETINE,PAROXETINE,18,"DEROXAT 20 mg, comprimé pelliculé sécable",,comprimé pelliculé sécable,,True
+DOXORUBICINE,DOXORUBICINE,17,"ADRIBLASTINE 10 mg, poudre pour solution injectable en flacon",L01DB01,poudre pour solution injectable en flacon,usage hospitalier (injectable/perfusion),False
+KETOPROFENE,KETOPROFENE,17,"BI PROFENID LP 100 mg, comprimé sécable à libération prolongée",M01AE03,comprimé sécable à libération prolongée,,True
+ESTRADIOL,ESTRADIOL,17,"ESTRADIOL EXELTIS 10 microgrammes, comprimé vaginal",G03CA03,comprimé vaginal,,True
+DONEPEZIL,DONEPEZIL,17,"ARICEPT 10 mg, comprimé orodispersible",N06DA02,comprimé orodispersible,,True
+LETROZOLE,LETROZOLE,17,"FEMARA 2,5 mg, comprimé pelliculé",L02BG04,comprimé pelliculé,,True
+AMISULPRIDE,AMISULPRIDE,16,"AMISULPRIDE ARROW LAB 200 mg, comprimé sécable",N05AL05,comprimé sécable,,True
+ALBUMINE HUMAINE,ALBUMINE HUMAINE,16,"ALBUREX 200 g/L, solution pour perfusion",B05AA01,solution pour perfusion,usage hospitalier (injectable/perfusion),False
+CODEINE,CODEINE,16,"PADERYL 19,5 mg, comprimé enrobé",,comprimé enrobé,,True
+SPIRAMYCINE,SPIRAMYCINE,16,"ROVAMYCINE 1 500 000 UI, comprimé pelliculé",J01FA02,comprimé pelliculé,,True
+ONDANSETRON,ONDANSETRON,16,"ONDANSETRON ARROW 8 mg, comprimé orodispersible",A04AA01,comprimé orodispersible,,True
+ISOTRETINOINE,ISOTRETINOINE,15,"CONTRACNE 10 mg, capsule molle",D10BA01,capsule molle,contre-indications absentes,False
+ACIDE TIAPROFENIQUE,ACIDE TIAPROFENIQUE,15,"SURGAM 100 mg, comprimé sécable",,comprimé sécable,,True
+GEMCITABINE,GEMCITABINE,15,"GEMZAR 200 mg, poudre pour solution pour perfusion",L01BC05,poudre pour solution pour perfusion,usage hospitalier (injectable/perfusion),False
+GLUCOSE,GLUCOSE,14,"GLUCOSE 10 % AGUETTANT, solution pour perfusion",B05BA03,solution pour perfusion,usage hospitalier (injectable/perfusion),False
+GLICLAZIDE,GLICLAZIDE,14,"DIAMICRON 60 mg, comprimé sécable à libération modifiée",A10BB09,comprimé sécable à libération modifiée,,True
+ECONAZOLE,ECONAZOLE (NITRATE),14,"ECONAZOLE ARROW 1 %, poudre pour application cutanée",D01AC03,poudre pour application cutanée,contre-indications absentes,False
+PEMETREXED,PEMETREXED,14,"PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",L01BA04,solution à diluer pour perfusion,usage hospitalier (injectable/perfusion),False
+PIROXICAM,PIROXICAM,14,"PIROXICAM EG 20 mg, gélule",M01AC01,gélule,,True
+BUPIVACAINE,BUPIVACAINE,14,"BUPIVACAINE AGUETTANT 5 mg/ml, solution injectable",N01BB01,solution injectable,usage hospitalier (injectable/perfusion),False
+IMMUNOGLOBULINE HUMAINE NORMALE,IMMUNOGLOBULINE HUMAINE NORMALE,14,"TEGELINE 50 mg/mL, poudre et solvant pour solution pour perfusion",J06BA02,poudre et solvant pour solution pour perfusion,usage hospitalier (injectable/perfusion),False
+ZOLPIDEM,ZOLPIDEM (TARTRATE),14,"STILNOX 10 mg, comprimé pelliculé sécable",N05CF02,comprimé pelliculé sécable,,True
+BICARBONATE DE SODIUM,BICARBONATE DE SODIUM,13,"BICAFRES 1000 mg, comprimé gastro-résistant",A02AH,comprimé gastro-résistant,exclusion manuelle : minéral générique,False
+DOMPERIDONE,DOMPERIDONE,13,"DOMPERIDONE ARROW 10 mg, comprimé orodispersible",A03FA03,comprimé orodispersible,déjà couverte,False
+CARBAMAZEPINE,CARBAMAZEPINE,13,"CARBAMAZEPINE VIATRIS L.P. 400 mg, comprimé sécable à libération prolongée",N03AF01,comprimé sécable à libération prolongée,interactions absentes,False
+PRAVASTATINE,PRAVASTATINE,13,"PRAVASTATINE ACCORD 10 mg, comprimé",C10AA03,comprimé,,True
+SOMATROPINE,SOMATROPINE,13,"GENOTONORM 5,3 mg, poudre et solvant pour solution injectable",H01AC01,poudre et solvant pour solution injectable,usage hospitalier (injectable/perfusion),False
+TRIMETHOPRIME,TRIMETHOPRIME,13,"DELPRIM 300 mg, comprimé sécable",J01EA01,comprimé sécable,,True
+SPIRAMYCINE // METRONIDAZOLE,SPIRAMYCINE // METRONIDAZOLE,12,"BIRODOGYL, comprimé pelliculé",J01RA04,comprimé pelliculé,association (>=2 substances),False
+LAMIVUDINE,LAMIVUDINE,12,"LAMIVUDINE ARROW 150 mg, comprimé pelliculé sécable",J05AF05,comprimé pelliculé sécable,,True
+PROGESTERONE,PROGESTERONE,12,"AMELGEN 400 mg, ovule",G03DA04,ovule,,True
+BUDESONIDE,BUDESONIDE,12,"BUDESONIDE ARROW 0,5 mg/2 ml, suspension pour inhalation par nébuliseur en récipient unidose",R03BA02,suspension pour inhalation par nébuliseur en récipient unidose,,True
+PROPOFOL,PROPOFOL,12,"DIPRIVAN 10 mg/mL, émulsion injectable en seringue pré-remplie",N01AX10,émulsion injectable en seringue pré-remplie,usage hospitalier (injectable/perfusion),False
+REPAGLINIDE,REPAGLINIDE,12,"REPAGLINIDE ARROW LAB 0,5 mg, comprimé",A10BX02,comprimé,,True
+SULFAMETHOXAZOLE // TRIMETHOPRIME,SULFAMETHOXAZOLE // TRIMETHOPRIME,12,"BACTRIM 40 mg/mL + 8 mg/mL, suspension buvable",J01EE01,suspension buvable,association (>=2 substances),False
+LEVONORGESTREL // ETHINYLESTRADIOL,LEVONORGESTREL // ETHINYLESTRADIOL,12,"ADEPAL, comprimé enrobé",G03AB03,comprimé enrobé,association (>=2 substances),False
+FORMOTEROL,FORMOTEROL,12,"ASMELOR NOVOLIZER 12 microgrammes/dose, poudre pour inhalation",R03AC13,poudre pour inhalation,contre-indications absentes,False
+FENTANYL,FENTANYL,12,"ABSTRAL 100 microgrammes, comprimé sublingual",N02AB03,comprimé sublingual,,True
+ETOPOSIDE,ETOPOSIDE,12,"ETOPOPHOS 100 mg, lyophilisat pour usage parentéral",L01CB01,lyophilisat pour usage parentéral,cytotoxique (ATC L01),False
+ETORICOXIB,ETORICOXIB,12,"ARCOXIA 30 mg, comprimé pelliculé",,comprimé pelliculé,,True
+ERYTHROMYCINE,ERYTHROMYCINE,12,"ERYTHROGEL 4 %, gel pour application cutanée",D10AF02,gel pour application cutanée,,True
+BICALUTAMIDE,BICALUTAMIDE,12,"BICALUTAMIDE ACCORD 50 mg, comprimé pelliculé",L02BB03,comprimé pelliculé,,True
+CETIRIZINE,CETIRIZINE (DICHLORHYDRATE),11,"REACTINE 10 mg, comprimé pelliculé sécable",,comprimé pelliculé sécable,déjà couverte,False
+CYPROHEPTADINE,CYPROHEPTADINE,11,"PERIACTINE 4 mg, comprimé",R06AX02,comprimé,,True
+CAFEINE,CAFEINE,11,"CITRATE DE CAFEINE COOPER 25 mg/mL, solution injectable et buvable",R07AB,solution injectable et buvable,usage hospitalier (injectable/perfusion),False
+DESOGESTREL,DESOGESTREL,11,"ANTIGONE 75 microgrammes, comprimé pelliculé",G03AC09,comprimé pelliculé,,True
+CAPECITABINE,CAPECITABINE,11,"CAPECITABINE BIOGARAN 150 mg, comprimé pelliculé",L01BC06,comprimé pelliculé,cytotoxique (ATC L01),False
+PHLOROGLUCINOL,PHLOROGLUCINOL,11,"PHLOROGLUCINOL ARROW 160 mg, comprimé orodispersible",A03AX12,comprimé orodispersible,contre-indications absentes,False
+PANTOPRAZOLE,PANTOPRAZOLE,11,"INIPOMP 40 mg, poudre pour solution injectable (IV)",A02BC02,poudre pour solution injectable (IV),usage hospitalier (injectable/perfusion),False
+LOSARTAN POTASSIQUE // HYDROCHLOROTHIAZIDE,LOSARTAN POTASSIQUE // HYDROCHLOROTHIAZIDE,11,"FORTZAAR 100 mg/12,5 mg, comprimé pelliculé",C09DA01,comprimé pelliculé,association (>=2 substances),False
+FLUOROURACIL,FLUOROURACIL,11,"EFUDIX 5 %, crème",,crème,contre-indications absentes,False
+ERLOTINIB,ERLOTINIB,11,"ERLOTINIB BIOGARAN 100 mg, comprimé pelliculé",L01EB02,comprimé pelliculé,cytotoxique (ATC L01),False
+FLUOXETINE,FLUOXETINE,11,"FLUOXETINE ACCORD 20 mg, gélule",N06AB03,gélule,,True
+NIFEDIPINE,NIFEDIPINE,11,"MAPAKNA LP 20 mg, comprimé à libération prolongée",C08CA05,comprimé à libération prolongée,,True
+LANSOPRAZOLE,LANSOPRAZOLE,11,"LANSOPRAZOLE ALMUS PHARMA 15 mg, gélule gastro-résistante",A02BC03,gélule gastro-résistante,contre-indications absentes,False
+VILDAGLIPTINE,VILDAGLIPTINE,11,"VILDAGLIPTINE ACCORD 50 mg, comprimé",A10BH02,comprimé,,True
+VENLAFAXINE,VENLAFAXINE,10,"EFFEXOR L.P. 37,5 mg, gélule à libération prolongée",,gélule à libération prolongée,,True
+MONTELUKAST,MONTELUKAST,10,"MONTELUKAST ACCORD 4 mg, comprimé à croquer",,comprimé à croquer,contre-indications absentes,False
+TAMSULOSINE,TAMSULOSINE,10,"OMEXEL L.P. 0,4 mg, comprimé pelliculé à libération prolongée",G04CA02,comprimé pelliculé à libération prolongée,,True
+SERTRALINE,SERTRALINE,10,"SERTRALINE ALMUS 50 mg, gélule",N06AB06,gélule,,True
+INDOMETACINE,INDOMETACINE,10,"CHRONO-INDOCID 75 mg, gélule",M01AB01,gélule,,True
+HYDROCORTISONE,HYDROCORTISONE,10,"HYDROCORTISONE ROUSSEL 10 mg, comprimé sécable",H02AB09,comprimé sécable,,True
+CEFACLOR,CEFACLOR,10,"ALFATIL 125 mg/5 ml, poudre pour suspension buvable",,poudre pour suspension buvable,contre-indications absentes,False
+ANASTROZOLE,ANASTROZOLE,10,"ANASTROZOLE ACCORD 1 mg, comprimé pelliculé",,comprimé pelliculé,,True
+ATENOLOL,ATENOLOL,10,"ATENOLOL ARROW 50 mg, comprimé pelliculé sécable",C07AB03,comprimé pelliculé sécable,,True
+DEFERASIROX,DEFERASIROX,10,"DEFERASIROX ARROW 180 mg, comprimé pelliculé",V03AC03,comprimé pelliculé,,True
+CELECOXIB,CELECOXIB,10,"CELEBREX 100 mg, gélule",M01AH01,gélule,,True
+BICLOTYMOL,BICLOTYMOL,10,"HEXASPRAY FRUITS EXOTIQUES, collutoire en flacon pressurisé",R02AA19,collutoire en flacon pressurisé,,True
+ACIDE FUSIDIQUE,ACIDE FUSIDIQUE,10,"ACIDE FUSIDIQUE ARROW 2 %, crème",D06AX01,crème,contre-indications absentes,False
+ADRENALINE,ADRENALINE,9,"ADRENALINE AGUETTANT 0,1 mg/mL sans sulfite, solution injectable en seringue pré-remplie",,solution injectable en seringue pré-remplie,usage hospitalier (injectable/perfusion),False
+ACIDE SALICYLIQUE,ACIDE SALICYLIQUE,9,"CIELLA 0,1 %, solution pour lavage ophtalmique en récipient unidose",,solution pour lavage ophtalmique en récipient unidose,exclusion manuelle : lavage oculaire (notice non pertinente),False
+CEFIXIME,CEFIXIME,9,"CEFIXIME ALMUS 200 mg, comprimé pelliculé",J01DD08,comprimé pelliculé,,True
+DROSPIRENONE // ETHINYLESTRADIOL,DROSPIRENONE // ETHINYLESTRADIOL,9,"DROSPIBEL 0,02 mg/3 mg, comprimé pelliculé",,comprimé pelliculé,association (>=2 substances),False
+TELMISARTAN,TELMISARTAN,9,"TELMISARTAN ARROW 80 mg, comprimé sécable",C09CA07,comprimé sécable,,True
+VANCOMYCINE,VANCOMYCINE,9,"VANCOMYCINE HIKMA 1 g, poudre pour solution à diluer pour perfusion",J01XA01,poudre pour solution à diluer pour perfusion,usage hospitalier (injectable/perfusion),False
+HEPARINE SODIQUE,HEPARINE SODIQUE,9,"CALCIPARINE 5 000 UI/0,2 ml, solution injectable en seringue pré-remplie (sous cutanée)",B01AB01,solution injectable en seringue pré-remplie (sous cutanée),usage hospitalier (injectable/perfusion),False
+CALCIUM,CALCIUM,9,"PHOSPHOSORB 660 mg, comprimé pelliculé",V03AE07,comprimé pelliculé,exclusion manuelle : minéral générique,False
+ALGINATE DE SODIUM // BICARBONATE DE SODIUM,ALGINATE DE SODIUM // BICARBONATE DE SODIUM,9,"ALGINATE DE SODIUM/BICARBONATE DE SODIUM ARROW LAB 500 mg/267 mg pour 10 mL, suspension buvable en sachet",A02BX,suspension buvable en sachet,association (>=2 substances),False
+METHYLPREDNISOLONE,METHYLPREDNISOLONE,9,"DEPO-MEDROL 40 mg/1 mL, suspension injectable en flacon",H02AB04,suspension injectable en flacon,usage hospitalier (injectable/perfusion),False
+METOCLOPRAMIDE,METOCLOPRAMIDE,9,"METOCLOPRAMIDE SANDOZ 10 mg, comprimé sécable",A03FA01,comprimé sécable,,True
+SULPIRIDE,SULPIRIDE,8,"DOGMATIL 200 mg, comprimé sécable",N05AL01,comprimé sécable,,True
+THIOCOLCHICOSIDE,THIOCOLCHICOSIDE,8,"MIOREL 4 mg, gélule",M03BX05,gélule,,True
+THEOPHYLLINE,THEOPHYLLINE,8,"DILATRANE 100 mg, gélule à libération prolongée",,gélule à libération prolongée,,True
+FENOFIBRATE,FENOFIBRATE,8,"FEGENOR 140 mg, gélule",C10AB05,gélule,,True
+ENALAPRIL,ENALAPRIL,8,"ENALAPRIL ACCORD 20 mg, comprimé",C09AA02,comprimé,,True
+EPIRUBICINE,EPIRUBICINE (CHLORHYDRATE),8,"FARMORUBICINE 10 mg, poudre pour solution pour perfusion",L01DB03,poudre pour solution pour perfusion,usage hospitalier (injectable/perfusion),False
+LEVETIRACETAM,LEVETIRACETAM,8,"LEVETIRACETAM ZYDUS 500 mg, comprimé pelliculé",N03AX14,comprimé pelliculé,contre-indications absentes,False
+CYCLOPHOSPHAMIDE,CYCLOPHOSPHAMIDE,8,"CYCLOPHOSPHAMIDE SANDOZ 1000 mg, poudre pour solution injectable ou pour perfusion",,poudre pour solution injectable ou pour perfusion,usage hospitalier (injectable/perfusion),False
+DIHYDROERGOTAMINE,DIHYDROERGOTAMINE,8,"DIERGOSPRAY 4 mg/ml, solution pour pulvérisation nasale",N02CA01,solution pour pulvérisation nasale,,True
+AMLODIPINE // VALSARTAN,AMLODIPINE // VALSARTAN,8,"AMLODIPINE/VALSARTAN ARROW 5 mg/160 mg, comprimé pelliculé",C09DB01,comprimé pelliculé,association (>=2 substances),False
+DESOGESTREL // ETHINYLESTRADIOL,DESOGESTREL // ETHINYLESTRADIOL,8,"DESOBEL 150 microgrammes/20 microgrammes, comprimé",G03AB05,comprimé,association (>=2 substances),False
+ACIDE ASCORBIQUE,ACIDE ASCORBIQUE,8,"LAROSCORBINE 1 g, comprimé effervescent",A11GA01,comprimé effervescent,,True
+LORATADINE,LORATADINE,8,"HUMEX ALLERGIE LORATADINE 10 mg, comprimé",R06AX13,comprimé,déjà couverte,False
+LEVOCETIRIZINE,LEVOCETIRIZINE (DICHLORHYDRATE),8,"LEVOCETIRIZINE ARROW 5 mg, comprimé pelliculé",R06AE09,comprimé pelliculé,,False
+SITAGLIPTINE,SITAGLIPTINE,8,"SITAGLIPTINE ALMUS 100 mg, comprimé pelliculé",A10BH01,comprimé pelliculé,contre-indications absentes,False
+PARACETAMOL // CODEINE,PARACETAMOL // CODEINE,8,"CLARADOL CODEINE 500 mg/20 mg, comprimé",N02BE51,comprimé,association (>=2 substances),False
+POLYVIDONE,POLYVIDONE (IODEE),8,"BETADINE 10 POUR CENT, solution pour bain de bouche",A01AD11,solution pour bain de bouche,,False
+GLIBENCLAMIDE,GLIBENCLAMIDE,8,"GLIBENCLAMIDE ARROW 2,5 mg, comprimé sécable",A10BB01,comprimé sécable,,False
+FLUTICASONE // SALMETEROL,FLUTICASONE (PROPIONATE) // SALMETEROL (XINAFOATE),8,"PROPIONATE DE FLUTICASONE/SALMETEROL ARROW AIRMASTER 100 microgrammes/ 50 microgrammes/dose, poudre pour inhalation en récipient unidose",R03AK06,poudre pour inhalation en récipient unidose,association (>=2 substances),False
+LOSARTAN / HYDROCHLOROTHIAZIDE,LOSARTAN / HYDROCHLOROTHIAZIDE,8,"ESIDREX 25 mg, comprimé sécable",C03AA03,comprimé sécable,association (>=2 substances),False
+LOSARTAN // HYDROCHLOROTHIAZIDE,LOSARTAN // HYDROCHLOROTHIAZIDE,8,"FORTZAAR 100 mg/12,5 mg, comprimé pelliculé",C09DA01,comprimé pelliculé,association (>=2 substances),False
+CHLORHEXIDINE,CHLORHEXIDINE,7,"PLUREXID 1,5 POUR CENT, solution pour application cutanée",D08AC02,solution pour application cutanée,interactions absentes,False
+ACETYLSALICYLATE DE LYSINE,ACETYLSALICYLATE DE LYSINE,7,"ACIDE ACETYLSALICYLIQUE PANPHARMA 1 g, poudre et solvant pour solution injectable",,poudre et solvant pour solution injectable,usage hospitalier (injectable/perfusion),False
+CHLORURE DE POTASSIUM,CHLORURE DE POTASSIUM,7,"KALEORID LP 600 mg, comprimé à libération prolongée",A12BA01,comprimé à libération prolongée,exclusion manuelle : minéral générique,False
+AZACITIDINE,AZACITIDINE,7,"AZACITIDINE ARROW 25 mg/mL, poudre pour suspension injectable",L01BC07,poudre pour suspension injectable,usage hospitalier (injectable/perfusion),False
+VALSARTAN // HYDROCHLOROTHIAZIDE,VALSARTAN // HYDROCHLOROTHIAZIDE,7,"COTAREG 160 mg/12,5 mg, comprimé pelliculé",,comprimé pelliculé,association (>=2 substances),False
+TRINITRINE,TRINITRINE,7,"DISCOTRINE 10 mg/24 heures, dispositif transdermique",C01DA02,dispositif transdermique,,False
+TRIMETAZIDINE,TRIMETAZIDINE (DICHLORHYDRATE),7,"VASTAREL 20 mg, comprimé pelliculé",C01EB15,comprimé pelliculé,,False
+TRAVOPROST,TRAVOPROST,7,"SINETRAV 40 microgrammes/mL, collyre en solution",S01EE04,collyre en solution,,False
+MORPHINE,MORPHINE,7,"ACTISKENAN 1 mg, comprimé orodispersible",N02AA01,comprimé orodispersible,,False
+NICOTINE,NICOTINE,7,"NICOPATCHLIB 14 mg/24 heures, dispositif transdermique",N07BA01,dispositif transdermique,,False
+RIBAVIRINE,RIBAVIRINE,7,"RIBAVIRINE BIOGARAN 200 mg, comprimé pelliculé",J05AB04,comprimé pelliculé,,False
+PARACETAMOL // TRAMADOL,PARACETAMOL // TRAMADOL (CHLORHYDRATE),7,"IXPRIM 37,5 mg/325 mg, comprimé pelliculé",,comprimé pelliculé,association (>=2 substances),False
+ALCOOL 2 4 DICHLOROBENZYLIQUE // AMYLMETACRESOL,"ALCOOL 2,4-DICHLOROBENZYLIQUE // AMYLMETACRESOL",7,"AMYLMETACRESOL/ALCOOL DICHLOROBENZYLIQUE BIOGARAN CONSEIL 0,6 mg/1,2 mg MIEL ET CITRON, pastille édulcorée à la saccharine sodique, au maltitol et à l'isomalt",R02AA03,au maltitol et à l'isomalt,association (>=2 substances),False
+CISPLATINE,CISPLATINE,7,"CISPLATINE ACCORD 1 mg/ml, solution à diluer pour perfusion",L01AX01,solution à diluer pour perfusion,usage hospitalier (injectable/perfusion),False
+ENOXAPARINE,ENOXAPARINE,7,"ENOXAPARINE ARROW 10 000 UI (100 mg)/1 mL, solution injectable en seringue préremplie",B01AB05,solution injectable en seringue préremplie,usage hospitalier (injectable/perfusion),False
+TAMOXIFENE,TAMOXIFENE,7,"NOLVADEX 10 mg, comprimé pelliculé",L02BA01,comprimé pelliculé,,False
+FUROSEMIDE,FUROSEMIDE,7,"FUROSEMIDE ARROW 20 mg, comprimé sécable",C03CA01,comprimé sécable,déjà couverte,False
+FLUTICASONE,FLUTICASONE (PROPIONATE),7,"FIXORINOX 50 microgrammes/dose, suspension pour pulvérisation nasale",R01AD08,suspension pour pulvérisation nasale,,False
+JOSAMYCINE,JOSAMYCINE,7,"JOSACINE 500 mg, comprimé pelliculé",J01FA07,comprimé pelliculé,,False
+EXEMESTANE,EXEMESTANE,7,"AROMASINE 25 mg, comprimé enrobé",L02BG06,comprimé enrobé,,False
+CEFOTAXIME,CEFOTAXIME,6,"CEFOTAXIME NORIDEM 0,5 g, poudre pour solution injectable/pour perfusion",J01DD01,poudre pour solution injectable/pour perfusion,usage hospitalier (injectable/perfusion),False
+CIMETIDINE,CIMETIDINE,6,"CIMETIDINE ARROW 200 mg, comprimé effervescent",A02BA01,comprimé effervescent,,False
+CICLOSPORINE,CICLOSPORINE,6,"NEORAL 10 mg, capsule molle",L04AD01,capsule molle,,False
+CEFUROXIME,CEFUROXIME,6,"APROKAM 50 mg, poudre pour solution injectable",S01AA27,poudre pour solution injectable,usage hospitalier (injectable/perfusion),False
+CLOTRIMAZOLE,CLOTRIMAZOLE,6,"MYCOHYDRALIN 200 mg, comprimé vaginal",G01AF02,comprimé vaginal,,False
+ALBENDAZOLE,ALBENDAZOLE,6,"ESKAZOLE 400 mg, comprimé",,comprimé,contre-indications absentes,False
+ANTIGENE DE SURFACE DE L HEPATITE B,ANTIGENE DE SURFACE DE L'HEPATITE B,6,"ENGERIX B 10 microgrammes/0,5 mL, suspension injectable en seringue préremplie. Vaccin de l'hépatite B (ADNr), (adsorbé) (VHB)",J07BC01,(adsorbé) (VHB),exclusion manuelle : vaccin,False
+BROMHEXINE,BROMHEXINE,6,"BISOLVON 8 mg, comprimé",R05CB02,comprimé,contre-indications absentes,False
+MEBEVERINE,MEBEVERINE (CHLORHYDRATE),6,"DUSPATALIN 200 mg, gélule",A03AA04,gélule,,False
+LATANOPROST // TIMOLOL,LATANOPROST // TIMOLOL,6,"FIXAPOST 50 microgrammes/ml + 5 mg/ml, collyre en solution",S01ED51,collyre en solution,association (>=2 substances),False
+FAMOTIDINE,FAMOTIDINE,6,"FAMOTIDINE EG 20 mg, comprimé pelliculé",A02BA03,comprimé pelliculé,,False
+GEFITINIB,GEFITINIB,6,"GEFITINIB TEVA 250 mg, comprimé pelliculé",L01EB01,comprimé pelliculé,cytotoxique (ATC L01),False
+RACECADOTRIL,RACECADOTRIL,6,"DIARFIX 100 mg, gélule",A07XA04,gélule,,False
+PEROXYDE DE BENZOYLE,PEROXYDE DE BENZOYLE,6,"ACUSPOT 5%, gel",D10AE01,gel,contre-indications absentes,False
+TINZAPARINE,TINZAPARINE,6,"INNOHEP 10 000 UI anti-Xa/0,5 ml, solution injectable en seringue préremplie",B01AB10,solution injectable en seringue préremplie,usage hospitalier (injectable/perfusion),False
+TOBRAMYCINE,TOBRAMYCINE,6,"NEBCINE 100 mg, solution injectable",,solution injectable,usage hospitalier (injectable/perfusion),False

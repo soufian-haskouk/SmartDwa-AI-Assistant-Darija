@@ -1,0 +1,2088 @@
+{
+ "HYDROCHLOROTHIAZIDE": {
+  "display": "Hydrochlorothiazide",
+  "names": [
+   "hydrochlorothiazide",
+   "hydrochlorothiazid",
+   "hctz"
+  ],
+  "ar": [
+   "هيدروكلوروثيازيد"
+  ],
+  "cls": "Diurétique thiazidique",
+  "terms": [
+   [
+    "diuretiques",
+    "class"
+   ],
+   [
+    "thiazidiques",
+    "class"
+   ],
+   [
+    "hydrochlorothiazide",
+    "name"
+   ],
+   [
+    "hydrochlorothiazid",
+    "name"
+   ],
+   [
+    "hctz",
+    "name"
+   ]
+  ],
+  "reference_product": "ESIDREX 25 mg, comprimé sécable",
+  "nb_produits_maroc": 111
+ },
+ "VALSARTAN": {
+  "display": "Valsartan",
+  "names": [
+   "valsartan"
+  ],
+  "ar": [
+   "فالسارتان"
+  ],
+  "cls": "Antihypertenseur (ARA II)",
+  "terms": [
+   [
+    "sartans",
+    "class"
+   ],
+   [
+    "antagonistes des recepteurs de l'angiotensine",
+    "class"
+   ],
+   [
+    "valsartan",
+    "name"
+   ]
+  ],
+  "reference_product": "TAREG 40 mg, comprimé pelliculé sécable",
+  "nb_produits_maroc": 84
+ },
+ "CIPROFLOXACINE": {
+  "display": "Ciprofloxacine",
+  "names": [
+   "ciprofloxacine",
+   "ciprofloxacin"
+  ],
+  "ar": [
+   "سيبروفلوكساسين"
+  ],
+  "cls": "Antibiotique (fluoroquinolone)",
+  "terms": [
+   [
+    "fluoroquinolones",
+    "class"
+   ],
+   [
+    "quinolones",
+    "class"
+   ],
+   [
+    "ciprofloxacine",
+    "name"
+   ],
+   [
+    "ciprofloxacin",
+    "name"
+   ]
+  ],
+  "reference_product": "CIFLOX 500 mg, comprimé pelliculé sécable",
+  "nb_produits_maroc": 76
+ },
+ "LOSARTAN": {
+  "display": "Losartan",
+  "names": [
+   "losartan"
+  ],
+  "ar": [
+   "لوسارتان"
+  ],
+  "cls": "Antihypertenseur (ARA II)",
+  "terms": [
+   [
+    "sartans",
+    "class"
+   ],
+   [
+    "antagonistes des recepteurs de l'angiotensine",
+    "class"
+   ],
+   [
+    "losartan",
+    "name"
+   ]
+  ],
+  "reference_product": "COZAAR 100 mg, comprimé pelliculé",
+  "nb_produits_maroc": 66
+ },
+ "ROSUVASTATINE": {
+  "display": "Rosuvastatine",
+  "names": [
+   "rosuvastatine",
+   "rosuvastatin"
+  ],
+  "ar": [
+   "روسوفاستاتين"
+  ],
+  "cls": "Hypolipémiant (statine)",
+  "terms": [
+   [
+    "statines",
+    "class"
+   ],
+   [
+    "statine",
+    "class"
+   ],
+   [
+    "rosuvastatine",
+    "name"
+   ],
+   [
+    "rosuvastatin",
+    "name"
+   ]
+  ],
+  "reference_product": "CRESTOR 10 mg, comprimé pelliculé",
+  "nb_produits_maroc": 51
+ },
+ "CARBOCYSTEINE": {
+  "display": "Carbocistéine",
+  "names": [
+   "carbocysteine",
+   "carbocisteine",
+   "carbocistein"
+  ],
+  "ar": [
+   "كاربوسيستيين"
+  ],
+  "cls": "Mucolytique",
+  "terms": [
+   [
+    "mucolytiques",
+    "class"
+   ],
+   [
+    "carbocysteine",
+    "name"
+   ],
+   [
+    "carbocisteine",
+    "name"
+   ],
+   [
+    "carbocistein",
+    "name"
+   ]
+  ],
+  "reference_product": "CARBOCISTEINE BIOGARAN CONSEIL 2 % ENFANTS SANS SUCRE, solution buvable édulcorée à la saccharine sodique",
+  "nb_produits_maroc": 49
+ },
+ "ESCITALOPRAM": {
+  "display": "Escitalopram",
+  "names": [
+   "escitalopram"
+  ],
+  "ar": [
+   "إسيتالوبرام"
+  ],
+  "cls": "Antidépresseur (ISRS)",
+  "terms": [
+   [
+    "isrs",
+    "class"
+   ],
+   [
+    "inhibiteurs selectifs de la recapture de la serotonine",
+    "class"
+   ],
+   [
+    "antidepresseurs",
+    "class"
+   ],
+   [
+    "escitalopram",
+    "name"
+   ]
+  ],
+  "reference_product": "ESCITALOPRAM ALMUS 10 mg, comprimé pelliculé sécable",
+  "nb_produits_maroc": 48
+ },
+ "RAMIPRIL": {
+  "display": "Ramipril",
+  "names": [
+   "ramipril"
+  ],
+  "ar": [
+   "راميبريل"
+  ],
+  "cls": "Antihypertenseur (IEC)",
+  "terms": [
+   [
+    "iec",
+    "class"
+   ],
+   [
+    "inhibiteurs de l'enzyme de conversion",
+    "class"
+   ],
+   [
+    "ramipril",
+    "name"
+   ]
+  ],
+  "reference_product": "RAMIPRIL ALMUS 1,25 mg, comprimé",
+  "nb_produits_maroc": 42
+ },
+ "FLUCONAZOLE": {
+  "display": "Fluconazole",
+  "names": [
+   "fluconazole"
+  ],
+  "ar": [
+   "فلوكونازول"
+  ],
+  "cls": "Antifongique",
+  "terms": [
+   [
+    "antifongiques azoles",
+    "class"
+   ],
+   [
+    "azoles",
+    "class"
+   ],
+   [
+    "fluconazole",
+    "name"
+   ]
+  ],
+  "reference_product": "BEAGYNE 150 mg, gélule",
+  "nb_produits_maroc": 40
+ },
+ "TIMOLOL": {
+  "display": "Timolol",
+  "names": [
+   "timolol"
+  ],
+  "ar": [
+   "تيمولول"
+  ],
+  "cls": "Bêtabloquant",
+  "terms": [
+   [
+    "beta-bloquants",
+    "class"
+   ],
+   [
+    "betabloquants",
+    "class"
+   ],
+   [
+    "timolol",
+    "name"
+   ]
+  ],
+  "reference_product": "TIMACOR 10 mg, comprimé sécable",
+  "nb_produits_maroc": 40
+ },
+ "METRONIDAZOLE": {
+  "display": "Métronidazole",
+  "names": [
+   "metronidazole"
+  ],
+  "ar": [
+   "ميترونيدازول"
+  ],
+  "cls": "Antibiotique/antiparasitaire (nitro-imidazolé)",
+  "terms": [
+   [
+    "nitro-imidazoles",
+    "class"
+   ],
+   [
+    "imidazoles",
+    "class"
+   ],
+   [
+    "metronidazole",
+    "name"
+   ]
+  ],
+  "reference_product": "FLAGYL 250 mg, comprimé pelliculé",
+  "nb_produits_maroc": 38
+ },
+ "OLANZAPINE": {
+  "display": "Olanzapine",
+  "names": [
+   "olanzapine"
+  ],
+  "ar": [
+   "أولانزابين"
+  ],
+  "cls": "Antipsychotique",
+  "terms": [
+   [
+    "antipsychotiques",
+    "class"
+   ],
+   [
+    "neuroleptiques",
+    "class"
+   ],
+   [
+    "olanzapine",
+    "name"
+   ]
+  ],
+  "reference_product": "OLANZAPINE ACCORD 10 mg, comprimé enrobé",
+  "nb_produits_maroc": 36
+ },
+ "SIMVASTATINE": {
+  "display": "Simvastatine",
+  "names": [
+   "simvastatine",
+   "simvastatin"
+  ],
+  "ar": [
+   "سيمفاستاتين"
+  ],
+  "cls": "Hypolipémiant (statine)",
+  "terms": [
+   [
+    "statines",
+    "class"
+   ],
+   [
+    "statine",
+    "class"
+   ],
+   [
+    "simvastatine",
+    "name"
+   ],
+   [
+    "simvastatin",
+    "name"
+   ]
+  ],
+  "reference_product": "SIMVASTATINE ALMUS 40 mg, comprimé pelliculé",
+  "nb_produits_maroc": 36
+ },
+ "QUETIAPINE": {
+  "display": "Quétiapine",
+  "names": [
+   "quetiapine"
+  ],
+  "ar": [
+   "كيتيابين"
+  ],
+  "cls": "Antipsychotique",
+  "terms": [
+   [
+    "antipsychotiques",
+    "class"
+   ],
+   [
+    "neuroleptiques",
+    "class"
+   ],
+   [
+    "quetiapine",
+    "name"
+   ]
+  ],
+  "reference_product": "QUETIAPINE ACCORD LP 50 mg, comprimé à libération prolongée",
+  "nb_produits_maroc": 32
+ },
+ "INDAPAMIDE": {
+  "display": "Indapamide",
+  "names": [
+   "indapamide"
+  ],
+  "ar": [
+   "إنداباميد"
+  ],
+  "cls": "Diurétique thiazidique",
+  "terms": [
+   [
+    "diuretiques",
+    "class"
+   ],
+   [
+    "indapamide",
+    "name"
+   ]
+  ],
+  "reference_product": "FLUDEX 1,5 mg, comprimé pelliculé à libération prolongée",
+  "nb_produits_maroc": 32
+ },
+ "CLOPIDOGREL": {
+  "display": "Clopidogrel",
+  "names": [
+   "clopidogrel"
+  ],
+  "ar": [
+   "كلوبيدوغريل"
+  ],
+  "cls": "Antiagrégant plaquettaire",
+  "terms": [
+   [
+    "antiagregants plaquettaires",
+    "class"
+   ],
+   [
+    "clopidogrel",
+    "name"
+   ]
+  ],
+  "reference_product": "CLOPIDOGREL BIOGARAN 75 mg, comprimé pelliculé",
+  "nb_produits_maroc": 31
+ },
+ "TRAMADOL": {
+  "display": "Tramadol",
+  "names": [
+   "tramadol"
+  ],
+  "ar": [
+   "ترامادول"
+  ],
+  "cls": "Antalgique opioïde",
+  "terms": [
+   [
+    "opioides",
+    "class"
+   ],
+   [
+    "morphiniques",
+    "class"
+   ],
+   [
+    "tramadol",
+    "name"
+   ]
+  ],
+  "reference_product": "BIODALGIC 50 mg, comprimé effervescent",
+  "nb_produits_maroc": 31
+ },
+ "ESOMEPRAZOLE": {
+  "display": "Ésoméprazole",
+  "names": [
+   "esomeprazole"
+  ],
+  "ar": [
+   "إيسوميبرازول"
+  ],
+  "cls": "Anti-ulcéreux (IPP)",
+  "terms": [
+   [
+    "inhibiteurs de la pompe a protons",
+    "class"
+   ],
+   [
+    "esomeprazole",
+    "name"
+   ]
+  ],
+  "reference_product": "ESOMEPRAZOLE ALMUS 20 mg, gélule gastro-résistante",
+  "nb_produits_maroc": 30
+ },
+ "MELOXICAM": {
+  "display": "Méloxicam",
+  "names": [
+   "meloxicam"
+  ],
+  "ar": [
+   "ميلوكسيكام"
+  ],
+  "cls": "AINS",
+  "terms": [
+   [
+    "anti-inflammatoires non steroidiens",
+    "class"
+   ],
+   [
+    "aines",
+    "class"
+   ],
+   [
+    "meloxicam",
+    "name"
+   ]
+  ],
+  "reference_product": "MELOXICAM BIOGARAN 15 mg, comprimé sécable",
+  "nb_produits_maroc": 29
+ },
+ "ETHINYLESTRADIOL": {
+  "display": "Éthinylestradiol",
+  "names": [
+   "ethinylestradiol",
+   "ethinyloestradiol",
+   "ethinylestradiol"
+  ],
+  "ar": [
+   "إيثينيل إستراديول"
+  ],
+  "cls": "Estrogène (contraceptif)",
+  "terms": [
+   [
+    "estrogenes",
+    "class"
+   ],
+   [
+    "contraceptifs",
+    "class"
+   ],
+   [
+    "ethinylestradiol",
+    "name"
+   ],
+   [
+    "ethinyloestradiol",
+    "name"
+   ],
+   [
+    "ethinylestradiol",
+    "name"
+   ]
+  ],
+  "reference_product": "ETHINYLOESTRADIOL EFFIK 50 microgrammes, comprimé",
+  "nb_produits_maroc": 27
+ },
+ "GLIMEPIRIDE": {
+  "display": "Glimépiride",
+  "names": [
+   "glimepiride"
+  ],
+  "ar": [
+   "جليميبيريد"
+  ],
+  "cls": "Antidiabétique (sulfamide)",
+  "terms": [
+   [
+    "sulfamides hypoglycemiants",
+    "class"
+   ],
+   [
+    "sulfamides",
+    "class"
+   ],
+   [
+    "glimepiride",
+    "name"
+   ]
+  ],
+  "reference_product": "AMAREL 4 mg, comprimé",
+  "nb_produits_maroc": 26
+ },
+ "DORZOLAMIDE": {
+  "display": "Dorzolamide",
+  "names": [
+   "dorzolamide"
+  ],
+  "ar": [
+   "دورزولاميد"
+  ],
+  "cls": "Antiglaucomateux (collyre)",
+  "terms": [
+   [
+    "inhibiteurs de l'anhydrase carbonique",
+    "class"
+   ],
+   [
+    "dorzolamide",
+    "name"
+   ]
+  ],
+  "reference_product": "DORZOLAMIDE ARROW 2 %, collyre en solution",
+  "nb_produits_maroc": 26
+ },
+ "DILTIAZEM": {
+  "display": "Diltiazem",
+  "names": [
+   "diltiazem"
+  ],
+  "ar": [
+   "ديلتيازيم"
+  ],
+  "cls": "Inhibiteur calcique",
+  "terms": [
+   [
+    "inhibiteurs calciques",
+    "class"
+   ],
+   [
+    "antagonistes du calcium",
+    "class"
+   ],
+   [
+    "diltiazem",
+    "name"
+   ]
+  ],
+  "reference_product": "BI TILDIEM L.P. 120 mg, comprimé enrobé à libération prolongée",
+  "nb_produits_maroc": 25
+ },
+ "SILDENAFIL": {
+  "display": "Sildénafil",
+  "names": [
+   "sildenafil"
+  ],
+  "ar": [
+   "سيلدينافيل"
+  ],
+  "cls": "Inhibiteur de la PDE5",
+  "terms": [
+   [
+    "inhibiteurs de la phosphodiesterase",
+    "class"
+   ],
+   [
+    "nitres",
+    "class"
+   ],
+   [
+    "sildenafil",
+    "name"
+   ]
+  ],
+  "reference_product": "CETINOR 100 mg, comprimé pelliculé",
+  "nb_produits_maroc": 23
+ },
+ "RISPERIDONE": {
+  "display": "Rispéridone",
+  "names": [
+   "risperidone"
+  ],
+  "ar": [
+   "ريسبيريدون"
+  ],
+  "cls": "Antipsychotique",
+  "terms": [
+   [
+    "antipsychotiques",
+    "class"
+   ],
+   [
+    "neuroleptiques",
+    "class"
+   ],
+   [
+    "risperidone",
+    "name"
+   ]
+  ],
+  "reference_product": "RISPERDAL 1 mg, comprimé pelliculé",
+  "nb_produits_maroc": 23
+ },
+ "DEXAMETHASONE": {
+  "display": "Dexaméthasone",
+  "names": [
+   "dexamethasone"
+  ],
+  "ar": [
+   "ديكساميثازون"
+  ],
+  "cls": "Corticoïde",
+  "terms": [
+   [
+    "corticoides",
+    "class"
+   ],
+   [
+    "corticosteroides",
+    "class"
+   ],
+   [
+    "glucocorticoides",
+    "class"
+   ],
+   [
+    "dexamethasone",
+    "name"
+   ]
+  ],
+  "reference_product": "DECTANCYL 0,5 mg, comprimé",
+  "nb_produits_maroc": 23
+ },
+ "TERBINAFINE": {
+  "display": "Terbinafine",
+  "names": [
+   "terbinafine"
+  ],
+  "ar": [
+   "تيربينافين"
+  ],
+  "cls": "Antifongique",
+  "terms": [
+   [
+    "antifongiques",
+    "class"
+   ],
+   [
+    "terbinafine",
+    "name"
+   ]
+  ],
+  "reference_product": "TERBINAFINE ALMUS 250 mg, comprimé sécable",
+  "nb_produits_maroc": 20
+ },
+ "RIVAROXABAN": {
+  "display": "Rivaroxaban",
+  "names": [
+   "rivaroxaban"
+  ],
+  "ar": [
+   "ريفاروكسابان"
+  ],
+  "cls": "Anticoagulant oral (AOD)",
+  "terms": [
+   [
+    "anticoagulants",
+    "class"
+   ],
+   [
+    "anticoagulants oraux",
+    "class"
+   ],
+   [
+    "rivaroxaban",
+    "name"
+   ]
+  ],
+  "reference_product": "RIVAROXABAN ALMUS 10 mg, comprimé pelliculé",
+  "nb_produits_maroc": 20
+ },
+ "VALPROATE DE SODIUM": {
+  "display": "Valproate de sodium",
+  "names": [
+   "valproate de sodium",
+   "valproate",
+   "acide valproique"
+  ],
+  "ar": [
+   "فالبروات",
+   "فالبروات الصوديوم"
+  ],
+  "cls": "Antiépileptique",
+  "terms": [
+   [
+    "antiepileptiques",
+    "class"
+   ],
+   [
+    "anticonvulsivants",
+    "class"
+   ],
+   [
+    "valproate de sodium",
+    "name"
+   ],
+   [
+    "valproate",
+    "name"
+   ],
+   [
+    "acide valproique",
+    "name"
+   ]
+  ],
+  "reference_product": "DEPAKINE 200 mg, comprimé gastro-résistant",
+  "nb_produits_maroc": 19
+ },
+ "BETAMETHASONE": {
+  "display": "Bétaméthasone",
+  "names": [
+   "betamethasone"
+  ],
+  "ar": [
+   "بيتاميثازون"
+  ],
+  "cls": "Corticoïde",
+  "terms": [
+   [
+    "corticoides",
+    "class"
+   ],
+   [
+    "corticosteroides",
+    "class"
+   ],
+   [
+    "glucocorticoides",
+    "class"
+   ],
+   [
+    "betamethasone",
+    "name"
+   ]
+  ],
+  "reference_product": "BETAMETHASONE ARROW 2 mg, comprimé dispersible sécable",
+  "nb_produits_maroc": 19
+ },
+ "METHOTREXATE": {
+  "display": "Méthotrexate",
+  "names": [
+   "methotrexate"
+  ],
+  "ar": [
+   "ميثوتريكسات"
+  ],
+  "cls": "Immunosuppresseur / antimétabolite",
+  "terms": [
+   [
+    "immunosuppresseurs",
+    "class"
+   ],
+   [
+    "methotrexate",
+    "name"
+   ]
+  ],
+  "reference_product": "METHOTREXATE ACCORD 2,5 mg, comprimé",
+  "nb_produits_maroc": 18
+ },
+ "CARVEDILOL": {
+  "display": "Carvédilol",
+  "names": [
+   "carvedilol"
+  ],
+  "ar": [
+   "كارفيديلول"
+  ],
+  "cls": "Bêtabloquant",
+  "terms": [
+   [
+    "beta-bloquants",
+    "class"
+   ],
+   [
+    "betabloquants",
+    "class"
+   ],
+   [
+    "carvedilol",
+    "name"
+   ]
+  ],
+  "reference_product": "CARVEDILOL ARROW 12,5 mg, comprimé pelliculé sécable",
+  "nb_produits_maroc": 18
+ },
+ "PAROXETINE": {
+  "display": "Paroxétine",
+  "names": [
+   "paroxetine"
+  ],
+  "ar": [
+   "باروكسيتين"
+  ],
+  "cls": "Antidépresseur (ISRS)",
+  "terms": [
+   [
+    "isrs",
+    "class"
+   ],
+   [
+    "antidepresseurs",
+    "class"
+   ],
+   [
+    "paroxetine",
+    "name"
+   ]
+  ],
+  "reference_product": "DEROXAT 20 mg, comprimé pelliculé sécable",
+  "nb_produits_maroc": 18
+ },
+ "KETOPROFENE": {
+  "display": "Kétoprofène",
+  "names": [
+   "ketoprofene",
+   "ketoprofen"
+  ],
+  "ar": [
+   "كيتوبروفين"
+  ],
+  "cls": "AINS",
+  "terms": [
+   [
+    "anti-inflammatoires non steroidiens",
+    "class"
+   ],
+   [
+    "aines",
+    "class"
+   ],
+   [
+    "ketoprofene",
+    "name"
+   ],
+   [
+    "ketoprofen",
+    "name"
+   ]
+  ],
+  "reference_product": "BI PROFENID LP 100 mg, comprimé sécable à libération prolongée",
+  "nb_produits_maroc": 17
+ },
+ "ESTRADIOL": {
+  "display": "Estradiol",
+  "names": [
+   "estradiol",
+   "oestradiol"
+  ],
+  "ar": [
+   "إستراديول"
+  ],
+  "cls": "Estrogène",
+  "terms": [
+   [
+    "estrogenes",
+    "class"
+   ],
+   [
+    "estradiol",
+    "name"
+   ],
+   [
+    "oestradiol",
+    "name"
+   ]
+  ],
+  "reference_product": "ESTRADIOL EXELTIS 10 microgrammes, comprimé vaginal",
+  "nb_produits_maroc": 17
+ },
+ "DONEPEZIL": {
+  "display": "Donépézil",
+  "names": [
+   "donepezil"
+  ],
+  "ar": [
+   "دونيبيزيل"
+  ],
+  "cls": "Anti-Alzheimer",
+  "terms": [
+   [
+    "anticholinesterasiques",
+    "class"
+   ],
+   [
+    "donepezil",
+    "name"
+   ]
+  ],
+  "reference_product": "ARICEPT 10 mg, comprimé orodispersible",
+  "nb_produits_maroc": 17
+ },
+ "LETROZOLE": {
+  "display": "Létrozole",
+  "names": [
+   "letrozole"
+  ],
+  "ar": [
+   "ليتروزول"
+  ],
+  "cls": "Hormonothérapie (anti-aromatase)",
+  "terms": [
+   [
+    "inhibiteurs de l'aromatase",
+    "class"
+   ],
+   [
+    "letrozole",
+    "name"
+   ]
+  ],
+  "reference_product": "FEMARA 2,5 mg, comprimé pelliculé",
+  "nb_produits_maroc": 17
+ },
+ "AMISULPRIDE": {
+  "display": "Amisulpride",
+  "names": [
+   "amisulpride"
+  ],
+  "ar": [
+   "أميسولبريد"
+  ],
+  "cls": "Antipsychotique",
+  "terms": [
+   [
+    "antipsychotiques",
+    "class"
+   ],
+   [
+    "neuroleptiques",
+    "class"
+   ],
+   [
+    "amisulpride",
+    "name"
+   ]
+  ],
+  "reference_product": "AMISULPRIDE ARROW LAB 200 mg, comprimé sécable",
+  "nb_produits_maroc": 16
+ },
+ "CODEINE": {
+  "display": "Codéine",
+  "names": [
+   "codeine"
+  ],
+  "ar": [
+   "كوديين"
+  ],
+  "cls": "Antalgique/antitussif opioïde",
+  "terms": [
+   [
+    "opioides",
+    "class"
+   ],
+   [
+    "morphiniques",
+    "class"
+   ],
+   [
+    "codeine",
+    "name"
+   ]
+  ],
+  "reference_product": "PADERYL 19,5 mg, comprimé enrobé",
+  "nb_produits_maroc": 16
+ },
+ "SPIRAMYCINE": {
+  "display": "Spiramycine",
+  "names": [
+   "spiramycine"
+  ],
+  "ar": [
+   "سبيراميسين"
+  ],
+  "cls": "Antibiotique (macrolide)",
+  "terms": [
+   [
+    "macrolides",
+    "class"
+   ],
+   [
+    "spiramycine",
+    "name"
+   ]
+  ],
+  "reference_product": "ROVAMYCINE 1 500 000 UI, comprimé pelliculé",
+  "nb_produits_maroc": 16
+ },
+ "ONDANSETRON": {
+  "display": "Ondansétron",
+  "names": [
+   "ondansetron"
+  ],
+  "ar": [
+   "أوندانسيترون"
+  ],
+  "cls": "Antiémétique",
+  "terms": [
+   [
+    "antiemetiques",
+    "class"
+   ],
+   [
+    "setrons",
+    "class"
+   ],
+   [
+    "ondansetron",
+    "name"
+   ]
+  ],
+  "reference_product": "ONDANSETRON ARROW 8 mg, comprimé orodispersible",
+  "nb_produits_maroc": 16
+ },
+ "ACIDE TIAPROFENIQUE": {
+  "display": "Acide tiaprofénique",
+  "names": [
+   "acide tiaprofenique",
+   "tiaprofenique"
+  ],
+  "ar": [
+   "حمض تيابروفينيك"
+  ],
+  "cls": "AINS",
+  "terms": [
+   [
+    "anti-inflammatoires non steroidiens",
+    "class"
+   ],
+   [
+    "aines",
+    "class"
+   ],
+   [
+    "acide tiaprofenique",
+    "name"
+   ],
+   [
+    "tiaprofenique",
+    "name"
+   ]
+  ],
+  "reference_product": "SURGAM 100 mg, comprimé sécable",
+  "nb_produits_maroc": 15
+ },
+ "GLICLAZIDE": {
+  "display": "Gliclazide",
+  "names": [
+   "gliclazide"
+  ],
+  "ar": [
+   "جليكلازيد"
+  ],
+  "cls": "Antidiabétique (sulfamide)",
+  "terms": [
+   [
+    "sulfamides hypoglycemiants",
+    "class"
+   ],
+   [
+    "sulfamides",
+    "class"
+   ],
+   [
+    "gliclazide",
+    "name"
+   ]
+  ],
+  "reference_product": "DIAMICRON 60 mg, comprimé sécable à libération modifiée",
+  "nb_produits_maroc": 14
+ },
+ "PIROXICAM": {
+  "display": "Piroxicam",
+  "names": [
+   "piroxicam"
+  ],
+  "ar": [
+   "بيروكسيكام"
+  ],
+  "cls": "AINS",
+  "terms": [
+   [
+    "anti-inflammatoires non steroidiens",
+    "class"
+   ],
+   [
+    "aines",
+    "class"
+   ],
+   [
+    "piroxicam",
+    "name"
+   ]
+  ],
+  "reference_product": "PIROXICAM EG 20 mg, gélule",
+  "nb_produits_maroc": 14
+ },
+ "ZOLPIDEM": {
+  "display": "Zolpidem",
+  "names": [
+   "zolpidem"
+  ],
+  "ar": [
+   "زولبيديم"
+  ],
+  "cls": "Hypnotique",
+  "terms": [
+   [
+    "hypnotiques",
+    "class"
+   ],
+   [
+    "sedatifs",
+    "class"
+   ],
+   [
+    "zolpidem",
+    "name"
+   ]
+  ],
+  "reference_product": "STILNOX 10 mg, comprimé pelliculé sécable",
+  "nb_produits_maroc": 14
+ },
+ "PRAVASTATINE": {
+  "display": "Pravastatine",
+  "names": [
+   "pravastatine"
+  ],
+  "ar": [
+   "برافاستاتين"
+  ],
+  "cls": "Hypolipémiant (statine)",
+  "terms": [
+   [
+    "statines",
+    "class"
+   ],
+   [
+    "statine",
+    "class"
+   ],
+   [
+    "pravastatine",
+    "name"
+   ]
+  ],
+  "reference_product": "PRAVASTATINE ACCORD 10 mg, comprimé",
+  "nb_produits_maroc": 13
+ },
+ "TRIMETHOPRIME": {
+  "display": "Triméthoprime",
+  "names": [
+   "trimethoprime",
+   "trimethoprim"
+  ],
+  "ar": [
+   "تريميثوبريم"
+  ],
+  "cls": "Antibiotique",
+  "terms": [
+   [
+    "antibiotiques",
+    "class"
+   ],
+   [
+    "trimethoprime",
+    "name"
+   ],
+   [
+    "trimethoprim",
+    "name"
+   ]
+  ],
+  "reference_product": "DELPRIM 300 mg, comprimé sécable",
+  "nb_produits_maroc": 13
+ },
+ "LAMIVUDINE": {
+  "display": "Lamivudine",
+  "names": [
+   "lamivudine"
+  ],
+  "ar": [
+   "لاميفودين"
+  ],
+  "cls": "Antiviral",
+  "terms": [
+   [
+    "antiviraux",
+    "class"
+   ],
+   [
+    "lamivudine",
+    "name"
+   ]
+  ],
+  "reference_product": "LAMIVUDINE ARROW 150 mg, comprimé pelliculé sécable",
+  "nb_produits_maroc": 12
+ },
+ "PROGESTERONE": {
+  "display": "Progestérone",
+  "names": [
+   "progesterone"
+  ],
+  "ar": [
+   "بروجيستيرون"
+  ],
+  "cls": "Hormone (progestatif)",
+  "terms": [
+   [
+    "progestatifs",
+    "class"
+   ],
+   [
+    "progesterone",
+    "name"
+   ]
+  ],
+  "reference_product": "AMELGEN 400 mg, ovule",
+  "nb_produits_maroc": 12
+ },
+ "BUDESONIDE": {
+  "display": "Budésonide",
+  "names": [
+   "budesonide"
+  ],
+  "ar": [
+   "بوديزونيد"
+  ],
+  "cls": "Corticoïde inhalé",
+  "terms": [
+   [
+    "corticoides",
+    "class"
+   ],
+   [
+    "corticosteroides",
+    "class"
+   ],
+   [
+    "budesonide",
+    "name"
+   ]
+  ],
+  "reference_product": "BUDESONIDE ARROW 0,5 mg/2 ml, suspension pour inhalation par nébuliseur en récipient unidose",
+  "nb_produits_maroc": 12
+ },
+ "REPAGLINIDE": {
+  "display": "Répaglinide",
+  "names": [
+   "repaglinide"
+  ],
+  "ar": [
+   "ريباغلينيد"
+  ],
+  "cls": "Antidiabétique (glinide)",
+  "terms": [
+   [
+    "glinides",
+    "class"
+   ],
+   [
+    "repaglinide",
+    "name"
+   ]
+  ],
+  "reference_product": "REPAGLINIDE ARROW LAB 0,5 mg, comprimé",
+  "nb_produits_maroc": 12
+ },
+ "FENTANYL": {
+  "display": "Fentanyl",
+  "names": [
+   "fentanyl"
+  ],
+  "ar": [
+   "فنتانيل"
+  ],
+  "cls": "Antalgique opioïde",
+  "terms": [
+   [
+    "opioides",
+    "class"
+   ],
+   [
+    "morphiniques",
+    "class"
+   ],
+   [
+    "fentanyl",
+    "name"
+   ]
+  ],
+  "reference_product": "ABSTRAL 100 microgrammes, comprimé sublingual",
+  "nb_produits_maroc": 12
+ },
+ "ETORICOXIB": {
+  "display": "Étoricoxib",
+  "names": [
+   "etoricoxib"
+  ],
+  "ar": [
+   "إيتوريكوكسيب"
+  ],
+  "cls": "AINS (coxib)",
+  "terms": [
+   [
+    "anti-inflammatoires non steroidiens",
+    "class"
+   ],
+   [
+    "aines",
+    "class"
+   ],
+   [
+    "coxibs",
+    "class"
+   ],
+   [
+    "etoricoxib",
+    "name"
+   ]
+  ],
+  "reference_product": "ARCOXIA 30 mg, comprimé pelliculé",
+  "nb_produits_maroc": 12
+ },
+ "ERYTHROMYCINE": {
+  "display": "Érythromycine",
+  "names": [
+   "erythromycine",
+   "erythromycin"
+  ],
+  "ar": [
+   "إريثروميسين"
+  ],
+  "cls": "Antibiotique (macrolide)",
+  "terms": [
+   [
+    "macrolides",
+    "class"
+   ],
+   [
+    "erythromycine",
+    "name"
+   ],
+   [
+    "erythromycin",
+    "name"
+   ]
+  ],
+  "reference_product": "ERYTHROGEL 4 %, gel pour application cutanée",
+  "nb_produits_maroc": 12
+ },
+ "BICALUTAMIDE": {
+  "display": "Bicalutamide",
+  "names": [
+   "bicalutamide"
+  ],
+  "ar": [
+   "بيكالوتاميد"
+  ],
+  "cls": "Hormonothérapie (antiandrogène)",
+  "terms": [
+   [
+    "antiandrogenes",
+    "class"
+   ],
+   [
+    "bicalutamide",
+    "name"
+   ]
+  ],
+  "reference_product": "BICALUTAMIDE ACCORD 50 mg, comprimé pelliculé",
+  "nb_produits_maroc": 12
+ },
+ "CYPROHEPTADINE": {
+  "display": "Cyproheptadine",
+  "names": [
+   "cyproheptadine"
+  ],
+  "ar": [
+   "سيبروهيبتادين"
+  ],
+  "cls": "Antihistaminique",
+  "terms": [
+   [
+    "antihistaminiques",
+    "class"
+   ],
+   [
+    "cyproheptadine",
+    "name"
+   ]
+  ],
+  "reference_product": "PERIACTINE 4 mg, comprimé",
+  "nb_produits_maroc": 11
+ },
+ "DESOGESTREL": {
+  "display": "Désogestrel",
+  "names": [
+   "desogestrel"
+  ],
+  "ar": [
+   "ديزوجيستريل"
+  ],
+  "cls": "Progestatif (contraceptif)",
+  "terms": [
+   [
+    "progestatifs",
+    "class"
+   ],
+   [
+    "contraceptifs",
+    "class"
+   ],
+   [
+    "desogestrel",
+    "name"
+   ]
+  ],
+  "reference_product": "ANTIGONE 75 microgrammes, comprimé pelliculé",
+  "nb_produits_maroc": 11
+ },
+ "FLUOXETINE": {
+  "display": "Fluoxétine",
+  "names": [
+   "fluoxetine"
+  ],
+  "ar": [
+   "فلوكسيتين"
+  ],
+  "cls": "Antidépresseur (ISRS)",
+  "terms": [
+   [
+    "isrs",
+    "class"
+   ],
+   [
+    "antidepresseurs",
+    "class"
+   ],
+   [
+    "fluoxetine",
+    "name"
+   ]
+  ],
+  "reference_product": "FLUOXETINE ACCORD 20 mg, gélule",
+  "nb_produits_maroc": 11
+ },
+ "NIFEDIPINE": {
+  "display": "Nifédipine",
+  "names": [
+   "nifedipine"
+  ],
+  "ar": [
+   "نيفيديبين"
+  ],
+  "cls": "Inhibiteur calcique",
+  "terms": [
+   [
+    "inhibiteurs calciques",
+    "class"
+   ],
+   [
+    "antagonistes du calcium",
+    "class"
+   ],
+   [
+    "dihydropyridines",
+    "class"
+   ],
+   [
+    "nifedipine",
+    "name"
+   ]
+  ],
+  "reference_product": "MAPAKNA LP 20 mg, comprimé à libération prolongée",
+  "nb_produits_maroc": 11
+ },
+ "VILDAGLIPTINE": {
+  "display": "Vildagliptine",
+  "names": [
+   "vildagliptine"
+  ],
+  "ar": [
+   "فيلداغليبتين"
+  ],
+  "cls": "Antidiabétique (gliptine)",
+  "terms": [
+   [
+    "gliptines",
+    "class"
+   ],
+   [
+    "vildagliptine",
+    "name"
+   ]
+  ],
+  "reference_product": "VILDAGLIPTINE ACCORD 50 mg, comprimé",
+  "nb_produits_maroc": 11
+ },
+ "VENLAFAXINE": {
+  "display": "Venlafaxine",
+  "names": [
+   "venlafaxine"
+  ],
+  "ar": [
+   "فينلافاكسين"
+  ],
+  "cls": "Antidépresseur (IRSNa)",
+  "terms": [
+   [
+    "antidepresseurs",
+    "class"
+   ],
+   [
+    "venlafaxine",
+    "name"
+   ]
+  ],
+  "reference_product": "EFFEXOR L.P. 37,5 mg, gélule à libération prolongée",
+  "nb_produits_maroc": 10
+ },
+ "TAMSULOSINE": {
+  "display": "Tamsulosine",
+  "names": [
+   "tamsulosine"
+  ],
+  "ar": [
+   "تامسولوزين"
+  ],
+  "cls": "Alpha-bloquant (prostate)",
+  "terms": [
+   [
+    "alpha-bloquants",
+    "class"
+   ],
+   [
+    "tamsulosine",
+    "name"
+   ]
+  ],
+  "reference_product": "OMEXEL L.P. 0,4 mg, comprimé pelliculé à libération prolongée",
+  "nb_produits_maroc": 10
+ },
+ "SERTRALINE": {
+  "display": "Sertraline",
+  "names": [
+   "sertraline"
+  ],
+  "ar": [
+   "سيرترالين"
+  ],
+  "cls": "Antidépresseur (ISRS)",
+  "terms": [
+   [
+    "isrs",
+    "class"
+   ],
+   [
+    "antidepresseurs",
+    "class"
+   ],
+   [
+    "sertraline",
+    "name"
+   ]
+  ],
+  "reference_product": "SERTRALINE ALMUS 50 mg, gélule",
+  "nb_produits_maroc": 10
+ },
+ "INDOMETACINE": {
+  "display": "Indométacine",
+  "names": [
+   "indometacine",
+   "indomethacine"
+  ],
+  "ar": [
+   "إندوميتاسين"
+  ],
+  "cls": "AINS",
+  "terms": [
+   [
+    "anti-inflammatoires non steroidiens",
+    "class"
+   ],
+   [
+    "aines",
+    "class"
+   ],
+   [
+    "indometacine",
+    "name"
+   ],
+   [
+    "indomethacine",
+    "name"
+   ]
+  ],
+  "reference_product": "CHRONO-INDOCID 75 mg, gélule",
+  "nb_produits_maroc": 10
+ },
+ "HYDROCORTISONE": {
+  "display": "Hydrocortisone",
+  "names": [
+   "hydrocortisone"
+  ],
+  "ar": [
+   "هيدروكورتيزون"
+  ],
+  "cls": "Corticoïde",
+  "terms": [
+   [
+    "corticoides",
+    "class"
+   ],
+   [
+    "corticosteroides",
+    "class"
+   ],
+   [
+    "glucocorticoides",
+    "class"
+   ],
+   [
+    "hydrocortisone",
+    "name"
+   ]
+  ],
+  "reference_product": "HYDROCORTISONE ROUSSEL 10 mg, comprimé sécable",
+  "nb_produits_maroc": 10
+ },
+ "ANASTROZOLE": {
+  "display": "Anastrozole",
+  "names": [
+   "anastrozole"
+  ],
+  "ar": [
+   "أناستروزول"
+  ],
+  "cls": "Hormonothérapie (anti-aromatase)",
+  "terms": [
+   [
+    "inhibiteurs de l'aromatase",
+    "class"
+   ],
+   [
+    "anastrozole",
+    "name"
+   ]
+  ],
+  "reference_product": "ANASTROZOLE ACCORD 1 mg, comprimé pelliculé",
+  "nb_produits_maroc": 10
+ },
+ "ATENOLOL": {
+  "display": "Aténolol",
+  "names": [
+   "atenolol"
+  ],
+  "ar": [
+   "أتينولول"
+  ],
+  "cls": "Bêtabloquant",
+  "terms": [
+   [
+    "beta-bloquants",
+    "class"
+   ],
+   [
+    "betabloquants",
+    "class"
+   ],
+   [
+    "atenolol",
+    "name"
+   ]
+  ],
+  "reference_product": "ATENOLOL ARROW 50 mg, comprimé pelliculé sécable",
+  "nb_produits_maroc": 10
+ },
+ "DEFERASIROX": {
+  "display": "Déférasirox",
+  "names": [
+   "deferasirox"
+  ],
+  "ar": [
+   "ديفيراسيروكس"
+  ],
+  "cls": "Chélateur du fer",
+  "terms": [
+   [
+    "chelateurs du fer",
+    "class"
+   ],
+   [
+    "deferasirox",
+    "name"
+   ]
+  ],
+  "reference_product": "DEFERASIROX ARROW 180 mg, comprimé pelliculé",
+  "nb_produits_maroc": 10
+ },
+ "CELECOXIB": {
+  "display": "Célécoxib",
+  "names": [
+   "celecoxib"
+  ],
+  "ar": [
+   "سيليكوكسيب"
+  ],
+  "cls": "AINS (coxib)",
+  "terms": [
+   [
+    "anti-inflammatoires non steroidiens",
+    "class"
+   ],
+   [
+    "aines",
+    "class"
+   ],
+   [
+    "coxibs",
+    "class"
+   ],
+   [
+    "celecoxib",
+    "name"
+   ]
+  ],
+  "reference_product": "CELEBREX 100 mg, gélule",
+  "nb_produits_maroc": 10
+ },
+ "BICLOTYMOL": {
+  "display": "Biclotymol",
+  "names": [
+   "biclotymol"
+  ],
+  "ar": [
+   "بيكلوتيمول"
+  ],
+  "cls": "Antiseptique de la gorge",
+  "terms": [
+   [
+    "antiseptiques",
+    "class"
+   ],
+   [
+    "biclotymol",
+    "name"
+   ]
+  ],
+  "reference_product": "HEXASPRAY FRUITS EXOTIQUES, collutoire en flacon pressurisé",
+  "nb_produits_maroc": 10
+ },
+ "CEFIXIME": {
+  "display": "Céfixime",
+  "names": [
+   "cefixime"
+  ],
+  "ar": [
+   "سيفيكسيم"
+  ],
+  "cls": "Antibiotique (céphalosporine)",
+  "terms": [
+   [
+    "cephalosporines",
+    "class"
+   ],
+   [
+    "beta-lactamines",
+    "class"
+   ],
+   [
+    "cefixime",
+    "name"
+   ]
+  ],
+  "reference_product": "CEFIXIME ALMUS 200 mg, comprimé pelliculé",
+  "nb_produits_maroc": 9
+ },
+ "TELMISARTAN": {
+  "display": "Telmisartan",
+  "names": [
+   "telmisartan"
+  ],
+  "ar": [
+   "تيلميسارتان"
+  ],
+  "cls": "Antihypertenseur (ARA II)",
+  "terms": [
+   [
+    "sartans",
+    "class"
+   ],
+   [
+    "telmisartan",
+    "name"
+   ]
+  ],
+  "reference_product": "TELMISARTAN ARROW 80 mg, comprimé sécable",
+  "nb_produits_maroc": 9
+ },
+ "METOCLOPRAMIDE": {
+  "display": "Métoclopramide",
+  "names": [
+   "metoclopramide"
+  ],
+  "ar": [
+   "ميتوكلوبراميد"
+  ],
+  "cls": "Antiémétique",
+  "terms": [
+   [
+    "antiemetiques",
+    "class"
+   ],
+   [
+    "metoclopramide",
+    "name"
+   ]
+  ],
+  "reference_product": "METOCLOPRAMIDE SANDOZ 10 mg, comprimé sécable",
+  "nb_produits_maroc": 9
+ },
+ "SULPIRIDE": {
+  "display": "Sulpiride",
+  "names": [
+   "sulpiride"
+  ],
+  "ar": [
+   "سولبيريد"
+  ],
+  "cls": "Antipsychotique",
+  "terms": [
+   [
+    "antipsychotiques",
+    "class"
+   ],
+   [
+    "neuroleptiques",
+    "class"
+   ],
+   [
+    "sulpiride",
+    "name"
+   ]
+  ],
+  "reference_product": "DOGMATIL 200 mg, comprimé sécable",
+  "nb_produits_maroc": 8
+ },
+ "THIOCOLCHICOSIDE": {
+  "display": "Thiocolchicoside",
+  "names": [
+   "thiocolchicoside"
+  ],
+  "ar": [
+   "ثيوكولشيكوزيد"
+  ],
+  "cls": "Myorelaxant",
+  "terms": [
+   [
+    "myorelaxants",
+    "class"
+   ],
+   [
+    "thiocolchicoside",
+    "name"
+   ]
+  ],
+  "reference_product": "MIOREL 4 mg, gélule",
+  "nb_produits_maroc": 8
+ },
+ "THEOPHYLLINE": {
+  "display": "Théophylline",
+  "names": [
+   "theophylline"
+  ],
+  "ar": [
+   "ثيوفيلين"
+  ],
+  "cls": "Bronchodilatateur",
+  "terms": [
+   [
+    "xanthines",
+    "class"
+   ],
+   [
+    "theophylline",
+    "name"
+   ]
+  ],
+  "reference_product": "DILATRANE 100 mg, gélule à libération prolongée",
+  "nb_produits_maroc": 8
+ },
+ "FENOFIBRATE": {
+  "display": "Fénofibrate",
+  "names": [
+   "fenofibrate"
+  ],
+  "ar": [
+   "فينوفيبرات"
+  ],
+  "cls": "Hypolipémiant (fibrate)",
+  "terms": [
+   [
+    "fibrates",
+    "class"
+   ],
+   [
+    "fenofibrate",
+    "name"
+   ]
+  ],
+  "reference_product": "FEGENOR 140 mg, gélule",
+  "nb_produits_maroc": 8
+ },
+ "ENALAPRIL": {
+  "display": "Énalapril",
+  "names": [
+   "enalapril"
+  ],
+  "ar": [
+   "إينالابريل"
+  ],
+  "cls": "Antihypertenseur (IEC)",
+  "terms": [
+   [
+    "iec",
+    "class"
+   ],
+   [
+    "inhibiteurs de l'enzyme de conversion",
+    "class"
+   ],
+   [
+    "enalapril",
+    "name"
+   ]
+  ],
+  "reference_product": "ENALAPRIL ACCORD 20 mg, comprimé",
+  "nb_produits_maroc": 8
+ },
+ "DIHYDROERGOTAMINE": {
+  "display": "Dihydroergotamine",
+  "names": [
+   "dihydroergotamine"
+  ],
+  "ar": [
+   "ديهيدروإرغوتامين"
+  ],
+  "cls": "Antimigraineux",
+  "terms": [
+   [
+    "derives de l'ergot de seigle",
+    "class"
+   ],
+   [
+    "alcaloides de l'ergot",
+    "class"
+   ],
+   [
+    "dihydroergotamine",
+    "name"
+   ]
+  ],
+  "reference_product": "DIERGOSPRAY 4 mg/ml, solution pour pulvérisation nasale",
+  "nb_produits_maroc": 8
+ },
+ "ACIDE ASCORBIQUE": {
+  "display": "Acide ascorbique (vitamine C)",
+  "names": [
+   "acide ascorbique",
+   "vitamine c",
+   "ascorbic acid"
+  ],
+  "ar": [
+   "فيتامين س",
+   "فيتامين c",
+   "حمض الأسكوربيك"
+  ],
+  "cls": "Vitamine",
+  "terms": [
+   [
+    "vitamines",
+    "class"
+   ],
+   [
+    "acide ascorbique",
+    "name"
+   ],
+   [
+    "vitamine c",
+    "name"
+   ],
+   [
+    "ascorbic acid",
+    "name"
+   ]
+  ],
+  "reference_product": "LAROSCORBINE 1 g, comprimé effervescent",
+  "nb_produits_maroc": 8
+ }
+}

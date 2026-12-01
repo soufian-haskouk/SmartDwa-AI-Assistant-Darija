@@ -373,7 +373,7 @@ TROPHIRES,brand_first_token,fr,PARACETAMOL,True,cnops,trophires,TRFRS
 EAU POUR PREPARATION INJECTABLE,dci_other,fr,OUT:EAU POUR PREPARATION INJECTABLE,False,cnops-out,eau pour preparation injectable,BRBRBRTNKTBL
 OXALIPLATINE,dci_other,fr,OUT:OXALIPLATINE,False,cnops-out,oxaliplatine,KSLBLTN
 VILOXAZINE,dci_other,fr,OUT:VILOXAZINE,False,cnops-out,viloxazine,FLKSN
-FLUCONAZOLE,dci_other,fr,OUT:FLUCONAZOLE,False,cnops-out,fluconazole,FLKNSL
+FLUCONAZOLE,dci,fr,FLUCONAZOLE,False,cnops,fluconazole,FLKNSL
 CEFACLOR,dci_other,fr,OUT:CEFACLOR,False,cnops-out,cefaclor,SFKLR
 BENFLUOREX,dci_other,fr,OUT:BENFLUOREX,False,cnops-out,benfluorex,BNFLRKS
 LANSOPRAZOLE,dci_other,fr,OUT:LANSOPRAZOLE,False,cnops-out,lansoprazole,LNSBRSL
@@ -387,9 +387,9 @@ GLIBENCLAMIDE,dci_other,fr,OUT:GLIBENCLAMIDE,False,cnops-out,glibenclamide,KLBNK
 FORMOCORTAL,dci_other,fr,OUT:FORMOCORTAL,False,cnops-out,formocortal,FRMKRTL
 GENTAMICINE,dci_other,fr,OUT:GENTAMICINE,False,cnops-out,gentamicine,KNTMSN
 INSULINE HUMAINE,dci_other,fr,OUT:INSULINE HUMAINE,False,cnops-out,insuline humaine,NSLNMN
-GLIMEPIRIDE,dci_other,fr,OUT:GLIMEPIRIDE,False,cnops-out,glimepiride,KLMBRD
+GLIMEPIRIDE,dci,fr,GLIMEPIRIDE,False,cnops,glimepiride,KLMBRD
 SULFASALAZINE,dci_other,fr,OUT:SULFASALAZINE,False,cnops-out,sulfasalazine,SLFSLSN
-THEOPHYLLINE,dci_other,fr,OUT:THEOPHYLLINE,False,cnops-out,theophylline,TFLN
+THEOPHYLLINE,dci,fr,THEOPHYLLINE,False,cnops,theophylline,TFLN
 BUTOCONAZOLE,dci_other,fr,OUT:BUTOCONAZOLE,False,cnops-out,butoconazole,BTKNSL
 BEVACIZUMAB,dci_other,fr,OUT:BEVACIZUMAB,False,cnops-out,bevacizumab,BFSMB
 ENOXAPARINE,dci_other,fr,OUT:ENOXAPARINE,False,cnops-out,enoxaparine,NKSBRN
@@ -400,27 +400,27 @@ PROPOFOL,dci_other,fr,OUT:PROPOFOL,False,cnops-out,propofol,BRBFL
 CICLOSPORINE,dci_other,fr,OUT:CICLOSPORINE,False,cnops-out,ciclosporine,SKLSBRN
 ACIDE FUSIDIQUE,dci_other,fr,OUT:ACIDE FUSIDIQUE,False,cnops-out,acide fusidique,SDFSDK
 CLOTRIMAZOLE,dci_other,fr,OUT:CLOTRIMAZOLE,False,cnops-out,clotrimazole,KLTRMSL
-CIPROFLOXACINE,dci_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,ciprofloxacine,SBRFLKSN
+CIPROFLOXACINE,dci,fr,CIPROFLOXACINE,False,cnops,ciprofloxacine,SBRFLKSN
 DIOSMINE,dci_other,fr,OUT:DIOSMINE,False,cnops-out,diosmine,DSMN
 SENOSIDES CALCIQUES,dci_other,fr,OUT:SENOSIDES CALCIQUES,False,cnops-out,senosides calciques,SNSDSKLSKS
-ROSUVASTATINE,dci_other,fr,OUT:ROSUVASTATINE,False,cnops-out,rosuvastatine,RSFSTN
+ROSUVASTATINE,dci,fr,ROSUVASTATINE,False,cnops,rosuvastatine,RSFSTN
 CILAZAPRIL,dci_other,fr,OUT:CILAZAPRIL,False,cnops-out,cilazapril,SLSBRL
-GLICLAZIDE,dci_other,fr,OUT:GLICLAZIDE,False,cnops-out,gliclazide,KLKLSD
+GLICLAZIDE,dci,fr,GLICLAZIDE,False,cnops,gliclazide,KLKLSD
 CARBAMAZEPINE,dci_other,fr,OUT:CARBAMAZEPINE,False,cnops-out,carbamazepine,KRBMSBN
 CEFALEXINE,dci_other,fr,OUT:CEFALEXINE,False,cnops-out,cefalexine,SFLKSN
 LENALIDOMIDE,dci_other,fr,OUT:LENALIDOMIDE,False,cnops-out,lenalidomide,LNLDMD
-SIMVASTATINE,dci_other,fr,OUT:SIMVASTATINE,False,cnops-out,simvastatine,SMFSTN
+SIMVASTATINE,dci,fr,SIMVASTATINE,False,cnops,simvastatine,SMFSTN
 BROMOGALACTOGLUCONATE DE CALCIUM,dci_other,fr,OUT:BROMOGALACTOGLUCONATE DE CALCIUM,False,cnops-out,bromogalactogluconate de calcium,BRMKLKTKLKNTDKLSM
 ACIDE ASCORBIQUE (VITAMINE C),dci_other,fr,OUT:ACIDE ASCORBIQUE VITAMINE C,False,cnops-out,acide ascorbique vitamine c,SDSKRBKFTMNK
 LACTULOSE,dci_other,fr,OUT:LACTULOSE,False,cnops-out,lactulose,LKTLS
 TADALAFIL,dci_other,fr,OUT:TADALAFIL,False,cnops-out,tadalafil,TDLFL
 PEROXYDE DE BENZOYLE,dci_other,fr,OUT:PEROXYDE DE BENZOYLE,False,cnops-out,peroxyde de benzoyle,BRKSDBNSL
 NICOTINE,dci_other,fr,OUT:NICOTINE,False,cnops-out,nicotine,NKTN
-VALPROATE DE SODIUM,dci_other,fr,OUT:VALPROATE DE SODIUM,False,cnops-out,valproate de sodium,FLBRTDSDM
+VALPROATE DE SODIUM,dci,fr,VALPROATE DE SODIUM,False,cnops,valproate de sodium,FLBRTDSDM
 CYTARABINE,dci_other,fr,OUT:CYTARABINE,False,cnops-out,cytarabine,KTRBN
 FLUMAZENIL,dci_other,fr,OUT:FLUMAZENIL,False,cnops-out,flumazenil,FLMSNL
 POLYVIDONE IODEE,dci_other,fr,OUT:POLYVIDONE IODEE,False,cnops-out,polyvidone iodee,BLFDND
-CARVEDILOL,dci_other,fr,OUT:CARVEDILOL,False,cnops-out,carvedilol,KRFDL
+CARVEDILOL,dci,fr,CARVEDILOL,False,cnops,carvedilol,KRFDL
 PROPIONATE DE CLOBETASOL,dci_other,fr,OUT:PROPIONATE DE CLOBETASOL,False,cnops-out,propionate de clobetasol,BRBNTDKLBTSL
 BROMHEXINE,dci_other,fr,OUT:BROMHEXINE,False,cnops-out,bromhexine,BRMKSN
 CLOMIPRAMINE,dci_other,fr,OUT:CLOMIPRAMINE,False,cnops-out,clomipramine,KLMBRMN
@@ -437,54 +437,54 @@ VACCIN ANTI-HEPATITE B,dci_other,fr,OUT:VACCIN ANTI HEPATITE B,False,cnops-out,v
 CARBIMAZOLE,dci_other,fr,OUT:CARBIMAZOLE,False,cnops-out,carbimazole,KRBMSL
 BIMATOPROST,dci_other,fr,OUT:BIMATOPROST,False,cnops-out,bimatoprost,BMTBRST
 MORPHINE,dci_other,fr,OUT:MORPHINE,False,cnops-out,morphine,MRFN
-PAROXETINE,dci_other,fr,OUT:PAROXETINE,False,cnops-out,paroxetine,BRKSTN
-SERTRALINE,dci_other,fr,OUT:SERTRALINE,False,cnops-out,sertraline,SRTRLN
+PAROXETINE,dci,fr,PAROXETINE,False,cnops,paroxetine,BRKSTN
+SERTRALINE,dci,fr,SERTRALINE,False,cnops,sertraline,SRTRLN
 ACIDE ZOLEDRONIQUE,dci_other,fr,OUT:ACIDE ZOLEDRONIQUE,False,cnops-out,acide zoledronique,SDSLDRNK
 FLUCLOXACILLINE,dci_other,fr,OUT:FLUCLOXACILLINE,False,cnops-out,flucloxacilline,FLKLKSLN
 AMPICILLINE,dci_other,fr,OUT:AMPICILLINE,False,cnops-out,ampicilline,MBSLN
 FORMOTEROL,dci_other,fr,OUT:FORMOTEROL,False,cnops-out,formoterol,FRMTRL
 OXYBUPROCAINE,dci_other,fr,OUT:OXYBUPROCAINE,False,cnops-out,oxybuprocaine,KSBRKN
-ONDANSETRON,dci_other,fr,OUT:ONDANSETRON,False,cnops-out,ondansetron,NDNSTRN
-METRONIDAZOLE,dci_other,fr,OUT:METRONIDAZOLE,False,cnops-out,metronidazole,MTRNDSL
+ONDANSETRON,dci,fr,ONDANSETRON,False,cnops,ondansetron,NDNSTRN
+METRONIDAZOLE,dci,fr,METRONIDAZOLE,False,cnops,metronidazole,MTRNDSL
 IOPROMIDE,dci_other,fr,OUT:IOPROMIDE,False,cnops-out,iopromide,BRMD
-ESTRADIOL,dci_other,fr,OUT:ESTRADIOL,False,cnops-out,estradiol,STRDL
+ESTRADIOL,dci,fr,ESTRADIOL,False,cnops,estradiol,STRDL
 TIOTROPIUM,dci_other,fr,OUT:TIOTROPIUM,False,cnops-out,tiotropium,TRBM
 MULTIPLE,dci_other,fr,OUT:MULTIPLE,False,cnops-out,multiple,MLTBL
 INTERFERON ALFA-2B,dci_other,fr,OUT:INTERFERON ALFA 2B,False,cnops-out,interferon alfa 2b,NTRFRNLFB
 LEVOMEPROMAZINE,dci_other,fr,OUT:LEVOMEPROMAZINE,False,cnops-out,levomepromazine,LFMBRMSN
-ZOLPIDEM,dci_other,fr,OUT:ZOLPIDEM,False,cnops-out,zolpidem,SLBDM
+ZOLPIDEM,dci,fr,ZOLPIDEM,False,cnops,zolpidem,SLBDM
 PANTOPRAZOLE,dci_other,fr,OUT:PANTOPRAZOLE,False,cnops-out,pantoprazole,BNTBRSL
 GANIRELIX,dci_other,fr,OUT:GANIRELIX,False,cnops-out,ganirelix,KNRLKS
 LATANOPROST,dci_other,fr,OUT:LATANOPROST,False,cnops-out,latanoprost,LTNBRST
 SOUCHE HOMEOPATHIQUE,dci_other,fr,OUT:SOUCHE HOMEOPATHIQUE,False,cnops-out,souche homeopathique,SMBTK
-INDAPAMIDE,dci_other,fr,OUT:INDAPAMIDE,False,cnops-out,indapamide,NDBMD
+INDAPAMIDE,dci,fr,INDAPAMIDE,False,cnops,indapamide,NDBMD
 LACIDIPINE,dci_other,fr,OUT:LACIDIPINE,False,cnops-out,lacidipine,LSDBN
 ZIDOVUDINE,dci_other,fr,OUT:ZIDOVUDINE,False,cnops-out,zidovudine,SDFDN
 ETOPOSIDE,dci_other,fr,OUT:ETOPOSIDE,False,cnops-out,etoposide,TBSD
-DEXAMETHASONE,dci_other,fr,OUT:DEXAMETHASONE,False,cnops-out,dexamethasone,DKSMTSN
+DEXAMETHASONE,dci,fr,DEXAMETHASONE,False,cnops,dexamethasone,DKSMTSN
 PHLOROGLUCINOL,dci_other,fr,OUT:PHLOROGLUCINOL,False,cnops-out,phloroglucinol,FLRKLSNL
 CONCENTRE POUR DIALYSE PERITONEALE,dci_other,fr,OUT:CONCENTRE POUR DIALYSE PERITONEALE,False,cnops-out,concentre pour dialyse peritoneale,KNSNTRBRDLSBRTNL
 ALFACALCIDOL,dci_other,fr,OUT:ALFACALCIDOL,False,cnops-out,alfacalcidol,LFKLSDL
-DORZOLAMIDE,dci_other,fr,OUT:DORZOLAMIDE,False,cnops-out,dorzolamide,DRSLMD
+DORZOLAMIDE,dci,fr,DORZOLAMIDE,False,cnops,dorzolamide,DRSLMD
 GOSERELINE,dci_other,fr,OUT:GOSERELINE,False,cnops-out,gosereline,KSRLN
 RANITIDINE,dci_other,fr,OUT:RANITIDINE,False,cnops-out,ranitidine,RNTDN
 BEMIPARINE,dci_other,fr,OUT:BEMIPARINE,False,cnops-out,bemiparine,BMBRN
 NIFUROXAZIDE,dci_other,fr,OUT:NIFUROXAZIDE,False,cnops-out,nifuroxazide,NFRKSD
 LEVOFLOXACINE,dci_other,fr,OUT:LEVOFLOXACINE,False,cnops-out,levofloxacine,LFLKSN
-CARBOCYSTEINE,dci_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,carbocysteine,KRBKSTN
+CARBOCYSTEINE,dci,fr,CARBOCYSTEINE,False,cnops,carbocysteine,KRBKSTN
 FOLINATE DE CALCIUM,dci_other,fr,OUT:FOLINATE DE CALCIUM,False,cnops-out,folinate de calcium,FLNTDKLSM
 VACCIN R.O.R,dci_other,fr,OUT:VACCIN R O R,False,cnops-out,vaccin r o r,FKSNR
-AMISULPRIDE,dci_other,fr,OUT:AMISULPRIDE,False,cnops-out,amisulpride,MSLBRD
-PIROXICAM,dci_other,fr,OUT:PIROXICAM,False,cnops-out,piroxicam,BRKSKM
-VALSARTAN,dci_other,fr,OUT:VALSARTAN,False,cnops-out,valsartan,FLSRTN
+AMISULPRIDE,dci,fr,AMISULPRIDE,False,cnops,amisulpride,MSLBRD
+PIROXICAM,dci,fr,PIROXICAM,False,cnops,piroxicam,BRKSKM
+VALSARTAN,dci,fr,VALSARTAN,False,cnops,valsartan,FLSRTN
 CONCENTRE POUR HEMODIALYSE,dci_other,fr,OUT:CONCENTRE POUR HEMODIALYSE,False,cnops-out,concentre pour hemodialyse,KNSNTRBRMDLS
-PRAVASTATINE,dci_other,fr,OUT:PRAVASTATINE,False,cnops-out,pravastatine,BRFSTN
+PRAVASTATINE,dci,fr,PRAVASTATINE,False,cnops,pravastatine,BRFSTN
 FOLLITROPINE ALFA,dci_other,fr,OUT:FOLLITROPINE ALFA,False,cnops-out,follitropine alfa,FLTRBNLF
 TRIAMCINOLONE,dci_other,fr,OUT:TRIAMCINOLONE,False,cnops-out,triamcinolone,TRMSNLN
 SOTALOL,dci_other,fr,OUT:SOTALOL,False,cnops-out,sotalol,STL
 LORAZEPAM,dci_other,fr,OUT:LORAZEPAM,False,cnops-out,lorazepam,LRSBM
 VACCIN D.T.COQ.P,dci_other,fr,OUT:VACCIN D T COQ P,False,cnops-out,vaccin d t coq p,FKSNDTKB
-LETROZOLE,dci_other,fr,OUT:LETROZOLE,False,cnops-out,letrozole,LTRSL
+LETROZOLE,dci,fr,LETROZOLE,False,cnops,letrozole,LTRSL
 TAMOXIFENE,dci_other,fr,OUT:TAMOXIFENE,False,cnops-out,tamoxifene,TMKSFN
 OCTREOTIDE,dci_other,fr,OUT:OCTREOTIDE,False,cnops-out,octreotide,KTRTD
 TROLAMINE,dci_other,fr,OUT:TROLAMINE,False,cnops-out,trolamine,TRLMN
@@ -493,10 +493,10 @@ MONTELUKAST,dci_other,fr,OUT:MONTELUKAST,False,cnops-out,montelukast,MNTLKST
 CALCIUM,dci_other,fr,OUT:CALCIUM,False,cnops-out,calcium,KLSM
 CITRULINE MALEATE,dci_other,fr,OUT:CITRULINE MALEATE,False,cnops-out,citruline maleate,STRLNMLT
 COMPLEXE OSSEINE HYDROXYAPATITE,dci_other,fr,OUT:COMPLEXE OSSEINE HYDROXYAPATITE,False,cnops-out,complexe osseine hydroxyapatite,KMBLKSNDRKSBT
-ENALAPRIL,dci_other,fr,OUT:ENALAPRIL,False,cnops-out,enalapril,NLBRL
+ENALAPRIL,dci,fr,ENALAPRIL,False,cnops,enalapril,NLBRL
 BECLOMETASONE,dci_other,fr,OUT:BECLOMETASONE,False,cnops-out,beclometasone,BKLMTSN
 THIAMPHENICOL,dci_other,fr,OUT:THIAMPHENICOL,False,cnops-out,thiamphenicol,TMFNKL
-RAMIPRIL,dci_other,fr,OUT:RAMIPRIL,False,cnops-out,ramipril,RMBRL
+RAMIPRIL,dci,fr,RAMIPRIL,False,cnops,ramipril,RMBRL
 DOXYCYCLINE,dci_other,fr,OUT:DOXYCYCLINE,False,cnops-out,doxycycline,DKSKLN
 DOPAMINE,dci_other,fr,OUT:DOPAMINE,False,cnops-out,dopamine,DBMN
 EFAVIRENZ,dci_other,fr,OUT:EFAVIRENZ,False,cnops-out,efavirenz,FRNS
@@ -507,28 +507,28 @@ CEFADROXIL,dci_other,fr,OUT:CEFADROXIL,False,cnops-out,cefadroxil,SFDRKSL
 PROMESTRIENE,dci_other,fr,OUT:PROMESTRIENE,False,cnops-out,promestriene,BRMSTRN
 CARTEOLOL,dci_other,fr,OUT:CARTEOLOL,False,cnops-out,carteolol,KRTL
 PIROXICAM BETA CYCLODEXTRINE,dci_other,fr,OUT:PIROXICAM BETA CYCLODEXTRINE,False,cnops-out,piroxicam beta cyclodextrine,BRKSKMBTKLDKSTRN
-ESOMEPRAZOLE,dci_other,fr,OUT:ESOMEPRAZOLE,False,cnops-out,esomeprazole,SMBRSL
+ESOMEPRAZOLE,dci,fr,ESOMEPRAZOLE,False,cnops,esomeprazole,SMBRSL
 MULTIVITAMINES ET MINERAUX,dci_other,fr,OUT:MULTIVITAMINES ET MINERAUX,False,cnops-out,multivitamines et mineraux,MLTFTMNSTMNRKS
 TRIPTORELINE,dci_other,fr,OUT:TRIPTORELINE,False,cnops-out,triptoreline,TRBTRLN
-RISPERIDONE,dci_other,fr,OUT:RISPERIDONE,False,cnops-out,risperidone,RSBRDN
+RISPERIDONE,dci,fr,RISPERIDONE,False,cnops,risperidone,RSBRDN
 FLUOCINONIDE,dci_other,fr,OUT:FLUOCINONIDE,False,cnops-out,fluocinonide,FLSND
-TERBINAFINE,dci_other,fr,OUT:TERBINAFINE,False,cnops-out,terbinafine,TRBNFN
+TERBINAFINE,dci,fr,TERBINAFINE,False,cnops,terbinafine,TRBNFN
 CHLORPHENOXAMINE,dci_other,fr,OUT:CHLORPHENOXAMINE,False,cnops-out,chlorphenoxamine,SLRFNKSMN
 FOLLITROPINE BETA,dci_other,fr,OUT:FOLLITROPINE BETA,False,cnops-out,follitropine beta,FLTRBNBT
 ATOMOXETINE,dci_other,fr,OUT:ATOMOXETINE,False,cnops-out,atomoxetine,TMKSTN
 OFLOXACINE,dci_other,fr,OUT:OFLOXACINE,False,cnops-out,ofloxacine,FLKSN
 TINZAPARINE,dci_other,fr,OUT:TINZAPARINE,False,cnops-out,tinzaparine,TNSBRN
 THIOPENTAL,dci_other,fr,OUT:THIOPENTAL,False,cnops-out,thiopental,TBNTL
-CYPROHEPTADINE,dci_other,fr,OUT:CYPROHEPTADINE,False,cnops-out,cyproheptadine,KBRBTDN
-MELOXICAM,dci_other,fr,OUT:MELOXICAM,False,cnops-out,meloxicam,MLKSKM
-ERYTHROMYCINE,dci_other,fr,OUT:ERYTHROMYCINE,False,cnops-out,erythromycine,RTRMSN
+CYPROHEPTADINE,dci,fr,CYPROHEPTADINE,False,cnops,cyproheptadine,KBRBTDN
+MELOXICAM,dci,fr,MELOXICAM,False,cnops,meloxicam,MLKSKM
+ERYTHROMYCINE,dci,fr,ERYTHROMYCINE,False,cnops,erythromycine,RTRMSN
 PHENOXYMETHYLPENICILLINE,dci_other,fr,OUT:PHENOXYMETHYLPENICILLINE,False,cnops-out,phenoxymethylpenicilline,FNKSMTLBNSLN
 ROXITHROMYCINE,dci_other,fr,OUT:ROXITHROMYCINE,False,cnops-out,roxithromycine,RKSTRMSN
 VITAMINES,dci_other,fr,OUT:VITAMINES,False,cnops-out,vitamines,FTMNS
 XYLOMETAZOLINE,dci_other,fr,OUT:XYLOMETAZOLINE,False,cnops-out,xylometazoline,KSLMTSLN
 ELTROMBOPAG,dci_other,fr,OUT:ELTROMBOPAG,False,cnops-out,eltrombopag,LTRMBK
 VACCIN ANTIMENINGOCOCCIQUE A ET C,dci_other,fr,OUT:VACCIN ANTIMENINGOCOCCIQUE A ET C,False,cnops-out,vaccin antimeningococcique a et c,FKSNTMNKSKTK
-ATENOLOL,dci_other,fr,OUT:ATENOLOL,False,cnops-out,atenolol,TNL
+ATENOLOL,dci,fr,ATENOLOL,False,cnops,atenolol,TNL
 MIVACURIUM,dci_other,fr,OUT:MIVACURIUM,False,cnops-out,mivacurium,MFKRM
 CLOBAZAM,dci_other,fr,OUT:CLOBAZAM,False,cnops-out,clobazam,KLBSM
 VINORELBINE,dci_other,fr,OUT:VINORELBINE,False,cnops-out,vinorelbine,FNRLBN
@@ -536,10 +536,10 @@ LYMECYCLINE,dci_other,fr,OUT:LYMECYCLINE,False,cnops-out,lymecycline,LMKLN
 VARDENAFIL,dci_other,fr,OUT:VARDENAFIL,False,cnops-out,vardenafil,FRDNFL
 N-BUTYL HYOSCINE,dci_other,fr,OUT:N BUTYL HYOSCINE,False,cnops-out,n butyl hyoscine,NBTLSN
 MUPIROCINE,dci_other,fr,OUT:MUPIROCINE,False,cnops-out,mupirocine,MBRSN
-SPIRAMYCINE,dci_other,fr,OUT:SPIRAMYCINE,False,cnops-out,spiramycine,SBRMSN
+SPIRAMYCINE,dci,fr,SPIRAMYCINE,False,cnops,spiramycine,SBRMSN
 CETUXIMAB,dci_other,fr,OUT:CETUXIMAB,False,cnops-out,cetuximab,STKSMB
 ALOE VERA,dci_other,fr,OUT:ALOE VERA,False,cnops-out,aloe vera,LFR
-ACIDE TIAPROFENIQUE,dci_other,fr,OUT:ACIDE TIAPROFENIQUE,False,cnops-out,acide tiaprofenique,SDTBRFNK
+ACIDE TIAPROFENIQUE,dci,fr,ACIDE TIAPROFENIQUE,False,cnops,acide tiaprofenique,SDTBRFNK
 NILOTINIB,dci_other,fr,OUT:NILOTINIB,False,cnops-out,nilotinib,NLTNB
 ECONAZOLE,dci_other,fr,OUT:ECONAZOLE,False,cnops-out,econazole,KNSL
 AMPHOLYTE G,dci_other,fr,OUT:AMPHOLYTE G,False,cnops-out,ampholyte g,MFLTK
@@ -552,7 +552,7 @@ INSULINE DETEMIR,dci_other,fr,OUT:INSULINE DETEMIR,False,cnops-out,insuline dete
 EPOETINE BETA,dci_other,fr,OUT:EPOETINE BETA,False,cnops-out,epoetine beta,BTNBT
 MEQUITAZINE,dci_other,fr,OUT:MEQUITAZINE,False,cnops-out,mequitazine,MKTSN
 CIMETIDINE,dci_other,fr,OUT:CIMETIDINE,False,cnops-out,cimetidine,SMTDN
-KETOPROFENE,dci_other,fr,OUT:KETOPROFENE,False,cnops-out,ketoprofene,KTBRFN
+KETOPROFENE,dci,fr,KETOPROFENE,False,cnops,ketoprofene,KTBRFN
 STAVUDINE,dci_other,fr,OUT:STAVUDINE,False,cnops-out,stavudine,STFDN
 ALBENDAZOLE,dci_other,fr,OUT:ALBENDAZOLE,False,cnops-out,albendazole,LBNDSL
 ARTICAINE,dci_other,fr,OUT:ARTICAINE,False,cnops-out,articaine,RTKN
@@ -565,20 +565,20 @@ DARBEPOETIN ALFA,dci_other,fr,OUT:DARBEPOETIN ALFA,False,cnops-out,darbepoetin a
 TOBRAMYCINE,dci_other,fr,OUT:TOBRAMYCINE,False,cnops-out,tobramycine,TBRMSN
 CEFPODOXIME,dci_other,fr,OUT:CEFPODOXIME,False,cnops-out,cefpodoxime,SFBDKSM
 PRIFINIUM,dci_other,fr,OUT:PRIFINIUM,False,cnops-out,prifinium,BRFNM
-FENOFIBRATE,dci_other,fr,OUT:FENOFIBRATE,False,cnops-out,fenofibrate,FNFBRT
-METOCLOPRAMIDE,dci_other,fr,OUT:METOCLOPRAMIDE,False,cnops-out,metoclopramide,MTKLBRMD
+FENOFIBRATE,dci,fr,FENOFIBRATE,False,cnops,fenofibrate,FNFBRT
+METOCLOPRAMIDE,dci,fr,METOCLOPRAMIDE,False,cnops,metoclopramide,MTKLBRMD
 FUROATE DE FLUTICASONE,dci_other,fr,OUT:FUROATE DE FLUTICASONE,False,cnops-out,furoate de fluticasone,FRTDFLTKSN
-BICLOTYMOL,dci_other,fr,OUT:BICLOTYMOL,False,cnops-out,biclotymol,BKLTML
+BICLOTYMOL,dci,fr,BICLOTYMOL,False,cnops,biclotymol,BKLTML
 CAPECITABINE,dci_other,fr,OUT:CAPECITABINE,False,cnops-out,capecitabine,KBSTBN
 TEMOZOLOMIDE,dci_other,fr,OUT:TEMOZOLOMIDE,False,cnops-out,temozolomide,TMSLMD
 EPOETINE ALFA,dci_other,fr,OUT:EPOETINE ALFA,False,cnops-out,epoetine alfa,BTNLF
 PIPOTIAZINE,dci_other,fr,OUT:PIPOTIAZINE,False,cnops-out,pipotiazine,BTSN
-TRAMADOL,dci_other,fr,OUT:TRAMADOL,False,cnops-out,tramadol,TRMDL
+TRAMADOL,dci,fr,TRAMADOL,False,cnops,tramadol,TRMDL
 ISOTRETINOINE,dci_other,fr,OUT:ISOTRETINOINE,False,cnops-out,isotretinoine,STRTN
 PIPERACILLINE,dci_other,fr,OUT:PIPERACILLINE,False,cnops-out,piperacilline,BRSLN
-SILDENAFIL,dci_other,fr,OUT:SILDENAFIL,False,cnops-out,sildenafil,SLDNFL
+SILDENAFIL,dci,fr,SILDENAFIL,False,cnops,sildenafil,SLDNFL
 ENTECAVIR,dci_other,fr,OUT:ENTECAVIR,False,cnops-out,entecavir,NTKFR
-INDOMETACINE,dci_other,fr,OUT:INDOMETACINE,False,cnops-out,indometacine,NDMTSN
+INDOMETACINE,dci,fr,INDOMETACINE,False,cnops,indometacine,NDMTSN
 NADROPARINE,dci_other,fr,OUT:NADROPARINE,False,cnops-out,nadroparine,NDRBRN
 PYRANTEL,dci_other,fr,OUT:PYRANTEL,False,cnops-out,pyrantel,BRNTL
 FLUOROURACIL,dci_other,fr,OUT:FLUOROURACIL,False,cnops-out,fluorouracil,FLRSL
@@ -586,13 +586,13 @@ GEMCITABINE,dci_other,fr,OUT:GEMCITABINE,False,cnops-out,gemcitabine,KMSTBN
 DOCETAXEL,dci_other,fr,OUT:DOCETAXEL,False,cnops-out,docetaxel,DSTKSL
 PACLITAXEL,dci_other,fr,OUT:PACLITAXEL,False,cnops-out,paclitaxel,BKLTKSL
 LEVOCETIRIZINE,dci_other,fr,OUT:LEVOCETIRIZINE,False,cnops-out,levocetirizine,LFSTRSN
-METHOTREXATE,dci_other,fr,OUT:METHOTREXATE,False,cnops-out,methotrexate,MTRKST
+METHOTREXATE,dci,fr,METHOTREXATE,False,cnops,methotrexate,MTRKST
 GLIPIZIDE,dci_other,fr,OUT:GLIPIZIDE,False,cnops-out,glipizide,KLBSD
 METHYLDOPA,dci_other,fr,OUT:METHYLDOPA,False,cnops-out,methyldopa,MTLDB
 BIFONAZOLE,dci_other,fr,OUT:BIFONAZOLE,False,cnops-out,bifonazole,BFNSL
 LANREOTIDE,dci_other,fr,OUT:LANREOTIDE,False,cnops-out,lanreotide,LNRTD
 INDINAVIR,dci_other,fr,OUT:INDINAVIR,False,cnops-out,indinavir,NDNFR
-REPAGLINIDE,dci_other,fr,OUT:REPAGLINIDE,False,cnops-out,repaglinide,RBKLND
+REPAGLINIDE,dci,fr,REPAGLINIDE,False,cnops,repaglinide,RBKLND
 CAMPHRE OFFICINAL,dci_other,fr,OUT:CAMPHRE OFFICINAL,False,cnops-out,camphre officinal,KMFRFSNL
 PREDNISONE,dci_other,fr,OUT:PREDNISONE,False,cnops-out,prednisone,BRDNSN
 EOSINE,dci_other,fr,OUT:EOSINE,False,cnops-out,eosine,SN
@@ -601,18 +601,18 @@ FLAVOXATE,dci_other,fr,OUT:FLAVOXATE,False,cnops-out,flavoxate,FLFKST
 OXACILLINE,dci_other,fr,OUT:OXACILLINE,False,cnops-out,oxacilline,KSLN
 CROMOGLYCATE DE SODIUM,dci_other,fr,OUT:CROMOGLYCATE DE SODIUM,False,cnops-out,cromoglycate de sodium,KRMKLKTDSDM
 METHYLPREDNISOLONE,dci_other,fr,OUT:METHYLPREDNISOLONE,False,cnops-out,methylprednisolone,MTLBRDNSLN
-NIFEDIPINE,dci_other,fr,OUT:NIFEDIPINE,False,cnops-out,nifedipine,NFDBN
+NIFEDIPINE,dci,fr,NIFEDIPINE,False,cnops,nifedipine,NFDBN
 BENZATHINE BENZYLPENICILLINE,dci_other,fr,OUT:BENZATHINE BENZYLPENICILLINE,False,cnops-out,benzathine benzylpenicilline,BNSTNBNSLBNSLN
 ATROPINE,dci_other,fr,OUT:ATROPINE,False,cnops-out,atropine,TRBN
 DEFLAZACORT,dci_other,fr,OUT:DEFLAZACORT,False,cnops-out,deflazacort,DFLSKRT
-DIHYDROERGOTAMINE,dci_other,fr,OUT:DIHYDROERGOTAMINE,False,cnops-out,dihydroergotamine,DRKTMN
+DIHYDROERGOTAMINE,dci,fr,DIHYDROERGOTAMINE,False,cnops,dihydroergotamine,DRKTMN
 LINCOMYCINE,dci_other,fr,OUT:LINCOMYCINE,False,cnops-out,lincomycine,LNKMSN
 NORFLOXACINE,dci_other,fr,OUT:NORFLOXACINE,False,cnops-out,norfloxacine,NRFLKSN
 OMOCONAZOLE,dci_other,fr,OUT:OMOCONAZOLE,False,cnops-out,omoconazole,MKNSL
 ELETRIPTAN,dci_other,fr,OUT:ELETRIPTAN,False,cnops-out,eletriptan,LTRBTN
 OXYTETRACYCLINE,dci_other,fr,OUT:OXYTETRACYCLINE,False,cnops-out,oxytetracycline,KSTRKLN
-HYDROCORTISONE,dci_other,fr,OUT:HYDROCORTISONE,False,cnops-out,hydrocortisone,DRKRTSN
-BETAMETHASONE,dci_other,fr,OUT:BETAMETHASONE,False,cnops-out,betamethasone,BTMTSN
+HYDROCORTISONE,dci,fr,HYDROCORTISONE,False,cnops,hydrocortisone,DRKRTSN
+BETAMETHASONE,dci,fr,BETAMETHASONE,False,cnops,betamethasone,BTMTSN
 ARIPIPRAZOLE,dci_other,fr,OUT:ARIPIPRAZOLE,False,cnops-out,aripiprazole,RBRSL
 BENPHOTHIAMINE,dci_other,fr,OUT:BENPHOTHIAMINE,False,cnops-out,benphothiamine,BNFTMN
 CAPTOPRIL,dci_other,fr,OUT:CAPTOPRIL,False,cnops-out,captopril,KBTBRL
@@ -632,12 +632,12 @@ TRIMEBUTINE,dci_other,fr,OUT:TRIMEBUTINE,False,cnops-out,trimebutine,TRMBTN
 CHLORURE DE SODIUM,dci_other,fr,OUT:CHLORURE DE SODIUM,False,cnops-out,chlorure de sodium,SLRDSDM
 ALFA-AMYLASE,dci_other,fr,OUT:ALFA AMYLASE,False,cnops-out,alfa amylase,LFMLS
 NEFOPAM,dci_other,fr,OUT:NEFOPAM,False,cnops-out,nefopam,NFBM
-FLUOXETINE,dci_other,fr,OUT:FLUOXETINE,False,cnops-out,fluoxetine,FLKSTN
+FLUOXETINE,dci,fr,FLUOXETINE,False,cnops,fluoxetine,FLKSTN
 IOXITALAMATE DE MEGLUMINE,dci_other,fr,OUT:IOXITALAMATE DE MEGLUMINE,False,cnops-out,ioxitalamate de meglumine,KSTLMTDMKLMN
 JOSAMYCINE,dci_other,fr,OUT:JOSAMYCINE,False,cnops-out,josamycine,KSMSN
 CETRIMIDE,dci_other,fr,OUT:CETRIMIDE,False,cnops-out,cetrimide,STRMD
 CYCLOPENTOLATE,dci_other,fr,OUT:CYCLOPENTOLATE,False,cnops-out,cyclopentolate,KLBNTLT
-BICALUTAMIDE,dci_other,fr,OUT:BICALUTAMIDE,False,cnops-out,bicalutamide,BKLTMD
+BICALUTAMIDE,dci,fr,BICALUTAMIDE,False,cnops,bicalutamide,BKLTMD
 DAUNORUBICINE,dci_other,fr,OUT:DAUNORUBICINE,False,cnops-out,daunorubicine,DNRBSN
 VANCOMYCINE,dci_other,fr,OUT:VANCOMYCINE,False,cnops-out,vancomycine,FNKMSN
 INOSINE ACEDOBENE DIMEPRANOL,dci_other,fr,OUT:INOSINE ACEDOBENE DIMEPRANOL,False,cnops-out,inosine acedobene dimepranol,NSNSDBNDMBRNL
@@ -662,7 +662,7 @@ MILNACIPRAN,dci_other,fr,OUT:MILNACIPRAN,False,cnops-out,milnacipran,MLNSBRN
 EXTRAIT FLUIDE DE FUMETTERE,dci_other,fr,OUT:EXTRAIT FLUIDE DE FUMETTERE,False,cnops-out,extrait fluide de fumettere,KSTRTFLDFMTR
 EPHEDRINE,dci_other,fr,OUT:EPHEDRINE,False,cnops-out,ephedrine,FDRN
 MINOCYCLINE,dci_other,fr,OUT:MINOCYCLINE,False,cnops-out,minocycline,MNKLN
-ESCITALOPRAM,dci_other,fr,OUT:ESCITALOPRAM,False,cnops-out,escitalopram,STLBRM
+ESCITALOPRAM,dci,fr,ESCITALOPRAM,False,cnops,escitalopram,STLBRM
 BUFLOMEDIL,dci_other,fr,OUT:BUFLOMEDIL,False,cnops-out,buflomedil,BFLMDL
 "VACCIN PENTAVALENT CONTRE 5 ROTAVIRUS REASSORTANTS (G1, G3, G4 ET P1)",dci_other,fr,OUT:VACCIN PENTAVALENT CONTRE 5 ROTAVIRUS REASSORTANTS G1 G3 G4 ET P1,False,cnops-out,vaccin pentavalent contre 5 rotavirus reassortants g1 g3 g4 et p1,FKSNBNTFLNTKNTRTFRSRSRTNTSKTB
 PAZOPANIB,dci_other,fr,OUT:PAZOPANIB,False,cnops-out,pazopanib,BSBNB
@@ -674,11 +674,11 @@ FENTICONAZOLE,dci_other,fr,OUT:FENTICONAZOLE,False,cnops-out,fenticonazole,FNTKN
 FLUDARABINE,dci_other,fr,OUT:FLUDARABINE,False,cnops-out,fludarabine,FLDRBN
 COLISTINE,dci_other,fr,OUT:COLISTINE,False,cnops-out,colistine,KLSTN
 SACCHAROMYCES BOULARDII,dci_other,fr,OUT:SACCHAROMYCES BOULARDII,False,cnops-out,saccharomyces boulardii,SKSRMSBLRD
-DILTIAZEM,dci_other,fr,OUT:DILTIAZEM,False,cnops-out,diltiazem,DLTSM
+DILTIAZEM,dci,fr,DILTIAZEM,False,cnops,diltiazem,DLTSM
 EPIRUBICINE,dci_other,fr,OUT:EPIRUBICINE,False,cnops-out,epirubicine,BRBSN
 IOXITALAMATE DE SODIUM,dci_other,fr,OUT:IOXITALAMATE DE SODIUM,False,cnops-out,ioxitalamate de sodium,KSTLMTDSDM
 LIDOCAINE,dci_other,fr,OUT:LIDOCAINE,False,cnops-out,lidocaine,LDKN
-THIOCOLCHICOSIDE,dci_other,fr,OUT:THIOCOLCHICOSIDE,False,cnops-out,thiocolchicoside,TKLSKSD
+THIOCOLCHICOSIDE,dci,fr,THIOCOLCHICOSIDE,False,cnops,thiocolchicoside,TKLSKSD
 IOBITRIDOL,dci_other,fr,OUT:IOBITRIDOL,False,cnops-out,iobitridol,BTRDL
 IOXAGLATE DE SODIUM ET DE MEGLUMINE,dci_other,fr,OUT:IOXAGLATE DE SODIUM ET DE MEGLUMINE,False,cnops-out,ioxaglate de sodium et de meglumine,KSKLTDSDMTDMKLMN
 CISATRACURIUM,dci_other,fr,OUT:CISATRACURIUM,False,cnops-out,cisatracurium,STRKRM
@@ -688,10 +688,10 @@ SERTACONAZOLE,dci_other,fr,OUT:SERTACONAZOLE,False,cnops-out,sertaconazole,SRTKN
 ERTAPENEME,dci_other,fr,OUT:ERTAPENEME,False,cnops-out,ertapeneme,RTBNM
 SEVOFLURANE,dci_other,fr,OUT:SEVOFLURANE,False,cnops-out,sevoflurane,SFLRN
 SULFADIAZINE,dci_other,fr,OUT:SULFADIAZINE,False,cnops-out,sulfadiazine,SLFDSN
-CEFIXIME,dci_other,fr,OUT:CEFIXIME,False,cnops-out,cefixime,SFKSM
+CEFIXIME,dci,fr,CEFIXIME,False,cnops,cefixime,SFKSM
 PHENYLBUTAZONE,dci_other,fr,OUT:PHENYLBUTAZONE,False,cnops-out,phenylbutazone,FNLBTSN
 ETAMSYLATE,dci_other,fr,OUT:ETAMSYLATE,False,cnops-out,etamsylate,TMSLT
-RIVAROXABAN,dci_other,fr,OUT:RIVAROXABAN,False,cnops-out,rivaroxaban,RFRKSBN
+RIVAROXABAN,dci,fr,RIVAROXABAN,False,cnops,rivaroxaban,RFRKSBN
 DISOPYRAMIDE,dci_other,fr,OUT:DISOPYRAMIDE,False,cnops-out,disopyramide,DSBRMD
 CIPROFIBRATE,dci_other,fr,OUT:CIPROFIBRATE,False,cnops-out,ciprofibrate,SBRFBRT
 ERYTHROPOIETINE HUMAINE,dci_other,fr,OUT:ERYTHROPOIETINE HUMAINE,False,cnops-out,erythropoietine humaine,RTRBTNMN
@@ -701,14 +701,14 @@ INOSINE PHOSPHATE DISODIQUE DIHYDRATE,dci_other,fr,OUT:INOSINE PHOSPHATE DISODIQ
 HYDROXYPROGESTERONE,dci_other,fr,OUT:HYDROXYPROGESTERONE,False,cnops-out,hydroxyprogesterone,DRKSBRKSTRN
 TETRACOSACTIDE,dci_other,fr,OUT:TETRACOSACTIDE,False,cnops-out,tetracosactide,TRKSKTD
 DUTASTERIDE,dci_other,fr,OUT:DUTASTERIDE,False,cnops-out,dutasteride,DTSTRD
-FENTANYL,dci_other,fr,OUT:FENTANYL,False,cnops-out,fentanyl,FNTNL
+FENTANYL,dci,fr,FENTANYL,False,cnops,fentanyl,FNTNL
 ALENDRONATE,dci_other,fr,OUT:ALENDRONATE,False,cnops-out,alendronate,LNDRNT
 ZOPICLONE,dci_other,fr,OUT:ZOPICLONE,False,cnops-out,zopiclone,SBKLN
-LAMIVUDINE,dci_other,fr,OUT:LAMIVUDINE,False,cnops-out,lamivudine,LMFDN
-LOSARTAN,dci_other,fr,OUT:LOSARTAN,False,cnops-out,losartan,LSRTN
+LAMIVUDINE,dci,fr,LAMIVUDINE,False,cnops,lamivudine,LMFDN
+LOSARTAN,dci,fr,LOSARTAN,False,cnops,losartan,LSRTN
 CEFUROXIME,dci_other,fr,OUT:CEFUROXIME,False,cnops-out,cefuroxime,SFRKSM
 BUPIVACAINE,dci_other,fr,OUT:BUPIVACAINE,False,cnops-out,bupivacaine,BFKN
-VENLAFAXINE,dci_other,fr,OUT:VENLAFAXINE,False,cnops-out,venlafaxine,FNLFKSN
+VENLAFAXINE,dci,fr,VENLAFAXINE,False,cnops,venlafaxine,FNLFKSN
 SOMATROPINE,dci_other,fr,OUT:SOMATROPINE,False,cnops-out,somatropine,SMTRBN
 AMOROLFINE,dci_other,fr,OUT:AMOROLFINE,False,cnops-out,amorolfine,MRLFN
 KANAMYCINE,dci_other,fr,OUT:KANAMYCINE,False,cnops-out,kanamycine,KNMSN
@@ -728,16 +728,16 @@ PROZAPINE,dci_other,fr,OUT:PROZAPINE,False,cnops-out,prozapine,BRSBN
 CHLORTETRACYCLINE,dci_other,fr,OUT:CHLORTETRACYCLINE,False,cnops-out,chlortetracycline,SLRTRKLN
 VACCIN ANTI-HEPATITE A ET B,dci_other,fr,OUT:VACCIN ANTI HEPATITE A ET B,False,cnops-out,vaccin anti hepatite a et b,FKSNTBTB
 CLADRIBINE,dci_other,fr,OUT:CLADRIBINE,False,cnops-out,cladribine,KLDRBN
-CLOPIDOGREL,dci_other,fr,OUT:CLOPIDOGREL,False,cnops-out,clopidogrel,KLBDKRL
-ETORICOXIB,dci_other,fr,OUT:ETORICOXIB,False,cnops-out,etoricoxib,TRKSB
+CLOPIDOGREL,dci,fr,CLOPIDOGREL,False,cnops,clopidogrel,KLBDKRL
+ETORICOXIB,dci,fr,ETORICOXIB,False,cnops,etoricoxib,TRKSB
 RISEDRONATE,dci_other,fr,OUT:RISEDRONATE,False,cnops-out,risedronate,RSDRNT
 TESTOSTERONE,dci_other,fr,OUT:TESTOSTERONE,False,cnops-out,testosterone,TSTSTRN
 PROMEGESTONE,dci_other,fr,OUT:PROMEGESTONE,False,cnops-out,promegestone,BRMKSTN
 SUMATRIPTAN,dci_other,fr,OUT:SUMATRIPTAN,False,cnops-out,sumatriptan,SMTRBTN
-TAMSULOSINE,dci_other,fr,OUT:TAMSULOSINE,False,cnops-out,tamsulosine,TMSLSN
+TAMSULOSINE,dci,fr,TAMSULOSINE,False,cnops,tamsulosine,TMSLSN
 PRAMIPEXOLE,dci_other,fr,OUT:PRAMIPEXOLE,False,cnops-out,pramipexole,BRMBKSL
 PYRIDOSTIGMINE,dci_other,fr,OUT:PYRIDOSTIGMINE,False,cnops-out,pyridostigmine,BRDSTKMN
-CODEINE,dci_other,fr,OUT:CODEINE,False,cnops-out,codeine,KDN
+CODEINE,dci,fr,CODEINE,False,cnops,codeine,KDN
 ALLOPURINOL,dci_other,fr,OUT:ALLOPURINOL,False,cnops-out,allopurinol,LBRNL
 POLYOSIDES PNEUMOCOCCIQUES,dci_other,fr,OUT:POLYOSIDES PNEUMOCOCCIQUES,False,cnops-out,polyosides pneumococciques,BLSDSBNMKSKS
 CLONIDINE,dci_other,fr,OUT:CLONIDINE,False,cnops-out,clonidine,KLNDN
@@ -748,7 +748,7 @@ EPTACOG ALPHA ACTIVE ( R FVII),dci_other,fr,OUT:EPTACOG ALPHA ACTIVE R FVII,Fals
 KETOTIFENE,dci_other,fr,OUT:KETOTIFENE,False,cnops-out,ketotifene,KTFN
 FACTEUR VIII,dci_other,fr,OUT:FACTEUR VIII,False,cnops-out,facteur viii,FKTRF
 TIEMONIUM,dci_other,fr,OUT:TIEMONIUM,False,cnops-out,tiemonium,TMNM
-BUDESONIDE,dci_other,fr,OUT:BUDESONIDE,False,cnops-out,budesonide,BDSND
+BUDESONIDE,dci,fr,BUDESONIDE,False,cnops,budesonide,BDSND
 ETHAMBUTOL,dci_other,fr,OUT:ETHAMBUTOL,False,cnops-out,ethambutol,TMBTL
 RANIBIZUMAB,dci_other,fr,OUT:RANIBIZUMAB,False,cnops-out,ranibizumab,RNBSMB
 NIMESULIDE,dci_other,fr,OUT:NIMESULIDE,False,cnops-out,nimesulide,NMSLD
@@ -780,7 +780,7 @@ SAQUINAVIR,dci_other,fr,OUT:SAQUINAVIR,False,cnops-out,saquinavir,SKNFR
 ASPARAGINASE,dci_other,fr,OUT:ASPARAGINASE,False,cnops-out,asparaginase,SBRKNS
 TRETINOINE,dci_other,fr,OUT:TRETINOINE,False,cnops-out,tretinoine,TRTN
 PHENOXYMETHYLPENICILLINE BENZATHINE,dci_other,fr,OUT:PHENOXYMETHYLPENICILLINE BENZATHINE,False,cnops-out,phenoxymethylpenicilline benzathine,FNKSMTLBNSLNBNSTN
-TIMOLOL,dci_other,fr,OUT:TIMOLOL,False,cnops-out,timolol,TML
+TIMOLOL,dci,fr,TIMOLOL,False,cnops,timolol,TML
 BUFEXAMAC,dci_other,fr,OUT:BUFEXAMAC,False,cnops-out,bufexamac,BFKSMK
 INTERFERON ALFA-2B PEGYLE,dci_other,fr,OUT:INTERFERON ALFA 2B PEGYLE,False,cnops-out,interferon alfa 2b pegyle,NTRFRNLFBKL
 FILGRASTIM,dci_other,fr,OUT:FILGRASTIM,False,cnops-out,filgrastim,FLKRSTM
@@ -796,7 +796,7 @@ TRIMETAZIDINE,dci_other,fr,OUT:TRIMETAZIDINE,False,cnops-out,trimetazidine,TRMTS
 MAGNESIUM PIDOLATE,dci_other,fr,OUT:MAGNESIUM PIDOLATE,False,cnops-out,magnesium pidolate,MKNSMBDLT
 BRINZOLAMIDE,dci_other,fr,OUT:BRINZOLAMIDE,False,cnops-out,brinzolamide,BRNSLMD
 COLCHICINE,dci_other,fr,OUT:COLCHICINE,False,cnops-out,colchicine,KLSN
-SULPIRIDE,dci_other,fr,OUT:SULPIRIDE,False,cnops-out,sulpiride,SLBRD
+SULPIRIDE,dci,fr,SULPIRIDE,False,cnops,sulpiride,SLBRD
 RALTEGRAVIR,dci_other,fr,OUT:RALTEGRAVIR,False,cnops-out,raltegravir,RLTKRFR
 CEFALOTINE,dci_other,fr,OUT:CEFALOTINE,False,cnops-out,cefalotine,SFLTN
 TINIDAZOLE,dci_other,fr,OUT:TINIDAZOLE,False,cnops-out,tinidazole,TNDSL
@@ -840,7 +840,7 @@ MYCOPHENOLATE MOFETIL,dci_other,fr,OUT:MYCOPHENOLATE MOFETIL,False,cnops-out,myc
 FLUPHENAZINE,dci_other,fr,OUT:FLUPHENAZINE,False,cnops-out,fluphenazine,FLFNSN
 CALCITONINE HUMAINE,dci_other,fr,OUT:CALCITONINE HUMAINE,False,cnops-out,calcitonine humaine,KLSTNMN
 DESOXIMETASONE,dci_other,fr,OUT:DESOXIMETASONE,False,cnops-out,desoximetasone,DSKSMTSN
-DONEPEZIL,dci_other,fr,OUT:DONEPEZIL,False,cnops-out,donepezil,DNBSL
+DONEPEZIL,dci,fr,DONEPEZIL,False,cnops,donepezil,DNBSL
 BUPRENORPHINE,dci_other,fr,OUT:BUPRENORPHINE,False,cnops-out,buprenorphine,BRNRFN
 HEXAMIDINE,dci_other,fr,OUT:HEXAMIDINE,False,cnops-out,hexamidine,KSMDN
 BUPROPION,dci_other,fr,OUT:BUPROPION,False,cnops-out,bupropion,BRBN
@@ -852,7 +852,7 @@ ACIDE TRANEXAMIQUE,dci_other,fr,OUT:ACIDE TRANEXAMIQUE,False,cnops-out,acide tra
 OXELADINE,dci_other,fr,OUT:OXELADINE,False,cnops-out,oxeladine,KSLDN
 ESTRIOL,dci_other,fr,OUT:ESTRIOL,False,cnops-out,estriol,STRL
 TIBOLONE,dci_other,fr,OUT:TIBOLONE,False,cnops-out,tibolone,TBLN
-OLANZAPINE,dci_other,fr,OUT:OLANZAPINE,False,cnops-out,olanzapine,LNSBN
+OLANZAPINE,dci,fr,OLANZAPINE,False,cnops,olanzapine,LNSBN
 PODOPHYLLOTOXINE,dci_other,fr,OUT:PODOPHYLLOTOXINE,False,cnops-out,podophyllotoxine,BDFLTKSN
 SULFATE DE BARYUM,dci_other,fr,OUT:SULFATE DE BARYUM,False,cnops-out,sulfate de baryum,SLFTDBRM
 ACETYLCYSTEINE,dci_other,fr,OUT:ACETYLCYSTEINE,False,cnops-out,acetylcysteine,STLKSTN
@@ -861,13 +861,13 @@ DESONIDE,dci_other,fr,OUT:DESONIDE,False,cnops-out,desonide,DSND
 LIDOCAINE PARAFORMALDEHYDE,dci_other,fr,OUT:LIDOCAINE PARAFORMALDEHYDE,False,cnops-out,lidocaine paraformaldehyde,LDKNBRFRMLD
 PROPERICIAZINE,dci_other,fr,OUT:PROPERICIAZINE,False,cnops-out,propericiazine,BRBRSN
 VACCIN ANTIGRIPPAL,dci_other,fr,OUT:VACCIN ANTIGRIPPAL,False,cnops-out,vaccin antigrippal,FKSNTKRBL
-DEFERASIROX,dci_other,fr,OUT:DEFERASIROX,False,cnops-out,deferasirox,DFRSRKS
+DEFERASIROX,dci,fr,DEFERASIROX,False,cnops,deferasirox,DFRSRKS
 VACCIN ANTI-STREPTOCOCCUS PNEUMONIAE,dci_other,fr,OUT:VACCIN ANTI STREPTOCOCCUS PNEUMONIAE,False,cnops-out,vaccin anti streptococcus pneumoniae,FKSNTSTRBTKSBNMN
 VALACICLOVIR,dci_other,fr,OUT:VALACICLOVIR,False,cnops-out,valaciclovir,FLSKLFR
 QUINAPRIL,dci_other,fr,OUT:QUINAPRIL,False,cnops-out,quinapril,KNBRL
 LEVETIRACETAM,dci_other,fr,OUT:LEVETIRACETAM,False,cnops-out,levetiracetam,LFTRSTM
 MACROGOL 4000,dci_other,fr,OUT:MACROGOL 4000,False,cnops-out,macrogol 4000,MKRKL
-ANASTROZOLE,dci_other,fr,OUT:ANASTROZOLE,False,cnops-out,anastrozole,NSTRSL
+ANASTROZOLE,dci,fr,ANASTROZOLE,False,cnops,anastrozole,NSTRSL
 MESALAZINE,dci_other,fr,OUT:MESALAZINE,False,cnops-out,mesalazine,MSLSN
 ACECLOFENAC,dci_other,fr,OUT:ACECLOFENAC,False,cnops-out,aceclofenac,SKLFNK
 PIRACETAM,dci_other,fr,OUT:PIRACETAM,False,cnops-out,piracetam,BRSTM
@@ -879,7 +879,7 @@ EXTRAIT DE GINKGO BILOBA,dci_other,fr,OUT:EXTRAIT DE GINKGO BILOBA,False,cnops-o
 MEPIVACAINE,dci_other,fr,OUT:MEPIVACAINE,False,cnops-out,mepivacaine,MBFKN
 ALKYLDIAMINOETHYLGLYCINE,dci_other,fr,OUT:ALKYLDIAMINOETHYLGLYCINE,False,cnops-out,alkyldiaminoethylglycine,LKLDMNTLKLSN
 ALPRAZOLAM,dci_other,fr,OUT:ALPRAZOLAM,False,cnops-out,alprazolam,LBRSLM
-TELMISARTAN,dci_other,fr,OUT:TELMISARTAN,False,cnops-out,telmisartan,TLMSRTN
+TELMISARTAN,dci,fr,TELMISARTAN,False,cnops,telmisartan,TLMSRTN
 BLEOMYCINE,dci_other,fr,OUT:BLEOMYCINE,False,cnops-out,bleomycine,BLMSN
 VACCIN D.T.P,dci_other,fr,OUT:VACCIN D T P,False,cnops-out,vaccin d t p,FKSNDTB
 ACITRETINE,dci_other,fr,OUT:ACITRETINE,False,cnops-out,acitretine,STRTN
@@ -898,7 +898,7 @@ NETILMICINE,dci_other,fr,OUT:NETILMICINE,False,cnops-out,netilmicine,NTLMSN
 INTERFERON ALFA-2A PEGYLE,dci_other,fr,OUT:INTERFERON ALFA 2A PEGYLE,False,cnops-out,interferon alfa 2a pegyle,NTRFRNLFBKL
 ISOTHIPENDYL,dci_other,fr,OUT:ISOTHIPENDYL,False,cnops-out,isothipendyl,STBNDL
 METOPROLOL,dci_other,fr,OUT:METOPROLOL,False,cnops-out,metoprolol,MTBRL
-VILDAGLIPTINE,dci_other,fr,OUT:VILDAGLIPTINE,False,cnops-out,vildagliptine,FLDKLBTN
+VILDAGLIPTINE,dci,fr,VILDAGLIPTINE,False,cnops,vildagliptine,FLDKLBTN
 GLYCERINE,dci_other,fr,OUT:GLYCERINE,False,cnops-out,glycerine,KLSRN
 VINCRISTINE,dci_other,fr,OUT:VINCRISTINE,False,cnops-out,vincristine,FNKRSTN
 SALCATONINE,dci_other,fr,OUT:SALCATONINE,False,cnops-out,salcatonine,SLKTN
@@ -977,11 +977,11 @@ ROSIGLITAZONE,dci_other,fr,OUT:ROSIGLITAZONE,False,cnops-out,rosiglitazone,RSKLT
 TUBERCULINE,dci_other,fr,OUT:TUBERCULINE,False,cnops-out,tuberculine,TBRKLN
 POVIDONE,dci_other,fr,OUT:POVIDONE,False,cnops-out,povidone,BFDN
 MACROGOL 3350,dci_other,fr,OUT:MACROGOL 3350,False,cnops-out,macrogol 3350,MKRKL
-OESTRADIOL,dci_other,fr,OUT:OESTRADIOL,False,cnops-out,oestradiol,STRDL
+OESTRADIOL,dci,fr,ESTRADIOL,False,cnops,oestradiol,STRDL
 GLUCONATE DE POTASSIUM,dci_other,fr,OUT:GLUCONATE DE POTASSIUM,False,cnops-out,gluconate de potassium,KLKNTDBTSM
 SITAGLIPTINE,dci_other,fr,OUT:SITAGLIPTINE,False,cnops-out,sitagliptine,STKLBTN
 SUCRALFATE,dci_other,fr,OUT:SUCRALFATE,False,cnops-out,sucralfate,SKRLFT
-CELECOXIB,dci_other,fr,OUT:CELECOXIB,False,cnops-out,celecoxib,SLKSB
+CELECOXIB,dci,fr,CELECOXIB,False,cnops,celecoxib,SLKSB
 THALIDOMIDE,dci_other,fr,OUT:THALIDOMIDE,False,cnops-out,thalidomide,TLDMD
 GLUCAGON,dci_other,fr,OUT:GLUCAGON,False,cnops-out,glucagon,KLKN
 GONADOTROPHINE CHORIONIQUE HUMAINE (HCG),dci_other,fr,OUT:GONADOTROPHINE CHORIONIQUE HUMAINE HCG,False,cnops-out,gonadotrophine chorionique humaine hcg,KNDTRFNSRNKMNK
@@ -1023,7 +1023,7 @@ ESTRAMUSTINE,dci_other,fr,OUT:ESTRAMUSTINE,False,cnops-out,estramustine,STRMSTN
 DIMENHYDRINATE,dci_other,fr,OUT:DIMENHYDRINATE,False,cnops-out,dimenhydrinate,DMNDRNT
 CLODRONATE DISODIQUE,dci_other,fr,OUT:CLODRONATE DISODIQUE,False,cnops-out,clodronate disodique,KLDRNTDSDK
 KETOROLAC,dci_other,fr,OUT:KETOROLAC,False,cnops-out,ketorolac,KTRLK
-PROGESTERONE,dci_other,fr,OUT:PROGESTERONE,False,cnops-out,progesterone,BRKSTRN
+PROGESTERONE,dci,fr,PROGESTERONE,False,cnops,progesterone,BRKSTRN
 HYPROMELLOSE,dci_other,fr,OUT:HYPROMELLOSE,False,cnops-out,hypromellose,BRMLS
 SULFURE DE SELENIUM,dci_other,fr,OUT:SULFURE DE SELENIUM,False,cnops-out,sulfure de selenium,SLFRDSLNM
 RILUZOLE,dci_other,fr,OUT:RILUZOLE,False,cnops-out,riluzole,RLSL
@@ -1154,7 +1154,7 @@ MEDROXYPROGESTERONE,dci_other,fr,OUT:MEDROXYPROGESTERONE,False,cnops-out,medroxy
 VACCIN D.T.COQ.P.HIB.HEPATITE B,dci_other,fr,OUT:VACCIN D T COQ P HIB HEPATITE B,False,cnops-out,vaccin d t coq p hib hepatite b,FKSNDTKBTB
 LAPATINIB,dci_other,fr,OUT:LAPATINIB,False,cnops-out,lapatinib,LBTNB
 PROTAMINE,dci_other,fr,OUT:PROTAMINE,False,cnops-out,protamine,BRTMN
-DESOGESTREL,dci_other,fr,OUT:DESOGESTREL,False,cnops-out,desogestrel,DSKSTRL
+DESOGESTREL,dci,fr,DESOGESTREL,False,cnops,desogestrel,DSKSTRL
 PIDOLATE DE MAGNESIUM,dci_other,fr,OUT:PIDOLATE DE MAGNESIUM,False,cnops-out,pidolate de magnesium,BDLTDMKNSM
 AZELASTINE,dci_other,fr,OUT:AZELASTINE,False,cnops-out,azelastine,SLSTN
 VACCIN ANTI-HAEMOPHILUS INFLUENZAE TYPE B,dci_other,fr,OUT:VACCIN ANTI HAEMOPHILUS INFLUENZAE TYPE B,False,cnops-out,vaccin anti haemophilus influenzae type b,FKSNTMFLSNFLNSTB
@@ -1188,11 +1188,11 @@ THIOTEPA,dci_other,fr,OUT:THIOTEPA,False,cnops-out,thiotepa,TB
 GEFITINIB,dci_other,fr,OUT:GEFITINIB,False,cnops-out,gefitinib,KFTNB
 VACCIN ANTI-VARICELLE,dci_other,fr,OUT:VACCIN ANTI VARICELLE,False,cnops-out,vaccin anti varicelle,FKSNTFRSL
 MESTEROLONE,dci_other,fr,OUT:MESTEROLONE,False,cnops-out,mesterolone,MSTRLN
-HYDROCHLOROTHIAZIDE,dci_other,fr,OUT:HYDROCHLOROTHIAZIDE,False,cnops-out,hydrochlorothiazide,DRSLRTSD
+HYDROCHLOROTHIAZIDE,dci,fr,HYDROCHLOROTHIAZIDE,False,cnops,hydrochlorothiazide,DRSLRTSD
 ANATOXINE TETANIQUE,dci_other,fr,OUT:ANATOXINE TETANIQUE,False,cnops-out,anatoxine tetanique,NTKSNTNK
 ENOXACINE,dci_other,fr,OUT:ENOXACINE,False,cnops-out,enoxacine,NKSN
 BICARBONATE DE POTASSIUM,dci_other,fr,OUT:BICARBONATE DE POTASSIUM,False,cnops-out,bicarbonate de potassium,BKRBNTDBTSM
-ABBOTICINE,brand_other,fr,OUT:ERYTHROMYCINE,False,cnops-out,abboticine,BTSN
+ABBOTICINE,brand,fr,ERYTHROMYCINE,False,cnops,abboticine,BTSN
 ABILIFY,brand_other,fr,OUT:ARIPIPRAZOLE,False,cnops-out,abilify,BLF
 ACCUPRIL,brand_other,fr,OUT:QUINAPRIL,False,cnops-out,accupril,KBRL
 ACEPRIL,brand_other,fr,OUT:PERINDOPRIL,False,cnops-out,acepril,SBRL
@@ -1225,22 +1225,22 @@ ACTONEL PLUS CALCIUM D,brand_other,fr,OUT:ACIDE RISEDRONIQUE CALCIUM COLECALCIFE
 ACUILIX,brand_other,fr,OUT:QUINAPRIL HYDROCHLOROTHIAZIDE,False,cnops-out,acuilix,KLKS
 ACULAR,brand_other,fr,OUT:KETOROLAC,False,cnops-out,acular,KLR
 ACUPAN,brand_other,fr,OUT:NEFOPAM,False,cnops-out,acupan,KBN
-ADALATE,brand_other,fr,OUT:NIFEDIPINE,False,cnops-out,adalate,DLT
-ADALATE RETARD,brand_other,fr,OUT:NIFEDIPINE,False,cnops-out,adalate retard,DLTRTRD
+ADALATE,brand,fr,NIFEDIPINE,False,cnops,adalate,DLT
+ADALATE RETARD,brand,fr,NIFEDIPINE,False,cnops,adalate retard,DLTRTRD
 ADENOCYNENESINE,brand_other,fr,OUT:SOUCHE HOMEOPATHIQUE,False,cnops-out,adenocynenesine,DNKNSN
 ADEPAL,brand_other,fr,OUT:LEVONORGESTREL ETHINYLESTRADIOL,False,cnops-out,adepal,DBL
-ADEX,brand_other,fr,OUT:INDAPAMIDE,False,cnops-out,adex,DKS
-ADIZEM,brand_other,fr,OUT:DILTIAZEM,False,cnops-out,adizem,DSM
+ADEX,brand,fr,INDAPAMIDE,False,cnops,adex,DKS
+ADIZEM,brand,fr,DILTIAZEM,False,cnops,adizem,DSM
 ADRENALINE,brand_other,fr,OUT:EPINEPHRINE,False,cnops-out,adrenaline,DRNLN
 ADRIBLASTINE,brand_other,fr,OUT:DOXORUBICINE,False,cnops-out,adriblastine,DRBLSTN
 ADRIBLASTINE RD,brand_other,fr,OUT:DOXORUBICINE,False,cnops-out,adriblastine rd,DRBLSTNRD
 ADRONAT,brand_other,fr,OUT:ALENDRONATE,False,cnops-out,adronat,DRNT
 AERIUS,brand_other,fr,OUT:DESLORATADINE,False,cnops-out,aerius,RS
-AEROMAX,brand_other,fr,OUT:BUDESONIDE,False,cnops-out,aeromax,RMKS
+AEROMAX,brand,fr,BUDESONIDE,False,cnops,aeromax,RMKS
 AERRANE,brand_other,fr,OUT:ISOFLURANE,False,cnops-out,aerrane,RN
 AFINITOR,brand_other,fr,OUT:EVEROLIMUS,False,cnops-out,afinitor,FNTR
 AGIDERM,brand_other,fr,OUT:ACIDE FUSIDIQUE,False,cnops-out,agiderm,KDRM
-AGLIM,brand_other,fr,OUT:GLIMEPIRIDE,False,cnops-out,aglim,KLM
+AGLIM,brand,fr,GLIMEPIRIDE,False,cnops,aglim,KLM
 AGRASTAT,brand_other,fr,OUT:TIROFIBAN,False,cnops-out,agrastat,KRST
 AGREAL,brand_other,fr,OUT:VERALIPRIDE,False,cnops-out,agreal,KRL
 AGRIPPAL VACCIN,brand_other,fr,OUT:VACCIN ANTIGRIPPAL,False,cnops-out,agrippal vaccin,KRBLFKSN
@@ -1253,10 +1253,10 @@ ALDACTAZINE,brand_other,fr,OUT:SPIRONOLACTONE ALTIZIDE,False,cnops-out,aldactazi
 ALDACTONE,brand_other,fr,OUT:SPIRONOLACTONE,False,cnops-out,aldactone,LDKTN
 ALDOMET,brand_other,fr,OUT:METHYLDOPA,False,cnops-out,aldomet,LDMT
 ALDOPA,brand_other,fr,OUT:METHYLDOPA,False,cnops-out,aldopa,LDB
-ALDYZINE,brand_other,fr,OUT:DEXAMETHASONE,False,cnops-out,aldyzine,LDSN
+ALDYZINE,brand,fr,DEXAMETHASONE,False,cnops,aldyzine,LDSN
 ALFACAR,brand_other,fr,OUT:SUCRALFATE,False,cnops-out,alfacar,LFKR
 ALFACEFAL,brand_other,fr,OUT:CEFACLOR,False,cnops-out,alfacefal,LFSFL
-ALFAPROXINE,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,alfaproxine,LFBRKSN
+ALFAPROXINE,brand,fr,CIPROFLOXACINE,False,cnops,alfaproxine,LFBRKSN
 ALFATIL,brand_other,fr,OUT:CEFACLOR,False,cnops-out,alfatil,LFTL
 ALFATIL LP,brand_other,fr,OUT:CEFACLOR,False,cnops-out,alfatil lp,LFTLB
 ALGICON,brand_other,fr,OUT:ALGINATE DE MAGNESIUM HYDROXYDE D ALUMINIUM,False,cnops-out,algicon,LKN
@@ -1264,7 +1264,7 @@ ALGINE,brand_other,fr,OUT:ALGINATE DE SODIUM BICARBONATE DE SODIUM ADULTE,False,
 ALGIPAN BAUME,brand_other,fr,OUT:CAPSICINE HISTAMINE MEPHENESINE,False,cnops-out,algipan baume,LKBNBM
 ALGIXENE,brand_other,fr,OUT:NAPROXENE,False,cnops-out,algixene,LKSN
 ALIMTA,brand_other,fr,OUT:PEMETREXED,False,cnops-out,alimta,LMT
-ALIVIAR,brand_other,fr,OUT:SULPIRIDE,False,cnops-out,aliviar,LFR
+ALIVIAR,brand,fr,SULPIRIDE,False,cnops,aliviar,LFR
 ALKERAN,brand_other,fr,OUT:MELPHALAN,False,cnops-out,alkeran,LKRN
 ALLERGO-COMOD,brand_other,fr,OUT:CROMOGLYCATE DE SODIUM,False,cnops-out,allergo comod,LRKMD
 ALLERGOCROM,brand_other,fr,OUT:CROMOGLYCATE DE SODIUM,False,cnops-out,allergocrom,LRKRM
@@ -1272,16 +1272,16 @@ ALLERGODIL,brand_other,fr,OUT:AZELASTINE,False,cnops-out,allergodil,LRKDL
 ALLOCHRYSINE,brand_other,fr,OUT:AUROTHIOPROPANOLSULFONATE,False,cnops-out,allochrysine,LSRSN
 ALMIDE,brand_other,fr,OUT:LODOXAMIDE,False,cnops-out,almide,LMD
 ALODONT,brand_other,fr,OUT:CETYLLPYRIDINIUM CHLOROBUTANOL HEMYDRATE,False,cnops-out,alodont,LDNT
-ALPERIDE,brand_other,fr,OUT:AMISULPRIDE,False,cnops-out,alperide,LBRD
+ALPERIDE,brand,fr,AMISULPRIDE,False,cnops,alperide,LBRD
 ALPHA KADOL POMMADE,brand_other,fr,OUT:COMPLEXE CHYMOTRYPSINE PHENYLBUTAZONE,False,cnops-out,alpha kadol pommade,LFKDLBMD
 ALPHAGAN,brand_other,fr,OUT:BRIMONIDINE,False,cnops-out,alphagan,LFKN
 ALPRAZ,brand_other,fr,OUT:ALPRAZOLAM,False,cnops-out,alpraz,LBRS
-ALTEC,brand_other,fr,OUT:RAMIPRIL,False,cnops-out,altec,LTK
-ALTIAZEM,brand_other,fr,OUT:DILTIAZEM,False,cnops-out,altiazem,LTSM
+ALTEC,brand,fr,RAMIPRIL,False,cnops,altec,LTK
+ALTIAZEM,brand,fr,DILTIAZEM,False,cnops,altiazem,LTSM
 ALTRACART II,brand_other,fr,OUT:CONCENTRE POUR HEMODIALYSE,False,cnops-out,altracart ii,LTRKRT
 ALVITYL,brand_other,fr,OUT:VITAMINES,False,cnops-out,alvityl,LFTL
 ALVOGYL,brand_other,fr,OUT:IODOFORME,False,cnops-out,alvogyl,LFKL
-AMAREL,brand_other,fr,OUT:GLIMEPIRIDE,False,cnops-out,amarel,MRL
+AMAREL,brand,fr,GLIMEPIRIDE,False,cnops,amarel,MRL
 AMBATROL,brand_other,fr,OUT:NIFUROXAZIDE,False,cnops-out,ambatrol,MBTRL
 AMBROLYS,brand_other,fr,OUT:AMBROXOL,False,cnops-out,ambrolys,MBRLS
 AMIKACINE MYLAN,brand_other,fr,OUT:AMIKACINE,False,cnops-out,amikacine mylan,MKSNMLN
@@ -1290,7 +1290,7 @@ AMPICILLINE LLORENTE,brand_other,fr,OUT:AMPICILLINE,False,cnops-out,ampicilline 
 AMUCHIN,brand_other,fr,OUT:CHLOROXYDANT ELECTROLYTIQUE,False,cnops-out,amuchin,MSN
 AMUCHUN,brand_other,fr,OUT:CHLOROXYDANT ELECTROLYTIQUE,False,cnops-out,amuchun,MSN
 ANAFRANIL,brand_other,fr,OUT:CLOMIPRAMINE,False,cnops-out,anafranil,NFRNL
-ANASTROZOLE COOPER,brand_other,fr,OUT:ANASTROZOLE,False,cnops-out,anastrozole cooper,NSTRSLKBR
+ANASTROZOLE COOPER,brand,fr,ANASTROZOLE,False,cnops,anastrozole cooper,NSTRSLKBR
 ANCINE PLUS,brand_other,fr,OUT:LOSARTAN HYDROCHLOROTHIAZIDE,False,cnops-out,ancine plus,NSNBLS
 ANCOTIL,brand_other,fr,OUT:FLUCYTOSINE,False,cnops-out,ancotil,NKTL
 ANDRAXAN,brand_other,fr,OUT:FLUTAMIDE,False,cnops-out,andraxan,NDRKSN
@@ -1301,7 +1301,7 @@ ANDROTARDYL,brand_other,fr,OUT:TESTOSTERONE,False,cnops-out,androtardyl,NDRTRDL
 ANEXATE,brand_other,fr,OUT:FLUMAZENIL,False,cnops-out,anexate,NKST
 ANGI -SPRAY,brand_other,fr,OUT:HEXETIDINE ACIDE PROPIONIQUE,False,cnops-out,angi spray,NKSBR
 ANGIMOLE,brand_other,fr,OUT:DIPYRIDAMOL,False,cnops-out,angimole,NKML
-ANGINIB,brand_other,fr,OUT:LOSARTAN,False,cnops-out,anginib,NKNB
+ANGINIB,brand,fr,LOSARTAN,False,cnops,anginib,NKNB
 ANTAGON,brand_other,fr,OUT:CIMETIDINE,False,cnops-out,antagon,NTKN
 ANTETAL VACCIN,brand_other,fr,OUT:ANATOXINE TETANIQUE,False,cnops-out,antetal vaccin,NTLFKSN
 ANTI-HEMORROÏDAIRE POMMADE,brand_other,fr,OUT:HYDROCORTISONE CINCHOCAINE CHLORHYDRATE,False,cnops-out,anti hemorroidaire pommade,NTMRDRBMD
@@ -1309,7 +1309,7 @@ ANTI-HEMORROÏDAIRE SUPPOSITOIRES,brand_other,fr,OUT:BENZOCAINE ESCULOSIDE,False
 ANTI-SPA,brand_other,fr,OUT:MEBEVERINE,False,cnops-out,anti spa,NTSB
 ANTIBIO-SYNALAR,brand_other,fr,OUT:FLUOCINONIDE POLYMYXINE B,False,cnops-out,antibio synalar,NTBSNLR
 ANTINAL,brand_other,fr,OUT:NIFUROXAZIDE,False,cnops-out,antinal,NTNL
-ANTINOREX,brand_other,fr,OUT:CYPROHEPTADINE,False,cnops-out,antinorex,NTNRKS
+ANTINOREX,brand,fr,CYPROHEPTADINE,False,cnops,antinorex,NTNRKS
 ANTISTAPH / PENISTAPH,brand_other,fr,OUT:FLUCLOXACILLINE,False,cnops-out,antistaph penistaph,NTSTFBNSTF
 ANXIOL,brand_other,fr,OUT:BROMAZEPAM,False,cnops-out,anxiol,NKSL
 ANZATAX,brand_other,fr,OUT:PACLITAXEL,False,cnops-out,anzatax,NSTKS
@@ -1317,23 +1317,23 @@ ANZEMET,brand_other,fr,OUT:DOLASETRON,False,cnops-out,anzemet,NSMT
 APACEF,brand_other,fr,OUT:CEFOTETAN,False,cnops-out,apacef,BSF
 APAISYL,brand_other,fr,OUT:ISOTHIPENDYL,False,cnops-out,apaisyl,BSL
 APAZIDE,brand_other,fr,OUT:NIFUROXAZIDE,False,cnops-out,apazide,BSD
-APETINE,brand_other,fr,OUT:CYPROHEPTADINE,False,cnops-out,apetine,BTN
+APETINE,brand,fr,CYPROHEPTADINE,False,cnops,apetine,BTN
 APHILAN,brand_other,fr,OUT:BUCLIZINE,False,cnops-out,aphilan,FLN
 APIDRA,brand_other,fr,OUT:INSULINE HUMAINE,False,cnops-out,apidra,BDR
 APIDRA SOLOSTAR,brand_other,fr,OUT:INSULINE HUMAINE,False,cnops-out,apidra solostar,BDRSLSTR
 APROVEL,brand_other,fr,OUT:IRBESARTAN,False,cnops-out,aprovel,BRFL
 APURONE,brand_other,fr,OUT:FLUMEQUINE,False,cnops-out,apurone,BRN
-ARACTINE,brand_other,fr,OUT:CYPROHEPTADINE,False,cnops-out,aractine,RKTN
+ARACTINE,brand,fr,CYPROHEPTADINE,False,cnops,aractine,RKTN
 ARACYTINE,brand_other,fr,OUT:CYTARABINE,False,cnops-out,aracytine,RKTN
 ARANESP,brand_other,fr,OUT:DARBEPOETIN ALFA,False,cnops-out,aranesp,RNSB
 ARAVA,brand_other,fr,OUT:LEFLUNOMIDE,False,cnops-out,arava,RF
 ARCALION,brand_other,fr,OUT:SULBUTIAMINE,False,cnops-out,arcalion,RKLN
-ARCOXIA,brand_other,fr,OUT:ETORICOXIB,False,cnops-out,arcoxia,RKS
-ARES,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,ares,RS
+ARCOXIA,brand,fr,ETORICOXIB,False,cnops,arcoxia,RKS
+ARES,brand,fr,CIPROFLOXACINE,False,cnops,ares,RS
 ARGININE VEYRON,brand_other,fr,OUT:ARGININE,False,cnops-out,arginine veyron,RKNFRN
 ARGO,brand_other,fr,OUT:ALGINATE DE SODIUM BICARBONATE DE SODIUM ADULTE,False,cnops-out,argo,RK
-ARICEPT,brand_other,fr,OUT:DONEPEZIL,False,cnops-out,aricept,RSBT
-ARIMIDEX,brand_other,fr,OUT:ANASTROZOLE,False,cnops-out,arimidex,RMDKS
+ARICEPT,brand,fr,DONEPEZIL,False,cnops,aricept,RSBT
+ARIMIDEX,brand,fr,ANASTROZOLE,False,cnops,arimidex,RMDKS
 ARIXTRA,brand_other,fr,OUT:FONDAPARINUX SODIQUE,False,cnops-out,arixtra,RKSTR
 ARNIGEL,brand_other,fr,OUT:SOUCHE HOMEOPATHIQUE,False,cnops-out,arnigel,RNKL
 AROMASINE,brand_other,fr,OUT:EXEMESTANE,False,cnops-out,aromasine,RMSN
@@ -1346,7 +1346,7 @@ ASEPSIL,brand_other,fr,OUT:AMPHOLYTE G,False,cnops-out,asepsil,SBSL
 ASTAPH,brand_other,fr,OUT:FLUCLOXACILLINE,False,cnops-out,astaph,STF
 ATACAND,brand_other,fr,OUT:CANDESARTAN,False,cnops-out,atacand,TKND
 ATARAX,brand_other,fr,OUT:HYDROXYZINE,False,cnops-out,atarax,TRKS
-ATENOR,brand_other,fr,OUT:ATENOLOL,False,cnops-out,atenor,TNR
+ATENOR,brand,fr,ATENOLOL,False,cnops,atenor,TNR
 ATEPADENE,brand_other,fr,OUT:ADENOSINE TRIPHOSPHATE,False,cnops-out,atepadene,TBDN
 ATHYMIL,brand_other,fr,OUT:MIANSERINE,False,cnops-out,athymil,TML
 ATRICAN,brand_other,fr,OUT:TENONITROZOLE,False,cnops-out,atrican,TRKN
@@ -1370,7 +1370,7 @@ AVLOCARDYL,brand_other,fr,OUT:PROPRANOLOL,False,cnops-out,avlocardyl,FLKRDL
 AVLOCARDYL LP,brand_other,fr,OUT:PROPRANOLOL,False,cnops-out,avlocardyl lp,FLKRDLB
 AVOCOMB,brand_other,fr,OUT:LAMIVUDINE ZIDOVUDINE,False,cnops-out,avocomb,FKMB
 AVODART,brand_other,fr,OUT:DUTASTERIDE,False,cnops-out,avodart,FDRT
-AVOLAM,brand_other,fr,OUT:LAMIVUDINE,False,cnops-out,avolam,FLM
+AVOLAM,brand,fr,LAMIVUDINE,False,cnops,avolam,FLM
 AVONEX,brand_other,fr,OUT:INTERFERON BETA 1A,False,cnops-out,avonex,FNKS
 AVOSTAV,brand_other,fr,OUT:STAVUDINE,False,cnops-out,avostav,FSTF
 AZANTAC,brand_other,fr,OUT:RANITIDINE,False,cnops-out,azantac,SNTK
@@ -1380,7 +1380,7 @@ AZOLE,brand_other,fr,OUT:ALBENDAZOLE,False,cnops-out,azole,SL
 AZOPT,brand_other,fr,OUT:BRINZOLAMIDE,False,cnops-out,azopt,SBT
 BACICOLINE,brand_other,fr,OUT:BACITRACINE COLISTIMETHATE,False,cnops-out,bacicoline,BSKLN
 BACQURE,brand_other,fr,OUT:IMIPENEME CILASTATINE,False,cnops-out,bacqure,BKR
-BACTALL,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,bactall,BKTL
+BACTALL,brand,fr,CIPROFLOXACINE,False,cnops,bactall,BKTL
 BACTRIM,brand_other,fr,OUT:SULFAMETHOXAZOLE TRIMETHOPRIME,False,cnops-out,bactrim,BKTRM
 BACTRIM FORT,brand_other,fr,OUT:SULFAMETHOXAZOLE TRIMETHOPRIME,False,cnops-out,bactrim fort,BKTRMFRT
 BACTROBAN,brand_other,fr,OUT:MUPIROCINE,False,cnops-out,bactroban,BKTRBN
@@ -1409,17 +1409,17 @@ BETADINE SCRUB,brand_other,fr,OUT:POVIDONE IODEE,False,cnops-out,betadine scrub,
 BETADINE TULLE,brand_other,fr,OUT:POLYVIDONE IODEE,False,cnops-out,betadine tulle,BTDNTL
 BETAFERON,brand_other,fr,OUT:INTERFERON BETA 1B RECOMBINANT,False,cnops-out,betaferon,BTFRN
 BETASERC,brand_other,fr,OUT:BETAHISTINE,False,cnops-out,betaserc,BTSRK
-BETASTENE,brand_other,fr,OUT:BETAMETHASONE,False,cnops-out,betastene,BTSTN
-BETNEVAL,brand_other,fr,OUT:BETAMETHASONE,False,cnops-out,betneval,BTNFL
+BETASTENE,brand,fr,BETAMETHASONE,False,cnops,betastene,BTSTN
+BETNEVAL,brand,fr,BETAMETHASONE,False,cnops,betneval,BTNFL
 BETNEVAL NEOMYCINE,brand_other,fr,OUT:BETAMETHASONE NEOMYCINE,False,cnops-out,betneval neomycine,BTNFLNMSN
 BETOPTIC,brand_other,fr,OUT:BETAXOLOL,False,cnops-out,betoptic,BTBTK
 BEVIRAN,brand_other,fr,OUT:MEBEVERINE,False,cnops-out,beviran,BFRN
 BI-ORAGIN,brand_other,fr,OUT:SPIRAMYCINE METRONIDAZOLE,False,cnops-out,bi oragin,BRKN
-BI-PROFENID,brand_other,fr,OUT:KETOPROFENE,False,cnops-out,bi profenid,BRFND
-BI-TILDIEM LP,brand_other,fr,OUT:DILTIAZEM,False,cnops-out,bi tildiem lp,BTLDMLB
+BI-PROFENID,brand,fr,KETOPROFENE,False,cnops,bi profenid,BRFND
+BI-TILDIEM LP,brand,fr,DILTIAZEM,False,cnops,bi tildiem lp,BTLDMLB
 BIAFINE,brand_other,fr,OUT:TROLAMINE,False,cnops-out,biafine,BFN
 BIBAG,brand_other,fr,OUT:CONCENTRE POUR HEMODIALYSE,False,cnops-out,bibag,BK
-BICALUTAMIDE GT,brand_other,fr,OUT:BICALUTAMIDE,False,cnops-out,bicalutamide gt,BKLTMDKT
+BICALUTAMIDE GT,brand,fr,BICALUTAMIDE,False,cnops,bicalutamide gt,BKLTMDKT
 BICARBONATE,brand_other,fr,OUT:CONCENTRE POUR HEMODIALYSE,False,cnops-out,bicarbonate,BKRBNT
 BICARBONATE DE SODIUM LAPROPHAN,brand_other,fr,OUT:BICARBONATE DE SODIUM,False,cnops-out,bicarbonate de sodium laprophan,BKRBNTDSDMLBRFN
 BICARBONATE EM,brand_other,fr,OUT:CONCENTRE POUR HEMODIALYSE,False,cnops-out,bicarbonate em,BKRBNTM
@@ -1457,14 +1457,14 @@ BRICANYL LP,brand_other,fr,OUT:TERBUTALINE,False,cnops-out,bricanyl lp,BRKNLB
 BRICANYL TURBUHALER,brand_other,fr,OUT:TERBUTALINE,False,cnops-out,bricanyl turbuhaler,BRKNLTRBLR
 BROCLAR,brand_other,fr,OUT:AMBROXOL,False,cnops-out,broclar,BRKLR
 BROMAX,brand_other,fr,OUT:AMBROXOL,False,cnops-out,bromax,BRMKS
-BRONCHATHIOL ADULTE,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,bronchathiol adulte,BRNSTLDLT
-BRONCHATHIOL ENFANT/NOURRISSON,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,bronchathiol enfant nourrisson,BRNSTLNFNTNRSN
-BRONCHOCIST ADULTES,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,bronchocist adultes,BRNSTDLTS
-BRONCHOCIST ENFANTS,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,bronchocist enfants,BRNSTNFNTS
-BRONCHOFLUIDE,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,bronchofluide,BRNSFLD
-BRONCHOFLUIDE SANS SUCRE,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,bronchofluide sans sucre,BRNSFLDSNSKR
-BRONCHOKOD,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,bronchokod,BRNSKD
-BRONCHOKOD SANS SUCRE,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,bronchokod sans sucre,BRNSKDSNSKR
+BRONCHATHIOL ADULTE,brand,fr,CARBOCYSTEINE,False,cnops,bronchathiol adulte,BRNSTLDLT
+BRONCHATHIOL ENFANT/NOURRISSON,brand,fr,CARBOCYSTEINE,False,cnops,bronchathiol enfant nourrisson,BRNSTLNFNTNRSN
+BRONCHOCIST ADULTES,brand,fr,CARBOCYSTEINE,False,cnops,bronchocist adultes,BRNSTDLTS
+BRONCHOCIST ENFANTS,brand,fr,CARBOCYSTEINE,False,cnops,bronchocist enfants,BRNSTNFNTS
+BRONCHOFLUIDE,brand,fr,CARBOCYSTEINE,False,cnops,bronchofluide,BRNSFLD
+BRONCHOFLUIDE SANS SUCRE,brand,fr,CARBOCYSTEINE,False,cnops,bronchofluide sans sucre,BRNSFLDSNSKR
+BRONCHOKOD,brand,fr,CARBOCYSTEINE,False,cnops,bronchokod,BRNSKD
+BRONCHOKOD SANS SUCRE,brand,fr,CARBOCYSTEINE,False,cnops,bronchokod sans sucre,BRNSKDSNSKR
 BRONCOLIBER,brand_other,fr,OUT:AMBROXOL,False,cnops-out,broncoliber,BRNKLBR
 BRONCOLIBER ADULTE,brand_other,fr,OUT:AMBROXOL,False,cnops-out,broncoliber adulte,BRNKLBRDLT
 BRONCOLIBER ENFANT,brand_other,fr,OUT:AMBROXOL,False,cnops-out,broncoliber enfant,BRNKLBRNFNT
@@ -1472,12 +1472,12 @@ BRONCOTEC,brand_other,fr,OUT:FORMOTEROL,False,cnops-out,broncotec,BRNKTK
 BRONXOL,brand_other,fr,OUT:AMBROXOL,False,cnops-out,bronxol,BRNKSL
 BROXYL,brand_other,fr,OUT:AMBROXOL,False,cnops-out,broxyl,BRKSL
 BRUMIXOL,brand_other,fr,OUT:CICLOPIROXOLAMINE,False,cnops-out,brumixol,BRMKSL
-BRUXICAM,brand_other,fr,OUT:PIROXICAM,False,cnops-out,bruxicam,BRKSKM
+BRUXICAM,brand,fr,PIROXICAM,False,cnops,bruxicam,BRKSKM
 BUCCOSEPT,brand_other,fr,OUT:CHLORHEXIDINE,False,cnops-out,buccosept,BKSBT
 BUCCOTHYMOL,brand_other,fr,OUT:LIDOCAINE ACIDE SALICYLIQUE,False,cnops-out,buccothymol,BKTML
 BUCOCINE,brand_other,fr,OUT:LYSOZYME PAPAINE,False,cnops-out,bucocine,BKSN
 BUCOPEN,brand_other,fr,OUT:PHENOXYMETHYLPENICILLINE,False,cnops-out,bucopen,BKBN
-BUDENA,brand_other,fr,OUT:BUDESONIDE,False,cnops-out,budena,BDN
+BUDENA,brand,fr,BUDESONIDE,False,cnops,budena,BDN
 BUPIVACAINE AGUETTANT,brand_other,fr,OUT:BUPIVACAINE,False,cnops-out,bupivacaine aguettant,BFKNKTNT
 BUPIVACAINE MYLAN,brand_other,fr,OUT:BUPIVACAINE,False,cnops-out,bupivacaine mylan,BFKNMLN
 BUPIVACAINE MYLAN RACHIANESTHESIE,brand_other,fr,OUT:BUPIVACAINE,False,cnops-out,bupivacaine mylan rachianesthesie,BFKNMLNRSNSTS
@@ -1494,8 +1494,8 @@ CALCIUM ALKO,brand_other,fr,OUT:CALCIUM,False,cnops-out,calcium alko,KLSMLK
 CALCIUM SANDOZ,brand_other,fr,OUT:CALCIUM,False,cnops-out,calcium sandoz,KLSMSNDS
 CALMIXENE,brand_other,fr,OUT:PIMETIXENE,False,cnops-out,calmixene,KLMKSN
 CAMPTO,brand_other,fr,OUT:IRINOTECAN,False,cnops-out,campto,KMBT
-CANAFLUCAN,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,canaflucan,KNFLKN
-CANDICID,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,candicid,KNDSD
+CANAFLUCAN,brand,fr,FLUCONAZOLE,False,cnops,canaflucan,KNFLKN
+CANDICID,brand,fr,FLUCONAZOLE,False,cnops,candicid,KNDSD
 CANESTEN,brand_other,fr,OUT:CLOTRIMAZOLE,False,cnops-out,canesten,KNSTN
 CANTABILINE,brand_other,fr,OUT:HYMECROMONE,False,cnops-out,cantabiline,KNTBLN
 CAPD/DPCA,brand_other,fr,OUT:CONCENTRE POUR DIALYSE PERITONEALE,False,cnops-out,capd dpca,KBDBK
@@ -1507,19 +1507,19 @@ CARBOPLATINE COOPER,brand_other,fr,OUT:CARBOPLATINE,False,cnops-out,carboplatine
 CARBOPLATINE DBL,brand_other,fr,OUT:CARBOPLATINE,False,cnops-out,carboplatine dbl,KRBLTNDBL
 CARBOPLATINE MYLAN,brand_other,fr,OUT:CARBOPLATINE,False,cnops-out,carboplatine mylan,KRBLTNMLN
 CARBOSYLANE,brand_other,fr,OUT:CHARBON ACTIVE DIMETICONE,False,cnops-out,carbosylane,KRBSLN
-CARBOXYL,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,carboxyl,KRBKSL
+CARBOXYL,brand,fr,CARBOCYSTEINE,False,cnops,carboxyl,KRBKSL
 CARDIJECT,brand_other,fr,OUT:DOBUTAMINE,False,cnops-out,cardiject,KRDKT
-CARDINOR,brand_other,fr,OUT:CARVEDILOL,False,cnops-out,cardinor,KRDNR
-CARDIX,brand_other,fr,OUT:CARVEDILOL,False,cnops-out,cardix,KRDKS
+CARDINOR,brand,fr,CARVEDILOL,False,cnops,cardinor,KRDNR
+CARDIX,brand,fr,CARVEDILOL,False,cnops,cardix,KRDKS
 CARDURA,brand_other,fr,OUT:DOXAZOSINE,False,cnops-out,cardura,KRDR
 CARTEOL,brand_other,fr,OUT:CARTEOLOL,False,cnops-out,carteol,KRTL
 CARTEOL LP,brand_other,fr,OUT:CARTEOLOL,False,cnops-out,carteol lp,KRTLB
-CARVEDILOL GT,brand_other,fr,OUT:CARVEDILOL,False,cnops-out,carvedilol gt,KRFDLKT
-CASODEX,brand_other,fr,OUT:BICALUTAMIDE,False,cnops-out,casodex,KSDKS
+CARVEDILOL GT,brand,fr,CARVEDILOL,False,cnops,carvedilol gt,KRFDLKT
+CASODEX,brand,fr,BICALUTAMIDE,False,cnops,casodex,KSDKS
 CATACOL,brand_other,fr,OUT:INOSINE PHOSPHATE DISODIQUE DIHYDRATE,False,cnops-out,catacol,KTKL
 CATAPRESSAN,brand_other,fr,OUT:CLONIDINE,False,cnops-out,catapressan,KTBRSN
 CATARSTAT,brand_other,fr,OUT:PYRIDOXINE VITAMINE B6 ACIDE L GLUTAMIQUE,False,cnops-out,catarstat,KTRST
-CATEX,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,catex,KTKS
+CATEX,brand,fr,CIPROFLOXACINE,False,cnops,catex,KTKS
 CAUSTINERF ARSENICAL,brand_other,fr,OUT:EPHEDRINE,False,cnops-out,caustinerf arsenical,KSTNRFRSNKL
 CAUSTINERF SANS ARSENIC,brand_other,fr,OUT:LIDOCAINE PARAFORMALDEHYDE,False,cnops-out,caustinerf sans arsenic,KSTNRFSNSRSNK
 CAVERJECT,brand_other,fr,OUT:ALPROSTADIL,False,cnops-out,caverject,KFRKT
@@ -1535,31 +1535,31 @@ CEFTRIAXONE MYLAN,brand_other,fr,OUT:CEFTRIAXONE,False,cnops-out,ceftriaxone myl
 CEFTRIAXONE MYLAN IM,brand_other,fr,OUT:CEFTRIAXONE,False,cnops-out,ceftriaxone mylan im,SFTRKSNMLNM
 CEFTRIAXONE MYLAN IV,brand_other,fr,OUT:CEFTRIAXONE,False,cnops-out,ceftriaxone mylan iv,SFTRKSNMLNF
 CEKACORT,brand_other,fr,OUT:PREDNISONE ACIDE ASCORBIQUE VITAMINE C CHLORURE DE POTASSIUM,False,cnops-out,cekacort,SKRT
-CELEBREX,brand_other,fr,OUT:CELECOXIB,False,cnops-out,celebrex,SLBRKS
-CELESTENE,brand_other,fr,OUT:BETAMETHASONE,False,cnops-out,celestene,SLSTN
-CELESTENE CHRONODOSE,brand_other,fr,OUT:BETAMETHASONE,False,cnops-out,celestene chronodose,SLSTNSRNDS
+CELEBREX,brand,fr,CELECOXIB,False,cnops,celebrex,SLBRKS
+CELESTENE,brand,fr,BETAMETHASONE,False,cnops,celestene,SLSTN
+CELESTENE CHRONODOSE,brand,fr,BETAMETHASONE,False,cnops,celestene chronodose,SLSTNSRNDS
 CELLCEPT,brand_other,fr,OUT:MYCOPHENOLATE MOFETIL,False,cnops-out,cellcept,SLSBT
 CELLUVISC,brand_other,fr,OUT:CARMELLOSE,False,cnops-out,celluvisc,SLFSK
 CEPHYL,brand_other,fr,OUT:MULTIPLE,False,cnops-out,cephyl,SFL
 CEPLATIN,brand_other,fr,OUT:CISPLATINE,False,cnops-out,ceplatin,SBLTN
-CERAZETTE,brand_other,fr,OUT:DESOGESTREL,False,cnops-out,cerazette,SRST
+CERAZETTE,brand,fr,DESOGESTREL,False,cnops,cerazette,SRST
 CEROXIM,brand_other,fr,OUT:CEFUROXIME,False,cnops-out,ceroxim,SRKSM
 CERUBIDINE,brand_other,fr,OUT:DAUNORUBICINE,False,cnops-out,cerubidine,SRBDN
 CERVARIX,brand_other,fr,OUT:PROTEINE L1 DE PAPILLOMAVIRUS HUMAIN DE TYPE 16 ET 18,False,cnops-out,cervarix,SRFRKS
 CETAVLON,brand_other,fr,OUT:CETRIMIDE,False,cnops-out,cetavlon,STFLN
 CETAXON,brand_other,fr,OUT:CEFOTAXIME,False,cnops-out,cetaxon,STKSN
 CHAMPIX,brand_other,fr,OUT:VARENICLINE,False,cnops-out,champix,SMBKS
-CHEMOSET,brand_other,fr,OUT:ONDANSETRON,False,cnops-out,chemoset,SMST
+CHEMOSET,brand,fr,ONDANSETRON,False,cnops,chemoset,SMST
 CHIBRO-CADRON,brand_other,fr,OUT:NEOMYCINE DEXAMETHASONE,False,cnops-out,chibro cadron,SBRKDRN
 CHIBRO-PROSCAR,brand_other,fr,OUT:FINASTERIDE,False,cnops-out,chibro proscar,SBRBRSKR
 CHIBROXINE,brand_other,fr,OUT:NORFLOXACINE,False,cnops-out,chibroxine,SBRKSN
 CHLORAMPHENICOL LAPROPHAN,brand_other,fr,OUT:CHLORAMPHENICOL,False,cnops-out,chloramphenicol laprophan,SLRMFNKLBRFN
 CHLORTETRACYCLINE LAPROPHAN,brand_other,fr,OUT:CHLORTETRACYCLINE,False,cnops-out,chlortetracycline laprophan,SLRTRKLNLBRFN
 CHLORURE DE SODIUM LAPROPHAN,brand_other,fr,OUT:CHLORURE DE SODIUM,False,cnops-out,chlorure de sodium laprophan,SLRDSDMLBRFN
-CHOLESTIN,brand_other,fr,OUT:SIMVASTATINE,False,cnops-out,cholestin,SLSTN
+CHOLESTIN,brand,fr,SIMVASTATINE,False,cnops,cholestin,SLSTN
 CHONDROSULF,brand_other,fr,OUT:CHONDROITINE,False,cnops-out,chondrosulf,SNDRSLF
-CHRONADALATE L.P,brand_other,fr,OUT:NIFEDIPINE,False,cnops-out,chronadalate l p,SRNDLTLB
-CHRONO-INDOCID,brand_other,fr,OUT:INDOMETACINE,False,cnops-out,chrono indocid,SRNDSD
+CHRONADALATE L.P,brand,fr,NIFEDIPINE,False,cnops,chronadalate l p,SRNDLTLB
+CHRONO-INDOCID,brand,fr,INDOMETACINE,False,cnops,chrono indocid,SRNDSD
 CIALIS,brand_other,fr,OUT:TADALAFIL,False,cnops-out,cialis,SLS
 CIBACALCINE,brand_other,fr,OUT:CALCITONINE HUMAINE,False,cnops-out,cibacalcine,SBKLSN
 CIBACEN,brand_other,fr,OUT:BENAZEPRIL,False,cnops-out,cibacen,SBSN
@@ -1567,23 +1567,23 @@ CICADERMA,brand_other,fr,OUT:SOUCHE HOMEOPATHIQUE,False,cnops-out,cicaderma,SKDR
 CICATRYL,brand_other,fr,OUT:PARACHLOROMETACRESOL GAIAZULENE,False,cnops-out,cicatryl,SKTRL
 CICLOVIRAL,brand_other,fr,OUT:ACICLOVIR,False,cnops-out,cicloviral,SKLFRL
 CIDERMEX,brand_other,fr,OUT:TRIAMCINOLONE NEOMYCINE,False,cnops-out,cidermex,SDRMKS
-CIFLOXINE,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,cifloxine,SFLKSN
-CILENTRA,brand_other,fr,OUT:ESCITALOPRAM,False,cnops-out,cilentra,SLNTR
-CILOXAN,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,ciloxan,SLKSN
-CINABAC,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,cinabac,SNBK
-CIPRO LP,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,cipro lp,SBRLB
-CIPROFLOXACINE GT,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,ciprofloxacine gt,SBRFLKSNKT
-CIPROFLOXACINE MYLAN,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,ciprofloxacine mylan,SBRFLKSNMLN
-CIPROFLOXACINE WIN,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,ciprofloxacine win,SBRFLKSN
-CIPROXINE,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,ciproxine,SBRKSN
-CIPROXINE MONODOSE,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,ciproxine monodose,SBRKSNMNDS
+CIFLOXINE,brand,fr,CIPROFLOXACINE,False,cnops,cifloxine,SFLKSN
+CILENTRA,brand,fr,ESCITALOPRAM,False,cnops,cilentra,SLNTR
+CILOXAN,brand,fr,CIPROFLOXACINE,False,cnops,ciloxan,SLKSN
+CINABAC,brand,fr,CIPROFLOXACINE,False,cnops,cinabac,SNBK
+CIPRO LP,brand,fr,CIPROFLOXACINE,False,cnops,cipro lp,SBRLB
+CIPROFLOXACINE GT,brand,fr,CIPROFLOXACINE,False,cnops,ciprofloxacine gt,SBRFLKSNKT
+CIPROFLOXACINE MYLAN,brand,fr,CIPROFLOXACINE,False,cnops,ciprofloxacine mylan,SBRFLKSNMLN
+CIPROFLOXACINE WIN,brand,fr,CIPROFLOXACINE,False,cnops,ciprofloxacine win,SBRFLKSN
+CIPROXINE,brand,fr,CIPROFLOXACINE,False,cnops,ciproxine,SBRKSN
+CIPROXINE MONODOSE,brand,fr,CIPROFLOXACINE,False,cnops,ciproxine monodose,SBRKSNMNDS
 CISPLATINE COOPER,brand_other,fr,OUT:CISPLATINE,False,cnops-out,cisplatine cooper,SBLTNKBR
 CISPLATINE EBEWE,brand_other,fr,OUT:CISPLATINE,False,cnops-out,cisplatine ebewe,SBLTNB
 CISPLATINE MYLAN,brand_other,fr,OUT:CISPLATINE,False,cnops-out,cisplatine mylan,SBLTNMLN
 CITAFINE,brand_other,fr,OUT:GEMCITABINE,False,cnops-out,citafine,STFN
 CITRARGININE,brand_other,fr,OUT:ARGININE BETAINE,False,cnops-out,citrarginine,STRKN
 CITROSYL,brand_other,fr,OUT:ALKYLDIAMINOETHYLGLYCINE,False,cnops-out,citrosyl,STRSL
-CIVASTINE,brand_other,fr,OUT:SIMVASTATINE,False,cnops-out,civastine,SFSTN
+CIVASTINE,brand,fr,SIMVASTATINE,False,cnops,civastine,SFSTN
 CLAFORAN,brand_other,fr,OUT:CEFOTAXIME,False,cnops-out,claforan,KLFRN
 CLARELUX,brand_other,fr,OUT:PROPIONATE DE CLOBETASOL,False,cnops-out,clarelux,KLRLKS
 CLENIDERM,brand_other,fr,OUT:BECLOMETASONE,False,cnops-out,cleniderm,KLNDRM
@@ -1596,8 +1596,8 @@ CLIMENE,brand_other,fr,OUT:ESTRADIOL CYPROTERONE,False,cnops-out,climene,KLMN
 CLOBEX,brand_other,fr,OUT:PROPIONATE DE CLOBETASOL,False,cnops-out,clobex,KLBKS
 CLOMID,brand_other,fr,OUT:CLOMIFENE,False,cnops-out,clomid,KLMD
 CLOMITER,brand_other,fr,OUT:CLOTRIMAZOLE,False,cnops-out,clomiter,KLMTR
-CLOPIDOGREL GT,brand_other,fr,OUT:CLOPIDOGREL,False,cnops-out,clopidogrel gt,KLBDKRLKT
-CLOPRAME,brand_other,fr,OUT:METOCLOPRAMIDE,False,cnops-out,cloprame,KLBRM
+CLOPIDOGREL GT,brand,fr,CLOPIDOGREL,False,cnops,clopidogrel gt,KLBDKRLKT
+CLOPRAME,brand,fr,METOCLOPRAMIDE,False,cnops,cloprame,KLBRM
 CLORACEF,brand_other,fr,OUT:CEFACLOR,False,cnops-out,cloracef,KLRSF
 CO-ANGINIB,brand_other,fr,OUT:LOSARTAN HYDROCHLOROTHIAZIDE,False,cnops-out,co anginib,KNKNB
 CO-OLMETEC,brand_other,fr,OUT:OLMESARTAN HYDROCHLOROTHIAZIDE,False,cnops-out,co olmetec,KLMTK
@@ -1607,9 +1607,9 @@ CO-TRIM FORT,brand_other,fr,OUT:SULFAMETHOXAZOLE TRIMETHOPRIME,False,cnops-out,c
 CO-VALSARTAN WIN,brand_other,fr,OUT:VALSARTAN HYDROCHLOROTHIAZIDE,False,cnops-out,co valsartan win,KFLSRTN
 COAPROVEL,brand_other,fr,OUT:IRBESARTAN HYDROCHLOROTHIAZIDE,False,cnops-out,coaprovel,KBRFL
 COCCULINE,brand_other,fr,OUT:SOUCHE HOMEOPATHIQUE,False,cnops-out,cocculine,KLN
-CODENFAN,brand_other,fr,OUT:CODEINE,False,cnops-out,codenfan,KDNFN
-CODETUX AD,brand_other,fr,OUT:CODEINE,False,cnops-out,codetux ad,KDTKSD
-CODETUX ENF,brand_other,fr,OUT:CODEINE,False,cnops-out,codetux enf,KDTKSNF
+CODENFAN,brand,fr,CODEINE,False,cnops,codenfan,KDNFN
+CODETUX AD,brand,fr,CODEINE,False,cnops,codetux ad,KDTKSD
+CODETUX ENF,brand,fr,CODEINE,False,cnops,codetux enf,KDTKSNF
 COLIMYCINE,brand_other,fr,OUT:COLISTINE,False,cnops-out,colimycine,KLMSN
 COLLU-HEXTRIL,brand_other,fr,OUT:HEXETIDINE,False,cnops-out,collu hextril,KLKSTRL
 COLLUXID,brand_other,fr,OUT:CHLORHEXIDINE BENZALKONIUM,False,cnops-out,colluxid,KLKSD
@@ -1618,8 +1618,8 @@ COLOPATHIL,brand_other,fr,OUT:ATTAPULGITE DE MORMOIRON ACTIVEE,False,cnops-out,c
 COLPOSEPTINE,brand_other,fr,OUT:CHLORQUINALDOL PROMESTRIENE,False,cnops-out,colposeptine,KLBSBTN
 COLPOTROPHINE,brand_other,fr,OUT:PROMESTRIENE,False,cnops-out,colpotrophine,KLBTRFN
 COLPRONE,brand_other,fr,OUT:MEDROGESTONE,False,cnops-out,colprone,KLBRN
-COLTRAMYL,brand_other,fr,OUT:THIOCOLCHICOSIDE,False,cnops-out,coltramyl,KLTRML
-COLTRAX,brand_other,fr,OUT:THIOCOLCHICOSIDE,False,cnops-out,coltrax,KLTRKS
+COLTRAMYL,brand,fr,THIOCOLCHICOSIDE,False,cnops,coltramyl,KLTRML
+COLTRAX,brand,fr,THIOCOLCHICOSIDE,False,cnops,coltrax,KLTRKS
 COMBANTRIN,brand_other,fr,OUT:PYRANTEL,False,cnops-out,combantrin,KMBNTRN
 COMBIVIR,brand_other,fr,OUT:LAMIVUDINE ZIDOVUDINE,False,cnops-out,combivir,KMBFR
 CONTALAX,brand_other,fr,OUT:BISACODYL,False,cnops-out,contalax,KNTLKS
@@ -1628,11 +1628,11 @@ CONVERTAL,brand_other,fr,OUT:CAPTOPRIL,False,cnops-out,convertal,KNFRTL
 COPEGUS,brand_other,fr,OUT:RIBAVIRINE,False,cnops-out,copegus,KBKS
 COQUELUSEDAL ENFANTS,brand_other,fr,OUT:NIAOULI GRINDELIA GELSEMIUM,False,cnops-out,coquelusedal enfants,KLSDLNFNTS
 COQUELUSEDAL NOURRISSON,brand_other,fr,OUT:NIAOULI GRINDELIA GELSEMIUM,False,cnops-out,coquelusedal nourrisson,KLSDLNRSN
-CORACTEN,brand_other,fr,OUT:NIFEDIPINE,False,cnops-out,coracten,KRKTN
+CORACTEN,brand,fr,NIFEDIPINE,False,cnops,coracten,KRKTN
 CORALAN,brand_other,fr,OUT:IVABRADINE,False,cnops-out,coralan,KRLN
 CORANGIN,brand_other,fr,OUT:ISOSORBIDE MONONITRATE,False,cnops-out,corangin,KRNKN
 CORDARONE,brand_other,fr,OUT:AMIODARONE,False,cnops-out,cordarone,KRDRN
-CORONAT,brand_other,fr,OUT:CARVEDILOL,False,cnops-out,coronat,KRNT
+CORONAT,brand,fr,CARVEDILOL,False,cnops,coronat,KRNT
 CORRECTOL,brand_other,fr,OUT:INOSINE MONOPHOSPHATE,False,cnops-out,correctol,KRKTL
 CORTANCYL,brand_other,fr,OUT:PREDNISONE,False,cnops-out,cortancyl,KRTNKL
 CORTIVENT,brand_other,fr,OUT:BECLOMETASONE,False,cnops-out,cortivent,KRTFNT
@@ -1642,8 +1642,8 @@ CORYSALIA,brand_other,fr,OUT:SOUCHE HOMEOPATHIQUE,False,cnops-out,corysalia,KRSL
 COSOPT,brand_other,fr,OUT:DORZOLAMIDE TIMOLOL,False,cnops-out,cosopt,KSBT
 COTAREG,brand_other,fr,OUT:VALSARTAN HYDROCHLOROTHIAZIDE,False,cnops-out,cotareg,KTRK
 COVERSYL,brand_other,fr,OUT:PERINDOPRIL,False,cnops-out,coversyl,KFRSL
-COZAAR,brand_other,fr,OUT:LOSARTAN,False,cnops-out,cozaar,KSR
-CRESTOR,brand_other,fr,OUT:ROSUVASTATINE,False,cnops-out,crestor,KRSTR
+COZAAR,brand,fr,LOSARTAN,False,cnops,cozaar,KSR
+CRESTOR,brand,fr,ROSUVASTATINE,False,cnops,crestor,KRSTR
 CRISTAL AD,brand_other,fr,OUT:GLYCERINE,False,cnops-out,cristal ad,KRSTLD
 CRISTAL ENF,brand_other,fr,OUT:GLYCERINE,False,cnops-out,cristal enf,KRSTLNF
 CRISTAL NOUR,brand_other,fr,OUT:GLYCERINE,False,cnops-out,cristal nour,KRSTLNR
@@ -1651,11 +1651,11 @@ CRIXIVAN,brand_other,fr,OUT:INDINAVIR,False,cnops-out,crixivan,KRKSFN
 CRIZEPINE,brand_other,fr,OUT:CARBAMAZEPINE,False,cnops-out,crizepine,KRSBN
 CROMABAK,brand_other,fr,OUT:CROMOGLYCATE DE SODIUM,False,cnops-out,cromabak,KRMBK
 CROMEDIL,brand_other,fr,OUT:CROMOGLYCATE DE SODIUM,False,cnops-out,cromedil,KRMDL
-CRONODINE LP,brand_other,fr,OUT:DILTIAZEM,False,cnops-out,cronodine lp,KRNDNLB
+CRONODINE LP,brand,fr,DILTIAZEM,False,cnops,cronodine lp,KRNDNLB
 CURACNE,brand_other,fr,OUT:ISOTRETINOINE,False,cnops-out,curacne,KRKN
 CUROSURF,brand_other,fr,OUT:FRACTION PHOSPHOLIPIDIQUE,False,cnops-out,curosurf,KRSRF
 CUSICROM,brand_other,fr,OUT:CROMOGLYCATE DE SODIUM,False,cnops-out,cusicrom,KSKRM
-CUSIMOLOL,brand_other,fr,OUT:TIMOLOL,False,cnops-out,cusimolol,KSML
+CUSIMOLOL,brand,fr,TIMOLOL,False,cnops,cusimolol,KSML
 CUSIVIRAL,brand_other,fr,OUT:ACICLOVIR,False,cnops-out,cusiviral,KSFRL
 CUTACNYL,brand_other,fr,OUT:PEROXYDE DE BENZOYLE,False,cnops-out,cutacnyl,KTKNL
 CUTISAN,brand_other,fr,OUT:TRICLOCARBAN,False,cnops-out,cutisan,KTSN
@@ -1677,11 +1677,11 @@ DAKTARIN,brand_other,fr,OUT:MICONAZOLE,False,cnops-out,daktarin,DKTRN
 DALACINE T TOPIC,brand_other,fr,OUT:CLINDAMYCINE,False,cnops-out,dalacine t topic,DLSNTBK
 DALIBOUR,brand_other,fr,OUT:SULFATE DE CUIVRE SULFATE DE ZINC,False,cnops-out,dalibour,DLBR
 DANATROL,brand_other,fr,OUT:DANAZOL,False,cnops-out,danatrol,DNTRL
-DANTRON,brand_other,fr,OUT:ONDANSETRON,False,cnops-out,dantron,DNTRN
+DANTRON,brand,fr,ONDANSETRON,False,cnops,dantron,DNTRN
 DAONIL,brand_other,fr,OUT:GLIBENCLAMIDE,False,cnops-out,daonil,DNL
 DAZEN,brand_other,fr,OUT:SERRAPEPTASE,False,cnops-out,dazen,DSN
 DEBRIDAT,brand_other,fr,OUT:TRIMEBUTINE,False,cnops-out,debridat,DBRDT
-DECADRON,brand_other,fr,OUT:DEXAMETHASONE,False,cnops-out,decadron,DKDRN
+DECADRON,brand,fr,DEXAMETHASONE,False,cnops,decadron,DKDRN
 DECADURABOLIN,brand_other,fr,OUT:NANDROLONE,False,cnops-out,decadurabolin,DKDRBLN
 DECAPEPTYL,brand_other,fr,OUT:TRIPTORELINE,False,cnops-out,decapeptyl,DKBTL
 DECAPEPTYL LP,brand_other,fr,OUT:TRIPTORELINE,False,cnops-out,decapeptyl lp,DKBTLB
@@ -1693,47 +1693,47 @@ DELTAZINE,brand_other,fr,OUT:ARTICAINE,False,cnops-out,deltazine,DLTSN
 DELTAZINE ADRENALINE,brand_other,fr,OUT:ARTICAINE,False,cnops-out,deltazine adrenaline,DLTSNDRNLN
 DENORAL ADULTE,brand_other,fr,OUT:BUZEPIDE CLOCINIZINE,False,cnops-out,denoral adulte,DNRLDLT
 DENORAL ENFANT,brand_other,fr,OUT:BUZEPIDE CLOCINIZINE,False,cnops-out,denoral enfant,DNRLNFNT
-DEPAKINE,brand_other,fr,OUT:VALPROATE DE SODIUM,False,cnops-out,depakine,DBKN
-DEPAKINE CHRONO,brand_other,fr,OUT:VALPROATE DE SODIUM,False,cnops-out,depakine chrono,DBKNSRN
+DEPAKINE,brand,fr,VALPROATE DE SODIUM,False,cnops,depakine,DBKN
+DEPAKINE CHRONO,brand,fr,VALPROATE DE SODIUM,False,cnops,depakine chrono,DBKNSRN
 DEPO MEDROL,brand_other,fr,OUT:METHYLPREDNISOLONE,False,cnops-out,depo medrol,DBMDRL
-DEPRESTAT,brand_other,fr,OUT:SERTRALINE,False,cnops-out,deprestat,DBRST
+DEPRESTAT,brand,fr,SERTRALINE,False,cnops,deprestat,DBRST
 DERMOFIX,brand_other,fr,OUT:SERTACONAZOLE,False,cnops-out,dermofix,DRMFKS
 DERMOVAL,brand_other,fr,OUT:CLOBETASOL,False,cnops-out,dermoval,DRMFL
-DEROXAT,brand_other,fr,OUT:PAROXETINE,False,cnops-out,deroxat,DRKST
-DERZOL,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,derzol,DRSL
+DEROXAT,brand,fr,PAROXETINE,False,cnops,deroxat,DRKST
+DERZOL,brand,fr,FLUCONAZOLE,False,cnops,derzol,DRSL
 DESFERAL,brand_other,fr,OUT:DEFEROXAMINE,False,cnops-out,desferal,DSFRL
 DESOMEDINE,brand_other,fr,OUT:HEXAMIDINE,False,cnops-out,desomedine,DSMDN
 DESTEC,brand_other,fr,OUT:DESLORATADINE,False,cnops-out,destec,DSTK
 DEXA-GENTAMICINE,brand_other,fr,OUT:GENTAMICINE DEXAMETHASONE,False,cnops-out,dexa gentamicine,DKSKNTMSN
-DEXAMETHASONE MYLAN,brand_other,fr,OUT:DEXAMETHASONE,False,cnops-out,dexamethasone mylan,DKSMTSNMLN
+DEXAMETHASONE MYLAN,brand,fr,DEXAMETHASONE,False,cnops,dexamethasone mylan,DKSMTSNMLN
 DEXATOPIC,brand_other,fr,OUT:DEXAMETHASONE NANDROLONE,False,cnops-out,dexatopic,DKSTBK
-DI-INDO,brand_other,fr,OUT:INDOMETACINE,False,cnops-out,di indo,DND
+DI-INDO,brand,fr,INDOMETACINE,False,cnops,di indo,DND
 DIALENS,brand_other,fr,OUT:DEXTRAN CHLORHEXIDINE,False,cnops-out,dialens,DLNS
 DIALYSE PERITONEALE BIEFFE FORMULE,brand_other,fr,OUT:CONCENTRE POUR DIALYSE PERITONEALE,False,cnops-out,dialyse peritoneale bieffe formule,DLSBRTNLBFRML
-DIAMICRON,brand_other,fr,OUT:GLICLAZIDE,False,cnops-out,diamicron,DMKRN
-DIAMICRON LM,brand_other,fr,OUT:GLICLAZIDE,False,cnops-out,diamicron lm,DMKRNLM
+DIAMICRON,brand,fr,GLICLAZIDE,False,cnops,diamicron,DMKRN
+DIAMICRON LM,brand,fr,GLICLAZIDE,False,cnops,diamicron lm,DMKRNLM
 DIAMOX,brand_other,fr,OUT:ACETAZOLAMIDE,False,cnops-out,diamox,DMKS
 DIANE,brand_other,fr,OUT:CYPROTERONE ETHINYLESTRADIOL,False,cnops-out,diane,DN
 DIAPHARM,brand_other,fr,OUT:DIAZEPAM,False,cnops-out,diapharm,DFRM
 DIARIT,brand_other,fr,OUT:CHLORURE DE SODIUM CITRATE TRISODIQUE,False,cnops-out,diarit,DRT
-DIASTAB,brand_other,fr,OUT:GLICLAZIDE,False,cnops-out,diastab,DSTB
+DIASTAB,brand,fr,GLICLAZIDE,False,cnops,diastab,DSTB
 DIASTER,brand_other,fr,OUT:CORTIVAZOL,False,cnops-out,diaster,DSTR
 DICETEL,brand_other,fr,OUT:PINAVERIUM,False,cnops-out,dicetel,DSTL
 DICYNONE,brand_other,fr,OUT:ETAMSYLATE,False,cnops-out,dicynone,DKN
 DIDRONEL,brand_other,fr,OUT:ETIDRONATE,False,cnops-out,didronel,DRNL
-DIERGO SPRAY,brand_other,fr,OUT:DIHYDROERGOTAMINE,False,cnops-out,diergo spray,DRKSBR
+DIERGO SPRAY,brand,fr,DIHYDROERGOTAMINE,False,cnops,diergo spray,DRKSBR
 DIF-TET-ALL VACCIN,brand_other,fr,OUT:VACCIN D T,False,cnops-out,dif tet all vaccin,DFTLFKSN
 DIFFERINE,brand_other,fr,OUT:ADAPALENE,False,cnops-out,differine,DFRN
 DIFFU-K,brand_other,fr,OUT:CHLORURE DE POTASSIUM,False,cnops-out,diffu k,DFK
-DIFLUCAN,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,diflucan,DFLKN
+DIFLUCAN,brand,fr,FLUCONAZOLE,False,cnops,diflucan,DFLKN
 DIFRAREL,brand_other,fr,OUT:EXTRAIT ANTHOCYANOSIDIQUE DE MYRTILLE CAROTENE,False,cnops-out,difrarel,DFRL
 DIFRAREL E,brand_other,fr,OUT:EXTRAIT ANTHOCYANOSIDIQUE DE MYRTILLE ACETATE D ALPHA TOCOPHEROL,False,cnops-out,difrarel e,DFRL
 DIGERVIN,brand_other,fr,OUT:FAMOTIDINE,False,cnops-out,digervin,DKRFN
-DIGESTINE,brand_other,fr,OUT:METOCLOPRAMIDE,False,cnops-out,digestine,DKSTN
+DIGESTINE,brand,fr,METOCLOPRAMIDE,False,cnops,digestine,DKSTN
 DIGOXINE NATIVELLE,brand_other,fr,OUT:DIGOXINE,False,cnops-out,digoxine nativelle,DKSNTFL
-DILATREND,brand_other,fr,OUT:CARVEDILOL,False,cnops-out,dilatrend,DLTRND
-DILOVAC,brand_other,fr,OUT:CARVEDILOL,False,cnops-out,dilovac,DLFK
-DILRENE LP,brand_other,fr,OUT:DILTIAZEM,False,cnops-out,dilrene lp,DLRNLB
+DILATREND,brand,fr,CARVEDILOL,False,cnops,dilatrend,DLTRND
+DILOVAC,brand,fr,CARVEDILOL,False,cnops,dilovac,DLFK
+DILRENE LP,brand,fr,DILTIAZEM,False,cnops,dilrene lp,DLRNLB
 DIMAZOL,brand_other,fr,OUT:CARBIMAZOLE,False,cnops-out,dimazol,DMSL
 DINEX,brand_other,fr,OUT:DIDANOSINE,False,cnops-out,dinex,DNKS
 DIOVENOR,brand_other,fr,OUT:DIOSMINE,False,cnops-out,diovenor,DFNR
@@ -1741,32 +1741,32 @@ DIPREZAR,brand_other,fr,OUT:LOSARTAN HYDROCHLOROTHIAZIDE,False,cnops-out,dipreza
 DIPREZAR FORT,brand_other,fr,OUT:LOSARTAN HYDROCHLOROTHIAZIDE,False,cnops-out,diprezar fort,DBRSRFRT
 DIPRIVAN,brand_other,fr,OUT:PROPOFOL,False,cnops-out,diprivan,DBRFN
 DIPRO OLEOSUM,brand_other,fr,OUT:ESTRADIOL PROGESTERONE,False,cnops-out,dipro oleosum,DBRLSM
-DIPROLENE,brand_other,fr,OUT:BETAMETHASONE,False,cnops-out,diprolene,DBRLN
+DIPROLENE,brand,fr,BETAMETHASONE,False,cnops,diprolene,DBRLN
 DIPROSALIC,brand_other,fr,OUT:BETAMETHASONE ACIDE SALICYLIQUE,False,cnops-out,diprosalic,DBRSLK
-DIPROSEPT,brand_other,fr,OUT:BETAMETHASONE,False,cnops-out,diprosept,DBRSBT
-DIPROSONE,brand_other,fr,OUT:BETAMETHASONE,False,cnops-out,diprosone,DBRSN
+DIPROSEPT,brand,fr,BETAMETHASONE,False,cnops,diprosept,DBRSBT
+DIPROSONE,brand,fr,BETAMETHASONE,False,cnops,diprosone,DBRSN
 DIPROSONE NEO,brand_other,fr,OUT:BETAMETHASONE NEOMYCINE,False,cnops-out,diprosone neo,DBRSN
-DIPROSTENE,brand_other,fr,OUT:BETAMETHASONE,False,cnops-out,diprostene,DBRSTN
+DIPROSTENE,brand,fr,BETAMETHASONE,False,cnops,diprostene,DBRSTN
 DISGREN,brand_other,fr,OUT:TRIFLUSAL,False,cnops-out,disgren,DSKRN
 DISORLON,brand_other,fr,OUT:ISOSORBIDE DINITRATE,False,cnops-out,disorlon,DSRLN
 DITROPAN,brand_other,fr,OUT:OXYBUTININE,False,cnops-out,ditropan,DTRBN
 DIUREX,brand_other,fr,OUT:XIPAMIDE,False,cnops-out,diurex,DRKS
-DIURIMAT,brand_other,fr,OUT:INDAPAMIDE,False,cnops-out,diurimat,DRMT
-DIVARIUS,brand_other,fr,OUT:PAROXETINE,False,cnops-out,divarius,DFRS
+DIURIMAT,brand,fr,INDAPAMIDE,False,cnops,diurimat,DRMT
+DIVARIUS,brand,fr,PAROXETINE,False,cnops,divarius,DFRS
 DIVINA,brand_other,fr,OUT:ESTRADIOL MEDROXYPROGESTERONE,False,cnops-out,divina,DFN
 DOBUTAMINE AGUETTANT,brand_other,fr,OUT:DOBUTAMINE,False,cnops-out,dobutamine aguettant,DBTMNKTNT
 DOBUTAMINE MYLAN,brand_other,fr,OUT:DOBUTAMINE,False,cnops-out,dobutamine mylan,DBTMNMLN
 DOCETAXEL COOPER,brand_other,fr,OUT:DOCETAXEL,False,cnops-out,docetaxel cooper,DSTKSLKBR
 DOCETAXEL HOSPIRA,brand_other,fr,OUT:DOCETAXEL,False,cnops-out,docetaxel hospira,DSTKSLSBR
 DOCEWIN,brand_other,fr,OUT:DOCETAXEL,False,cnops-out,docewin,DSN
-DOGMATIL,brand_other,fr,OUT:SULPIRIDE,False,cnops-out,dogmatil,DKMTL
-DOLCISPRAY,brand_other,fr,OUT:INDOMETACINE,False,cnops-out,dolcispray,DLSBR
+DOGMATIL,brand,fr,SULPIRIDE,False,cnops,dogmatil,DKMTL
+DOLCISPRAY,brand,fr,INDOMETACINE,False,cnops,dolcispray,DLSBR
 DONTOGYL,brand_other,fr,OUT:SPIRAMYCINE METRONIDAZOLE,False,cnops-out,dontogyl,DNTKL
-DONTOMYCINE,brand_other,fr,OUT:SPIRAMYCINE,False,cnops-out,dontomycine,DNTMSN
-DONZEP,brand_other,fr,OUT:DONEPEZIL,False,cnops-out,donzep,DNSB
+DONTOMYCINE,brand,fr,SPIRAMYCINE,False,cnops,dontomycine,DNTMSN
+DONZEP,brand,fr,DONEPEZIL,False,cnops,donzep,DNSB
 DOPAMINE AGUETTANT,brand_other,fr,OUT:DOPAMINE,False,cnops-out,dopamine aguettant,DBMNKTNT
 DOPAMINE PIERRE FABRE,brand_other,fr,OUT:DOPAMINE,False,cnops-out,dopamine pierre fabre,DBMNBRFBR
-DOPEZIL RANBAXY,brand_other,fr,OUT:DONEPEZIL,False,cnops-out,dopezil ranbaxy,DBSLRNBKS
+DOPEZIL RANBAXY,brand,fr,DONEPEZIL,False,cnops,dopezil ranbaxy,DBSLRNBKS
 DORMICUM,brand_other,fr,OUT:MIDAZOLAM,False,cnops-out,dormicum,DRMKM
 DOSTINEX,brand_other,fr,OUT:CABERGOLINE,False,cnops-out,dostinex,DSTNKS
 DOTAREM,brand_other,fr,OUT:ACIDE GADOTERIQUE,False,cnops-out,dotarem,DTRM
@@ -1777,8 +1777,8 @@ DOXORUBICINE COOPER,brand_other,fr,OUT:DOXORUBICINE,False,cnops-out,doxorubicine
 DOXORUBICINE EBEWE,brand_other,fr,OUT:DOXORUBICINE,False,cnops-out,doxorubicine ebewe,DKSRBSNB
 DOXYMYCINE,brand_other,fr,OUT:DOXYCYCLINE,False,cnops-out,doxymycine,DKSMSN
 DRAMAMINE,brand_other,fr,OUT:DIMENHYDRINATE,False,cnops-out,dramamine,DRMN
-DRILL EXPECT. AD.,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,drill expect ad,DRLKSBKTD
-DRILL EXPECT. S. S.,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,drill expect s s,DRLKSBKTS
+DRILL EXPECT. AD.,brand,fr,CARBOCYSTEINE,False,cnops,drill expect ad,DRLKSBKTD
+DRILL EXPECT. S. S.,brand,fr,CARBOCYSTEINE,False,cnops,drill expect s s,DRLKSBKTS
 DRILL TOUX SÈCHE AD.,brand_other,fr,OUT:DEXTROMETHORPHANE,False,cnops-out,drill toux seche ad,DRLTKSD
 DRILL TOUX SÈCHE ENF.,brand_other,fr,OUT:DEXTROMETHORPHANE,False,cnops-out,drill toux seche enf,DRLTKSNF
 DULCILARMES,brand_other,fr,OUT:POVIDONE,False,cnops-out,dulcilarmes,DLSLRMS
@@ -1788,7 +1788,7 @@ DUOTRAV,brand_other,fr,OUT:TRAVOPROST TIMOLOL,False,cnops-out,duotrav,DTRF
 DUOVIR,brand_other,fr,OUT:LAMIVUDINE ZIDOVUDINE,False,cnops-out,duovir,DFR
 DUPHALAC,brand_other,fr,OUT:LACTULOSE,False,cnops-out,duphalac,DFLK
 DUPHASTON,brand_other,fr,OUT:DYDROGESTERONE,False,cnops-out,duphaston,DFSTN
-DUROGESIC,brand_other,fr,OUT:FENTANYL,False,cnops-out,durogesic,DRKSK
+DUROGESIC,brand,fr,FENTANYL,False,cnops,durogesic,DRKSK
 DUSPATALIN,brand_other,fr,OUT:MEBEVERINE,False,cnops-out,duspatalin,DSBTLN
 DUXIL,brand_other,fr,OUT:ALMITRINE RAUBASINE,False,cnops-out,duxil,DKSL
 DYNASTAT,brand_other,fr,OUT:PARECOXIB,False,cnops-out,dynastat,DNST
@@ -1797,15 +1797,15 @@ EAU P.P.I.,brand_other,fr,OUT:EAU POUR PREPARATION INJECTABLE,False,cnops-out,ea
 EBETAXEL,brand_other,fr,OUT:PACLITAXEL,False,cnops-out,ebetaxel,BTKSL
 ECLARAN,brand_other,fr,OUT:PEROXYDE DE BENZOYLE,False,cnops-out,eclaran,KLRN
 EFAVIR,brand_other,fr,OUT:EFAVIRENZ,False,cnops-out,efavir,FR
-EFFEXOR,brand_other,fr,OUT:VENLAFAXINE,False,cnops-out,effexor,FKSR
-EFFEXOR LP,brand_other,fr,OUT:VENLAFAXINE,False,cnops-out,effexor lp,FKSRLB
-EFFICORT HYDROPHILE,brand_other,fr,OUT:HYDROCORTISONE,False,cnops-out,efficort hydrophile,FKRTDRFL
-EFFICORT LIPOPHILE,brand_other,fr,OUT:HYDROCORTISONE,False,cnops-out,efficort lipophile,FKRTLBFL
+EFFEXOR,brand,fr,VENLAFAXINE,False,cnops,effexor,FKSR
+EFFEXOR LP,brand,fr,VENLAFAXINE,False,cnops,effexor lp,FKSRLB
+EFFICORT HYDROPHILE,brand,fr,HYDROCORTISONE,False,cnops,efficort hydrophile,FKRTDRFL
+EFFICORT LIPOPHILE,brand,fr,HYDROCORTISONE,False,cnops,efficort lipophile,FKRTLBFL
 EFFORTIL,brand_other,fr,OUT:ETILEFRINE,False,cnops-out,effortil,FRTL
 EFICAL,brand_other,fr,OUT:CALCIUM,False,cnops-out,efical,FKL
 EFITAC,brand_other,fr,OUT:RANITIDINE,False,cnops-out,efitac,FTK
 ELEBLOC,brand_other,fr,OUT:CARTEOLOL,False,cnops-out,elebloc,LBLK
-ELISOR,brand_other,fr,OUT:PRAVASTATINE,False,cnops-out,elisor,LSR
+ELISOR,brand,fr,PRAVASTATINE,False,cnops,elisor,LSR
 ELOXATINE,brand_other,fr,OUT:OXALIPLATINE,False,cnops-out,eloxatine,LKSTN
 ELUDRIL,brand_other,fr,OUT:CHLORHEXIDINE TETRACAINE,False,cnops-out,eludril,LDRL
 ELVORINE,brand_other,fr,OUT:FOLINATE DE CALCIUM,False,cnops-out,elvorine,LFRN
@@ -1825,7 +1825,7 @@ EOSINE PHARMA,brand_other,fr,OUT:EOSINE,False,cnops-out,eosine pharma,SNFRM
 EPHEDRINE AGUETTANT,brand_other,fr,OUT:EPHEDRINE,False,cnops-out,ephedrine aguettant,FDRNKTNT
 EPIDUO,brand_other,fr,OUT:ADAPALENE PEROXYDE DE BENZOYLE,False,cnops-out,epiduo,BD
 EPIRUBICINE MYLAN,brand_other,fr,OUT:EPIRUBICINE,False,cnops-out,epirubicine mylan,BRBSNMLN
-EPIVIR,brand_other,fr,OUT:LAMIVUDINE,False,cnops-out,epivir,BFR
+EPIVIR,brand,fr,LAMIVUDINE,False,cnops,epivir,BFR
 EPOTIN,brand_other,fr,OUT:ERYTHROPOIETINE HUMAINE,False,cnops-out,epotin,BTN
 EPREX,brand_other,fr,OUT:EPOETINE ALFA,False,cnops-out,eprex,BRKS
 EQUANIL,brand_other,fr,OUT:MEPROBAMATE,False,cnops-out,equanil,KNL
@@ -1834,19 +1834,19 @@ ERBITUX,brand_other,fr,OUT:CETUXIMAB,False,cnops-out,erbitux,RBTKS
 ERCEFURYL,brand_other,fr,OUT:NIFUROXAZIDE,False,cnops-out,ercefuryl,RSFRL
 ERLUS,brand_other,fr,OUT:DESLORATADINE,False,cnops-out,erlus,RLS
 ERVEVAX,brand_other,fr,OUT:VACCIN ANTI RUBEOLE,False,cnops-out,ervevax,RFKS
-ERYACNE,brand_other,fr,OUT:ERYTHROMYCINE,False,cnops-out,eryacne,RKN
-ERYFLUID,brand_other,fr,OUT:ERYTHROMYCINE,False,cnops-out,eryfluid,RFLD
-ERYSOL,brand_other,fr,OUT:ERYTHROMYCINE,False,cnops-out,erysol,RSL
-ERYTHROCINE,brand_other,fr,OUT:ERYTHROMYCINE,False,cnops-out,erythrocine,RTRSN
-ESAC,brand_other,fr,OUT:ESOMEPRAZOLE,False,cnops-out,esac,SK
+ERYACNE,brand,fr,ERYTHROMYCINE,False,cnops,eryacne,RKN
+ERYFLUID,brand,fr,ERYTHROMYCINE,False,cnops,eryfluid,RFLD
+ERYSOL,brand,fr,ERYTHROMYCINE,False,cnops,erysol,RSL
+ERYTHROCINE,brand,fr,ERYTHROMYCINE,False,cnops,erythrocine,RTRSN
+ESAC,brand,fr,ESOMEPRAZOLE,False,cnops,esac,SK
 ESCODYNE,brand_other,fr,OUT:VITAMINES MINERAUX,False,cnops-out,escodyne,SKDN
-ESIDREX,brand_other,fr,OUT:HYDROCHLOROTHIAZIDE,False,cnops-out,esidrex,SDRKS
+ESIDREX,brand,fr,HYDROCHLOROTHIAZIDE,False,cnops,esidrex,SDRKS
 ESMERON,brand_other,fr,OUT:ROCURONIUM,False,cnops-out,esmeron,SMRN
 ESTRACYT,brand_other,fr,OUT:ESTRAMUSTINE,False,cnops-out,estracyt,STRKT
-ESTRADERM,brand_other,fr,OUT:ESTRADIOL,False,cnops-out,estraderm,STRDRM
-ESTRAPATCH,brand_other,fr,OUT:ESTRADIOL,False,cnops-out,estrapatch,STRBTS
-ESTREVA,brand_other,fr,OUT:ESTRADIOL,False,cnops-out,estreva,STRF
-ESTROFEM,brand_other,fr,OUT:ESTRADIOL,False,cnops-out,estrofem,STRFM
+ESTRADERM,brand,fr,ESTRADIOL,False,cnops,estraderm,STRDRM
+ESTRAPATCH,brand,fr,ESTRADIOL,False,cnops,estrapatch,STRBTS
+ESTREVA,brand,fr,ESTRADIOL,False,cnops,estreva,STRF
+ESTROFEM,brand,fr,ESTRADIOL,False,cnops,estrofem,STRFM
 ESTULIC,brand_other,fr,OUT:GUANFACINE,False,cnops-out,estulic,STLK
 ETHAMBUTOL PHARMA,brand_other,fr,OUT:ETHAMBUTOL,False,cnops-out,ethambutol pharma,TMBTLFRM
 ETOPOPHOS,brand_other,fr,OUT:ETOPOSIDE,False,cnops-out,etopophos,TBFS
@@ -1864,7 +1864,7 @@ EURONAC,brand_other,fr,OUT:N ACETYLCYSTEINE,False,cnops-out,euronac,RNK
 EUSAPRIM FORT,brand_other,fr,OUT:SULFAMETHOXAZOLE TRIMETHOPRIME,False,cnops-out,eusaprim fort,SBRMFRT
 EXACYL,brand_other,fr,OUT:ACIDE TRANEXAMIQUE,False,cnops-out,exacyl,KSKL
 EXELON PATCH,brand_other,fr,OUT:RIVASTIGMINE,False,cnops-out,exelon patch,KSLNBTS
-EXJADE,brand_other,fr,OUT:DEFERASIROX,False,cnops-out,exjade,KSKD
+EXJADE,brand,fr,DEFERASIROX,False,cnops,exjade,KSKD
 EXOCINE,brand_other,fr,OUT:OFLOXACINE,False,cnops-out,exocine,KSN
 EXODERIL,brand_other,fr,OUT:NAFTIFINE,False,cnops-out,exoderil,KSDRL
 EXOMUC,brand_other,fr,OUT:N ACETYLCYSTEINE,False,cnops-out,exomuc,KSMK
@@ -1879,12 +1879,12 @@ FARMODOXI,brand_other,fr,OUT:DOXYCYCLINE,False,cnops-out,farmodoxi,FRMDKS
 FARMORUBICINE,brand_other,fr,OUT:EPIRUBICINE,False,cnops-out,farmorubicine,FRMRBSN
 FASIGYNE,brand_other,fr,OUT:TINIDAZOLE,False,cnops-out,fasigyne,FSKN
 FAZOL,brand_other,fr,OUT:ISOCONAZOLE,False,cnops-out,fazol,FSL
-FELDENE,brand_other,fr,OUT:PIROXICAM,False,cnops-out,feldene,FLDN
-FELDENE FAST,brand_other,fr,OUT:PIROXICAM,False,cnops-out,feldene fast,FLDNFST
-FEMARA,brand_other,fr,OUT:LETROZOLE,False,cnops-out,femara,FMR
-FENOGAL,brand_other,fr,OUT:FENOFIBRATE,False,cnops-out,fenogal,FNKL
-FENTANYL JANSSEN,brand_other,fr,OUT:FENTANYL,False,cnops-out,fentanyl janssen,FNTNLKNSN
-FENTANYL MYLAN,brand_other,fr,OUT:FENTANYL,False,cnops-out,fentanyl mylan,FNTNLMLN
+FELDENE,brand,fr,PIROXICAM,False,cnops,feldene,FLDN
+FELDENE FAST,brand,fr,PIROXICAM,False,cnops,feldene fast,FLDNFST
+FEMARA,brand,fr,LETROZOLE,False,cnops,femara,FMR
+FENOGAL,brand,fr,FENOFIBRATE,False,cnops,fenogal,FNKL
+FENTANYL JANSSEN,brand,fr,FENTANYL,False,cnops,fentanyl janssen,FNTNLKNSN
+FENTANYL MYLAN,brand,fr,FENTANYL,False,cnops,fentanyl mylan,FNTNLMLN
 FER UCB,brand_other,fr,OUT:FER,False,cnops-out,fer ucb,FRKB
 FERO-GRAD FOLIC,brand_other,fr,OUT:SULFATE FERREUX ACIDE FOLIQUE,False,cnops-out,fero grad folic,FRKRDFLK
 FERO-GRAD VIT C,brand_other,fr,OUT:SULFATE FERREUX ACIDE ASCORBIQUE VITAMINE C,False,cnops-out,fero grad vit c,FRKRDFTK
@@ -1894,20 +1894,20 @@ FIBROCARD LP,brand_other,fr,OUT:VERAPAMIL,False,cnops-out,fibrocard lp,FBRKRDLB
 FINASTERIDE GT,brand_other,fr,OUT:FINASTERIDE,False,cnops-out,finasteride gt,FNSTRDKT
 FIXICAL,brand_other,fr,OUT:CALCIUM COLECALCIFEROL VITAMINE D3,False,cnops-out,fixical,FKSKL
 FLAGENTYL,brand_other,fr,OUT:SECNIDAZOLE,False,cnops-out,flagentyl,FLKNTL
-FLAGYL,brand_other,fr,OUT:METRONIDAZOLE,False,cnops-out,flagyl,FLKL
+FLAGYL,brand,fr,METRONIDAZOLE,False,cnops,flagyl,FLKL
 FLAMMAZINE,brand_other,fr,OUT:SULFADIAZINE,False,cnops-out,flammazine,FLMSN
 FLECAINE,brand_other,fr,OUT:FLECAINIDE,False,cnops-out,flecaine,FLKN
 FLEET PHOSPHO-SODA,brand_other,fr,OUT:HYDROGENOPHOSPHATE DE SODIUM DODECAHYDRATE DIHYDROGENOPHOSPHATE DE SODIUM HYDRATE,False,cnops-out,fleet phospho soda,FLTFSFSD
-FLEXEN,brand_other,fr,OUT:KETOPROFENE,False,cnops-out,flexen,FLKSN
-FLEXEN IM,brand_other,fr,OUT:KETOPROFENE,False,cnops-out,flexen im,FLKSNM
-FLEXEN IV,brand_other,fr,OUT:KETOPROFENE,False,cnops-out,flexen iv,FLKSNF
+FLEXEN,brand,fr,KETOPROFENE,False,cnops,flexen,FLKSN
+FLEXEN IM,brand,fr,KETOPROFENE,False,cnops,flexen im,FLKSNM
+FLEXEN IV,brand,fr,KETOPROFENE,False,cnops,flexen iv,FLKSNF
 FLIXONASE,brand_other,fr,OUT:FLUTICASONE,False,cnops-out,flixonase,FLKSNS
 FLIXOTIDE,brand_other,fr,OUT:FLUTICASONE,False,cnops-out,flixotide,FLKSTD
 FLIXOTIDE DISKUS,brand_other,fr,OUT:FLUTICASONE,False,cnops-out,flixotide diskus,FLKSTDSKS
-FLOCIP,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,flocip,FLSB
+FLOCIP,brand,fr,CIPROFLOXACINE,False,cnops,flocip,FLSB
 FLODIL,brand_other,fr,OUT:FELODIPINE,False,cnops-out,flodil,FLDL
 FLOGENCYL,brand_other,fr,OUT:B ESCINE PURE ANHDYRE,False,cnops-out,flogencyl,FLKNKL
-FLONOX,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,flonox,FLNKS
+FLONOX,brand,fr,CIPROFLOXACINE,False,cnops,flonox,FLNKS
 FLOTEC,brand_other,fr,OUT:FLUTICASONE,False,cnops-out,flotec,FLTK
 FLOTRAL,brand_other,fr,OUT:ALFUZOSINE,False,cnops-out,flotral,FLTRL
 FLOXAM,brand_other,fr,OUT:FLUCLOXACILLINE,False,cnops-out,floxam,FLKSM
@@ -1917,38 +1917,38 @@ FLOXIL,brand_other,fr,OUT:FLUCLOXACILLINE,False,cnops-out,floxil,FLKSL
 FLOXIMAT,brand_other,fr,OUT:OFLOXACINE,False,cnops-out,floximat,FLKSMT
 FLOXYFRAL,brand_other,fr,OUT:FLUVOXAMINE,False,cnops-out,floxyfral,FLKSFRL
 FLUARIX,brand_other,fr,OUT:VACCIN ANTIGRIPPAL,False,cnops-out,fluarix,FLRKS
-FLUCAZOL,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,flucazol,FLKSL
+FLUCAZOL,brand,fr,FLUCONAZOLE,False,cnops,flucazol,FLKSL
 FLUCON,brand_other,fr,OUT:FLUOROMETHOLONE,False,cnops-out,flucon,FLKN
-FLUCONAZOLE GT,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,fluconazole gt,FLKNSLKT
-FLUCONAZOLE WIN,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,fluconazole win,FLKNSLN
-FLUCTINE GENPHARMA,brand_other,fr,OUT:FLUOXETINE,False,cnops-out,fluctine genpharma,FLKTNKNFRM
+FLUCONAZOLE GT,brand,fr,FLUCONAZOLE,False,cnops,fluconazole gt,FLKNSLKT
+FLUCONAZOLE WIN,brand,fr,FLUCONAZOLE,False,cnops,fluconazole win,FLKNSLN
+FLUCTINE GENPHARMA,brand,fr,FLUOXETINE,False,cnops,fluctine genpharma,FLKTNKNFRM
 FLUDARA,brand_other,fr,OUT:FLUDARABINE,False,cnops-out,fludara,FLDR
-FLUDEX,brand_other,fr,OUT:INDAPAMIDE,False,cnops-out,fludex,FLDKS
-FLUDEX LP,brand_other,fr,OUT:INDAPAMIDE,False,cnops-out,fludex lp,FLDKSLB
-FLUGIZOL,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,flugizol,FLKSL
+FLUDEX,brand,fr,INDAPAMIDE,False,cnops,fludex,FLDKS
+FLUDEX LP,brand,fr,INDAPAMIDE,False,cnops,fludex lp,FLDKSLB
+FLUGIZOL,brand,fr,FLUCONAZOLE,False,cnops,flugizol,FLKSL
 FLUIBRON,brand_other,fr,OUT:AMBROXOL,False,cnops-out,fluibron,FLBRN
 FLUIMUCIL,brand_other,fr,OUT:ACETYLCYSTEINE,False,cnops-out,fluimucil,FLMSL
 FLUMAX,brand_other,fr,OUT:ENOXAPARINE,False,cnops-out,flumax,FLMKS
-FLUMYK,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,flumyk,FLMK
+FLUMYK,brand,fr,FLUCONAZOLE,False,cnops,flumyk,FLMK
 FLUOCARIL BF,brand_other,fr,OUT:MONOFLUOROPHOSPHATE DE SODIUM,False,cnops-out,fluocaril bf,FLKRLBF
 FLUORESCEINE,brand_other,fr,OUT:FLUORESCEINE SODIQUE,False,cnops-out,fluoresceine,FLRSN
 FLUORO URACILE ICN,brand_other,fr,OUT:FLUOROURACIL,False,cnops-out,fluoro uracile icn,FLRSLKN
 FLUOROURACIL EBEWE,brand_other,fr,OUT:FLUOROURACIL,False,cnops-out,fluorouracil ebewe,FLRSLB
 FLUOROURACILE MYLAN,brand_other,fr,OUT:FLUOROURACIL,False,cnops-out,fluorouracile mylan,FLRSLMLN
 FLUOSEPT,brand_other,fr,OUT:ESTER BENZYLSALICYLIQUE BIFLUORURE D AMMONIUM,False,cnops-out,fluosept,FLSBT
-FLUOXET,brand_other,fr,OUT:FLUOXETINE,False,cnops-out,fluoxet,FLKST
+FLUOXET,brand,fr,FLUOXETINE,False,cnops,fluoxet,FLKST
 FLUPEN,brand_other,fr,OUT:FLUCLOXACILLINE,False,cnops-out,flupen,FLBN
 FLUSKIN,brand_other,fr,OUT:FLUOCINONIDE,False,cnops-out,fluskin,FLSKN
 FLUSKIN NEOMYCINE,brand_other,fr,OUT:FLUOCINONIDE NEOMYCINE,False,cnops-out,fluskin neomycine,FLSKNMSN
 FLUSTAPH,brand_other,fr,OUT:FLUCLOXACILLINE,False,cnops-out,flustaph,FLSTF
 FLUTAM,brand_other,fr,OUT:FLUTAMIDE,False,cnops-out,flutam,FLTM
-FLUVIC ENFANT,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,fluvic enfant,FLFKNFNT
+FLUVIC ENFANT,brand,fr,CARBOCYSTEINE,False,cnops,fluvic enfant,FLFKNFNT
 FLUZAIR,brand_other,fr,OUT:FLUTICASONE,False,cnops-out,fluzair,FLSR
-FLUZOFT,brand_other,fr,OUT:FLUOXETINE,False,cnops-out,fluzoft,FLSFT
+FLUZOFT,brand,fr,FLUOXETINE,False,cnops,fluzoft,FLSFT
 FOLIFER,brand_other,fr,OUT:SULFATE FERREUX ACIDE FOLIQUE,False,cnops-out,folifer,FLFR
 FOLINATE DE CALCIUM AGUETTANT,brand_other,fr,OUT:FOLINATE DE CALCIUM,False,cnops-out,folinate de calcium aguettant,FLNTDKLSMKTNT
 FONGAMIL,brand_other,fr,OUT:OMOCONAZOLE,False,cnops-out,fongamil,FNKML
-FONGICAN,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,fongican,FNKN
+FONGICAN,brand,fr,FLUCONAZOLE,False,cnops,fongican,FNKN
 FONZYLANE,brand_other,fr,OUT:BUFLOMEDIL,False,cnops-out,fonzylane,FNSLN
 FORADIL,brand_other,fr,OUT:FORMOTEROL,False,cnops-out,foradil,FRDL
 FORENE (H),brand_other,fr,OUT:ISOFLURANE,False,cnops-out,forene h,FRN
@@ -1980,7 +1980,7 @@ FURADANTINE,brand_other,fr,OUT:NITROFURANTOINE,False,cnops-out,furadantine,FRDNT
 FURAZIDE,brand_other,fr,OUT:NITROFURANTOINE,False,cnops-out,furazide,FRSD
 GABAMOX,brand_other,fr,OUT:GABAPENTINE,False,cnops-out,gabamox,KBMKS
 GALIRENE,brand_other,fr,OUT:BROMURE DE CALCIUM LACTATE DE CALCIUM,False,cnops-out,galirene,KLRN
-GALVUS,brand_other,fr,OUT:VILDAGLIPTINE,False,cnops-out,galvus,KLFS
+GALVUS,brand,fr,VILDAGLIPTINE,False,cnops,galvus,KLFS
 GARDASIL,brand_other,fr,OUT:VACCIN QUADRIVALENT CONTRE LE VIRUS HPV SEROTYPES 6 11 16 ET 18,False,cnops-out,gardasil,KRDSL
 GARDENAL,brand_other,fr,OUT:PHENOBARBITAL,False,cnops-out,gardenal,KRDNL
 GASTROCYNESINE,brand_other,fr,OUT:SOUCHE HOMEOPATHIQUE,False,cnops-out,gastrocynesine,KSTRKNSN
@@ -2009,29 +2009,29 @@ GENTAMICINE LLORENTE,brand_other,fr,OUT:GENTAMICINE,False,cnops-out,gentamicine 
 GENTAMICINE POMMADE,brand_other,fr,OUT:GENTAMICINE,False,cnops-out,gentamicine pommade,KNTMSNBMD
 GENTOSYL,brand_other,fr,OUT:GENTAMICINE,False,cnops-out,gentosyl,KNTSL
 GEOMYCINE,brand_other,fr,OUT:OXYTETRACYCLINE,False,cnops-out,geomycine,KMSN
-GEPRID,brand_other,fr,OUT:GLIMEPIRIDE,False,cnops-out,geprid,KBRD
+GEPRID,brand,fr,GLIMEPIRIDE,False,cnops,geprid,KBRD
 GINKOR FORT,brand_other,fr,OUT:EXTRAIT DE GINKGO BILOBA HEPTAMINOL TROXERUTINE,False,cnops-out,ginkor fort,KNKRFRT
 GINKOR PROCTO,brand_other,fr,OUT:EXTRAIT DE GINKGO BILOBA HEPTAMINOL,False,cnops-out,ginkor procto,KNKRBRKT
-GIROFLOX,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,giroflox,KRFLKS
+GIROFLOX,brand,fr,CIPROFLOXACINE,False,cnops,giroflox,KRFLKS
 GIVALEX,brand_other,fr,OUT:HEXETIDINE CHOLINE SALICYLATE,False,cnops-out,givalex,KFLKS
-GLEMA,brand_other,fr,OUT:GLIMEPIRIDE,False,cnops-out,glema,KLM
+GLEMA,brand,fr,GLIMEPIRIDE,False,cnops,glema,KLM
 GLIDIABET,brand_other,fr,OUT:GLIBENCLAMIDE,False,cnops-out,glidiabet,KLDBT
-GLIMEWIN,brand_other,fr,OUT:GLIMEPIRIDE,False,cnops-out,glimewin,KLMN
+GLIMEWIN,brand,fr,GLIMEPIRIDE,False,cnops,glimewin,KLMN
 GLIPHARM,brand_other,fr,OUT:GLIBENCLAMIDE,False,cnops-out,glipharm,KLFRM
 GLIVEC,brand_other,fr,OUT:IMATINIB,False,cnops-out,glivec,KLFK
 GLUCAGEN HYPOKIT,brand_other,fr,OUT:GLUCAGON,False,cnops-out,glucagen hypokit,KLKNBKT
 GLUCONATE DE CALCIUM,brand_other,fr,OUT:CALCIUM,False,cnops-out,gluconate de calcium,KLKNTDKLSM
 GLUCOR,brand_other,fr,OUT:ACARBOSE,False,cnops-out,glucor,KLKR
 GLURENOR,brand_other,fr,OUT:GLIQUIDONE,False,cnops-out,glurenor,KLRNR
-GLYAZID,brand_other,fr,OUT:GLICLAZIDE,False,cnops-out,glyazid,KLSD
-GLYCEMAT,brand_other,fr,OUT:GLICLAZIDE,False,cnops-out,glycemat,KLSMT
-GLYSET,brand_other,fr,OUT:GLIMEPIRIDE,False,cnops-out,glyset,KLST
+GLYAZID,brand,fr,GLICLAZIDE,False,cnops,glyazid,KLSD
+GLYCEMAT,brand,fr,GLICLAZIDE,False,cnops,glycemat,KLSMT
+GLYSET,brand,fr,GLIMEPIRIDE,False,cnops,glyset,KLST
 GONAL-F,brand_other,fr,OUT:FOLLITROPINE ALFA,False,cnops-out,gonal f,KNLF
 GONIOSOL,brand_other,fr,OUT:HYDROXYETHYLCELLULOSE,False,cnops-out,goniosol,KNSL
 GRACIAL,brand_other,fr,OUT:DESOGESTREL ETHINYLESTRADIOL,False,cnops-out,gracial,KRSL
 GRAN,brand_other,fr,OUT:LENOGRASTIM,False,cnops-out,gran,KRN
 GRANOCYTE,brand_other,fr,OUT:LENOGRASTIM,False,cnops-out,granocyte,KRNKT
-GRINZOLE,brand_other,fr,OUT:METRONIDAZOLE,False,cnops-out,grinzole,KRNSL
+GRINZOLE,brand,fr,METRONIDAZOLE,False,cnops,grinzole,KRNSL
 GRISEO,brand_other,fr,OUT:GRISEOFULVINE,False,cnops-out,griseo,KRS
 GRISEO SALICYLEE,brand_other,fr,OUT:GRISEOFULVINE ACIDE SALICYLIQUE,False,cnops-out,griseo salicylee,KRSLKL
 GRISEOPHARM,brand_other,fr,OUT:GRISEOFULVINE,False,cnops-out,griseopharm,KRSFRM
@@ -2058,10 +2058,10 @@ HEPT-A-MYL,brand_other,fr,OUT:HEPTAMINOL,False,cnops-out,hept a myl,BTML
 HERCEPTIN,brand_other,fr,OUT:TRASTUZUMAB,False,cnops-out,herceptin,RSBTN
 HERPEVIR,brand_other,fr,OUT:ACICLOVIR,False,cnops-out,herpevir,RBFR
 HEXABRIX,brand_other,fr,OUT:IOXAGLATE DE SODIUM ET DE MEGLUMINE,False,cnops-out,hexabrix,KSBRKS
-HEXAPNEUMINE,brand_other,fr,OUT:BICLOTYMOL,False,cnops-out,hexapneumine,KSBNMN
-HEXAPNEUMINE AD,brand_other,fr,OUT:BICLOTYMOL,False,cnops-out,hexapneumine ad,KSBNMND
-HEXAPNEUMINE ENF,brand_other,fr,OUT:BICLOTYMOL,False,cnops-out,hexapneumine enf,KSBNMNF
-HEXAPNEUMINE NR,brand_other,fr,OUT:BICLOTYMOL,False,cnops-out,hexapneumine nr,KSBNMNR
+HEXAPNEUMINE,brand,fr,BICLOTYMOL,False,cnops,hexapneumine,KSBNMN
+HEXAPNEUMINE AD,brand,fr,BICLOTYMOL,False,cnops,hexapneumine ad,KSBNMND
+HEXAPNEUMINE ENF,brand,fr,BICLOTYMOL,False,cnops,hexapneumine enf,KSBNMNF
+HEXAPNEUMINE NR,brand,fr,BICLOTYMOL,False,cnops,hexapneumine nr,KSBNMNR
 HEXIDYL,brand_other,fr,OUT:HEXETIDINE,False,cnops-out,hexidyl,KSDL
 HEXOMEDINE,brand_other,fr,OUT:HEXAMIDINE,False,cnops-out,hexomedine,KSMDN
 HEXOMEDINE TRANSCUTANEE,brand_other,fr,OUT:HEXAMIDINE,False,cnops-out,hexomedine transcutanee,KSMDNTRNSKTN
@@ -2084,17 +2084,17 @@ HUMALOG KWIK PEN MIX,brand_other,fr,OUT:INSULINE HUMAINE,False,cnops-out,humalog
 HUMALOG MIX,brand_other,fr,OUT:INSULINE HUMAINE,False,cnops-out,humalog mix,MLKMKS
 HUMEX (FOURNIER) TAMPON,brand_other,fr,OUT:LEVOMENTHOL CAMPHRE RACEMIQUE,False,cnops-out,humex fournier tampon,MKSFRNRTMBN
 HUMEX COLLUTOIRE,brand_other,fr,OUT:CHLORHYDRATE DE LIDOCAINE CHLORURE DE BENZALKONIUM,False,cnops-out,humex collutoire,MKSKLTR
-HUMEX EXPECTORANT ADULTES,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,humex expectorant adultes,MKSKSBKTRNTDLTS
-HUMEX EXPECTORANT ENFANTS ET NOURRISONS,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,humex expectorant enfants et nourrisons,MKSKSBKTRNTNFNTSTNRSNS
-HUMEX MAL DE GORGE MIEL CITRON,brand_other,fr,OUT:BICLOTYMOL,False,cnops-out,humex mal de gorge miel citron,MKSMLDKRKMLSTRN
+HUMEX EXPECTORANT ADULTES,brand,fr,CARBOCYSTEINE,False,cnops,humex expectorant adultes,MKSKSBKTRNTDLTS
+HUMEX EXPECTORANT ENFANTS ET NOURRISONS,brand,fr,CARBOCYSTEINE,False,cnops,humex expectorant enfants et nourrisons,MKSKSBKTRNTNFNTSTNRSNS
+HUMEX MAL DE GORGE MIEL CITRON,brand,fr,BICLOTYMOL,False,cnops,humex mal de gorge miel citron,MKSMLDKRKMLSTRN
 HUMEX NASAL,brand_other,fr,OUT:CHLORURE DE BENZALKONIUM,False,cnops-out,humex nasal,MKSNSL
 HUMIRA,brand_other,fr,OUT:ADALIMUMAB,False,cnops-out,humira,MR
 HYDERGINE,brand_other,fr,OUT:DIHYDROERGOTOXINE,False,cnops-out,hydergine,DRKN
-HYDRACORT,brand_other,fr,OUT:HYDROCORTISONE,False,cnops-out,hydracort,DRKRT
+HYDRACORT,brand,fr,HYDROCORTISONE,False,cnops,hydracort,DRKRT
 HYDRALIN,brand_other,fr,OUT:PERBORATE DE SODIUM BORAX,False,cnops-out,hydralin,DRLN
 HYDREA,brand_other,fr,OUT:HYDROXYCARBAMIDE,False,cnops-out,hydrea,DR
-HYDROCORTISONE LEURQUIN,brand_other,fr,OUT:HYDROCORTISONE,False,cnops-out,hydrocortisone leurquin,DRKRTSNLRKN
-HYDROCORTISONE ROUSSEL,brand_other,fr,OUT:HYDROCORTISONE,False,cnops-out,hydrocortisone roussel,DRKRTSNRSL
+HYDROCORTISONE LEURQUIN,brand,fr,HYDROCORTISONE,False,cnops,hydrocortisone leurquin,DRKRTSNLRKN
+HYDROCORTISONE ROUSSEL,brand,fr,HYDROCORTISONE,False,cnops,hydrocortisone roussel,DRKRTSNRSL
 HYDROSOL POLYVITAMINE,brand_other,fr,OUT:MULTIPLE,False,cnops-out,hydrosol polyvitamine,DRSLBLFTMN
 HYDROXO,brand_other,fr,OUT:HYDROXOCOBALAMINE,False,cnops-out,hydroxo,DRKS
 HYPERIUM,brand_other,fr,OUT:RILMENIDINE,False,cnops-out,hyperium,BRM
@@ -2107,30 +2107,30 @@ IBEFLOX,brand_other,fr,OUT:OFLOXACINE,False,cnops-out,ibeflox,BFLKS
 ICANAL,brand_other,fr,OUT:NICARDIPINE,False,cnops-out,icanal,KNL
 ICANAL RETARD,brand_other,fr,OUT:NICARDIPINE,False,cnops-out,icanal retard,KNLRTRD
 ICAZ LP,brand_other,fr,OUT:ISRADIPINE,False,cnops-out,icaz lp,KSLB
-ICIN,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,icin,SN
+ICIN,brand,fr,CIPROFLOXACINE,False,cnops,icin,SN
 IDARAC,brand_other,fr,OUT:FLOCTAFENINE,False,cnops-out,idarac,DRK
 IDEOS,brand_other,fr,OUT:CALCIUM COLECALCIFEROL VITAMINE D3,False,cnops-out,ideos,DS
-IDOL,brand_other,fr,OUT:INDOMETACINE,False,cnops-out,idol,DL
-IKARAN,brand_other,fr,OUT:DIHYDROERGOTAMINE,False,cnops-out,ikaran,KRN
-IKARAN LP,brand_other,fr,OUT:DIHYDROERGOTAMINE,False,cnops-out,ikaran lp,KRNLB
+IDOL,brand,fr,INDOMETACINE,False,cnops,idol,DL
+IKARAN,brand,fr,DIHYDROERGOTAMINE,False,cnops,ikaran,KRN
+IKARAN LP,brand,fr,DIHYDROERGOTAMINE,False,cnops,ikaran lp,KRNLB
 IMATEC,brand_other,fr,OUT:IMATINIB,False,cnops-out,imatec,MTK
 IMATINIB COOPER,brand_other,fr,OUT:IMATINIB,False,cnops-out,imatinib cooper,MTNBKBR
-IMIDAZOL,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,imidazol,MDSL
+IMIDAZOL,brand,fr,FLUCONAZOLE,False,cnops,imidazol,MDSL
 IMIGRAN,brand_other,fr,OUT:SUMATRIPTAN,False,cnops-out,imigran,MKRN
-IMIZINE,brand_other,fr,OUT:METRONIDAZOLE,False,cnops-out,imizine,MSN
+IMIZINE,brand,fr,METRONIDAZOLE,False,cnops,imizine,MSN
 IMMUCYST,brand_other,fr,OUT:LA TUBERCULOSE BCG,False,cnops-out,immucyst,MKST
 IMMUNOGLOBULINE NORMALE IV-LFB-CNTS,brand_other,fr,OUT:IMMUNOGLOBULINE HUMAINE NORMALE,False,cnops-out,immunoglobuline normale iv lfb cnts,MNKLBLNRMLFLFBKNTS
 IMOVANE,brand_other,fr,OUT:ZOPICLONE,False,cnops-out,imovane,MFN
 IMUREL,brand_other,fr,OUT:AZATHIOPRINE,False,cnops-out,imurel,MRL
 IMUSPORIN,brand_other,fr,OUT:CICLOSPORINE,False,cnops-out,imusporin,MSBRN
-INALAP,brand_other,fr,OUT:ENALAPRIL,False,cnops-out,inalap,NLB
+INALAP,brand,fr,ENALAPRIL,False,cnops,inalap,NLB
 INDOBIOTIC,brand_other,fr,OUT:INDOMETACINE GENTAMICINE,False,cnops-out,indobiotic,NDBTK
-INDOCOLLYRE,brand_other,fr,OUT:INDOMETACINE,False,cnops-out,indocollyre,NDKLR
-INDOLAN,brand_other,fr,OUT:INDOMETACINE,False,cnops-out,indolan,NDLN
-INDOPHARM,brand_other,fr,OUT:INDOMETACINE,False,cnops-out,indopharm,NDFRM
+INDOCOLLYRE,brand,fr,INDOMETACINE,False,cnops,indocollyre,NDKLR
+INDOLAN,brand,fr,INDOMETACINE,False,cnops,indolan,NDLN
+INDOPHARM,brand,fr,INDOMETACINE,False,cnops,indopharm,NDFRM
 INDUCTAN,brand_other,fr,OUT:TRIMEBUTINE,False,cnops-out,inductan,NDKTN
 INEGY,brand_other,fr,OUT:SIMVASTATINE EZETIMIBE,False,cnops-out,inegy,NK
-INEXIUM,brand_other,fr,OUT:ESOMEPRAZOLE,False,cnops-out,inexium,NKSM
+INEXIUM,brand,fr,ESOMEPRAZOLE,False,cnops,inexium,NKSM
 INFANRIX HEXA,brand_other,fr,OUT:VACCIN D T COQ P HIB HEPATITE B,False,cnops-out,infanrix hexa,NFNRKSKS
 INFANRIX IPV,brand_other,fr,OUT:VACCIN D T COQ P,False,cnops-out,infanrix ipv,NFNRKSBF
 INFANRIX IPV / HIB,brand_other,fr,OUT:VACCIN D T COQ P HIB,False,cnops-out,infanrix ipv hib,NFNRKSBFB
@@ -2189,10 +2189,10 @@ KENACORT RETARD,brand_other,fr,OUT:TRIAMCINOLONE,False,cnops-out,kenacort retard
 KENALCOL,brand_other,fr,OUT:TRIAMCINOLONE CHLORURE DE BENZALKONIUM,False,cnops-out,kenalcol,KNLKL
 KEPPRA,brand_other,fr,OUT:LEVETIRACETAM,False,cnops-out,keppra,KBR
 KERLONE,brand_other,fr,OUT:BETAXOLOL,False,cnops-out,kerlone,KRLN
-KETALGIC LP,brand_other,fr,OUT:KETOPROFENE,False,cnops-out,ketalgic lp,KTLKLB
+KETALGIC LP,brand,fr,KETOPROFENE,False,cnops,ketalgic lp,KTLKLB
 KETODERM,brand_other,fr,OUT:KETOCONAZOLE,False,cnops-out,ketoderm,KTDRM
-KETOFLEX,brand_other,fr,OUT:KETOPROFENE,False,cnops-out,ketoflex,KTFLKS
-KETUM,brand_other,fr,OUT:KETOPROFENE,False,cnops-out,ketum,KTM
+KETOFLEX,brand,fr,KETOPROFENE,False,cnops,ketoflex,KTFLKS
+KETUM,brand,fr,KETOPROFENE,False,cnops,ketum,KTM
 KIDROLASE,brand_other,fr,OUT:ASPARAGINASE,False,cnops-out,kidrolase,KDRLS
 KLEAN PREP,brand_other,fr,OUT:MULTIPLE,False,cnops-out,klean prep,KLNBRB
 KLIACEF,brand_other,fr,OUT:CEFACLOR,False,cnops-out,kliacef,KLSF
@@ -2202,7 +2202,7 @@ KOGENATE,brand_other,fr,OUT:OCTOCOG ALPHA FVIII RECOMBINANT,False,cnops-out,koge
 KONAKION MM,brand_other,fr,OUT:PHYTOMENADIONE,False,cnops-out,konakion mm,KNKNM
 KONAKION MM PAEDIATRIC,brand_other,fr,OUT:PHYTOMENADIONE,False,cnops-out,konakion mm paediatric,KNKNMBDTRK
 KYTRIL,brand_other,fr,OUT:GRANISETRON,False,cnops-out,kytril,KTRL
-LACINE,brand_other,fr,OUT:LOSARTAN,False,cnops-out,lacine,LSN
+LACINE,brand,fr,LOSARTAN,False,cnops,lacine,LSN
 LACIPIL,brand_other,fr,OUT:LACIDIPINE,False,cnops-out,lacipil,LSBL
 LACRIFLUIDE,brand_other,fr,OUT:CARBOMERE 980,False,cnops-out,lacrifluide,LKRFLD
 LACRINORM,brand_other,fr,OUT:CARBOMERE 980,False,cnops-out,lacrinorm,LKRNRM
@@ -2212,8 +2212,8 @@ LACTEOL FORT,brand_other,fr,OUT:LACTOBACILLUS ACIDOPHILLUS,False,cnops-out,lacte
 LACTULAX,brand_other,fr,OUT:LACTULOSE,False,cnops-out,lactulax,LKTLKS
 LAEVOLAC,brand_other,fr,OUT:LACTULOSE,False,cnops-out,laevolac,LFLK
 LAMICTAL,brand_other,fr,OUT:LAMOTRIGINE,False,cnops-out,lamictal,LMKTL
-LAMISIL,brand_other,fr,OUT:TERBINAFINE,False,cnops-out,lamisil,LMSL
-LAMIVIR,brand_other,fr,OUT:LAMIVUDINE,False,cnops-out,lamivir,LMFR
+LAMISIL,brand,fr,TERBINAFINE,False,cnops,lamisil,LMSL
+LAMIVIR,brand,fr,LAMIVUDINE,False,cnops,lamivir,LMFR
 LANPROL,brand_other,fr,OUT:LANSOPRAZOLE,False,cnops-out,lanprol,LNBRL
 LANSOYL,brand_other,fr,OUT:PARAFFINE LIQUIDE,False,cnops-out,lansoyl,LNSL
 LANTUS,brand_other,fr,OUT:INSULINE HUMAINE,False,cnops-out,lantus,LNTS
@@ -2226,12 +2226,12 @@ LAROSCORBINE ZINC,brand_other,fr,OUT:ACIDE ASCORBIQUE ZINC,False,cnops-out,laros
 LAROXYL,brand_other,fr,OUT:AMITRIPTYLINE,False,cnops-out,laroxyl,LRKSL
 LECTIL,brand_other,fr,OUT:BETAHISTINE,False,cnops-out,lectil,LKTL
 LEDERFOLINE,brand_other,fr,OUT:FOLINATE DE CALCIUM,False,cnops-out,lederfoline,LDRFLN
-LEDERTREXATE,brand_other,fr,OUT:METHOTREXATE,False,cnops-out,ledertrexate,LDRTRKST
+LEDERTREXATE,brand,fr,METHOTREXATE,False,cnops,ledertrexate,LDRTRKST
 LEPONEX,brand_other,fr,OUT:CLOZAPINE,False,cnops-out,leponex,LBNKS
 LESCOL,brand_other,fr,OUT:FLUVASTATINE,False,cnops-out,lescol,LSKL
 LESCOL LP,brand_other,fr,OUT:FLUVASTATINE,False,cnops-out,lescol lp,LSKLB
-LETROZOL GT,brand_other,fr,OUT:LETROZOLE,False,cnops-out,letrozol gt,LTRSLKT
-LETROZOLE GT,brand_other,fr,OUT:LETROZOLE,False,cnops-out,letrozole gt,LTRSLKT
+LETROZOL GT,brand,fr,LETROZOLE,False,cnops,letrozol gt,LTRSLKT
+LETROZOLE GT,brand,fr,LETROZOLE,False,cnops,letrozole gt,LTRSLKT
 LEUCODININE,brand_other,fr,OUT:MEQUINOL,False,cnops-out,leucodinine,LKDN
 LEVEMIR FLEXPEN,brand_other,fr,OUT:INSULINE HUMAINE,False,cnops-out,levemir flexpen,LFMRFLKSBN
 LEVEMIR PENF,brand_other,fr,OUT:INSULINE DETEMIR,False,cnops-out,levemir penf,LFMRBNF
@@ -2241,17 +2241,17 @@ LEVOPHTA,brand_other,fr,OUT:LEVOCABASTINE,False,cnops-out,levophta,LFT
 LEXOMIL,brand_other,fr,OUT:BROMAZEPAM,False,cnops-out,lexomil,LKSML
 LEXUS,brand_other,fr,OUT:DOCETAXEL,False,cnops-out,lexus,LKS
 LIBRAX,brand_other,fr,OUT:CLIDINIUM CHLORDIAZEPOXIDE,False,cnops-out,librax,LBRKS
-LIFONGID,brand_other,fr,OUT:TERBINAFINE,False,cnops-out,lifongid,LFNKD
+LIFONGID,brand,fr,TERBINAFINE,False,cnops,lifongid,LFNKD
 LILLYPEN NPH,brand_other,fr,OUT:INSULINE HUMAINE,False,cnops-out,lillypen nph,LBNF
 LILLYPEN PROFIL,brand_other,fr,OUT:INSULINE HUMAINE,False,cnops-out,lillypen profil,LBNBRFL
 LINCOCINE,brand_other,fr,OUT:LINCOMYCINE,False,cnops-out,lincocine,LNKSN
-LIOMETACEN,brand_other,fr,OUT:INDOMETACINE,False,cnops-out,liometacen,LMTSN
+LIOMETACEN,brand,fr,INDOMETACINE,False,cnops,liometacen,LMTSN
 LIORESAL,brand_other,fr,OUT:BACLOFENE,False,cnops-out,lioresal,LRSL
 LIOTON,brand_other,fr,OUT:HEPARINE SODIQUE,False,cnops-out,lioton,LTN
 LIPANOR,brand_other,fr,OUT:CIPROFIBRATE,False,cnops-out,lipanor,LBNR
-LIPANTHYL,brand_other,fr,OUT:FENOFIBRATE,False,cnops-out,lipanthyl,LBNTL
+LIPANTHYL,brand,fr,FENOFIBRATE,False,cnops,lipanthyl,LBNTL
 LIPIODOL,brand_other,fr,OUT:ESTERS ETHYLIQUES D ACIDES GRAS IODES DE L HUILE D OEILLETTE,False,cnops-out,lipiodol,LBDL
-LIPISTAT,brand_other,fr,OUT:SIMVASTATINE,False,cnops-out,lipistat,LBST
+LIPISTAT,brand,fr,SIMVASTATINE,False,cnops,lipistat,LBST
 LIPOSIC,brand_other,fr,OUT:CARBOMERE 980,False,cnops-out,liposic,LBSK
 LITAK,brand_other,fr,OUT:CLADRIBINE,False,cnops-out,litak,LTK
 LIVIAL,brand_other,fr,OUT:TIBOLONE,False,cnops-out,livial,LFL
@@ -2260,14 +2260,14 @@ LOCACID,brand_other,fr,OUT:TRETINOINE,False,cnops-out,locacid,LKSD
 LOCAPRED,brand_other,fr,OUT:DESONIDE,False,cnops-out,locapred,LKBRD
 LOCATOP,brand_other,fr,OUT:DESONIDE,False,cnops-out,locatop,LKTB
 LOCERYL,brand_other,fr,OUT:AMOROLFINE,False,cnops-out,loceryl,LSRL
-LOFAT,brand_other,fr,OUT:FENOFIBRATE,False,cnops-out,lofat,LFT
+LOFAT,brand,fr,FENOFIBRATE,False,cnops,lofat,LFT
 LOMET,brand_other,fr,OUT:LANSOPRAZOLE,False,cnops-out,lomet,LMT
 LONGAMYCINE,brand_other,fr,OUT:DOXYCYCLINE,False,cnops-out,longamycine,LNKMSN
 LOPRESSOR RETARD,brand_other,fr,OUT:METOPROLOL,False,cnops-out,lopressor retard,LBRSRTRD
 LOPRIL,brand_other,fr,OUT:CAPTOPRIL,False,cnops-out,lopril,LBRL
 LORAZEPAM PHARMA,brand_other,fr,OUT:LORAZEPAM,False,cnops-out,lorazepam pharma,LRSBMFRM
 LOSARTAN /HCTZ GT,brand_other,fr,OUT:LOSARTAN HYDROCHLOROTHIAZIDE,False,cnops-out,losartan hctz gt,LSRTNKTSKT
-LOSARTAN GT,brand_other,fr,OUT:LOSARTAN,False,cnops-out,losartan gt,LSRTNKT
+LOSARTAN GT,brand,fr,LOSARTAN,False,cnops,losartan gt,LSRTNKT
 LOVENOX,brand_other,fr,OUT:ENOXAPARINE,False,cnops-out,lovenox,LFNKS
 LOXEN,brand_other,fr,OUT:NICARDIPINE,False,cnops-out,loxen,LKSN
 LOXEN LP,brand_other,fr,OUT:NICARDIPINE,False,cnops-out,loxen lp,LKSNLB
@@ -2282,7 +2282,7 @@ LYSO,brand_other,fr,OUT:LYSOZYME PYRIDOXINE VITAMINE B6,False,cnops-out,lyso,LS
 LYSOPURIC,brand_other,fr,OUT:ALLOPURINOL,False,cnops-out,lysopuric,LSBRK
 MAALOX,brand_other,fr,OUT:HYDROXYDE D ALUMINIUM HYDROXYDE DE MAGNESIUM,False,cnops-out,maalox,MLKS
 MABTHERA,brand_other,fr,OUT:RITUXIMAB,False,cnops-out,mabthera,MBTR
-MACROCID,brand_other,fr,OUT:ERYTHROMYCINE,False,cnops-out,macrocid,MKRSD
+MACROCID,brand,fr,ERYTHROMYCINE,False,cnops,macrocid,MKRSD
 MADECASSOL,brand_other,fr,OUT:CENTELLA ASIATICA,False,cnops-out,madecassol,MDKSL
 MADOPAR,brand_other,fr,OUT:LEVODOPA BENSERAZIDE,False,cnops-out,madopar,MDBR
 MAGNE,brand_other,fr,OUT:LACTATE DE MAGNESIUM PIDOLATE DE MAGNESIUM,False,cnops-out,magne,MKN
@@ -2291,7 +2291,7 @@ MALANIL,brand_other,fr,OUT:ATOVAQUONE CHLORHYDRATE DE PROGUANIL,False,cnops-out,
 MALTOFER,brand_other,fr,OUT:FER,False,cnops-out,maltofer,MLTFR
 MARCAINE,brand_other,fr,OUT:BUPIVACAINE,False,cnops-out,marcaine,MRKN
 MARCAINE RACHIANESTHESIE,brand_other,fr,OUT:BUPIVACAINE,False,cnops-out,marcaine rachianesthesie,MRKNRSNSTS
-MARVIL,brand_other,fr,OUT:OLANZAPINE,False,cnops-out,marvil,MRFL
+MARVIL,brand,fr,OLANZAPINE,False,cnops,marvil,MRFL
 MAXAIR,brand_other,fr,OUT:PIRBUTEROL,False,cnops-out,maxair,MKSR
 MAXEPA,brand_other,fr,OUT:HUILE NATURELLE DE CHAIR DE POISSON,False,cnops-out,maxepa,MKSB
 MAXIDROL,brand_other,fr,OUT:DEXAMETHASONE NEOMYCINE,False,cnops-out,maxidrol,MKSDRL
@@ -2300,23 +2300,23 @@ MAXIMAG,brand_other,fr,OUT:MAGNESIUM PIDOLATE,False,cnops-out,maximag,MKSMK
 MEBEVERINE FORTE,brand_other,fr,OUT:MEBEVERINE,False,cnops-out,mebeverine forte,MBFRNFRT
 MEBO,brand_other,fr,OUT:BAICALLINE SITOSTEROL,False,cnops-out,mebo,MB
 MEDIATOR,brand_other,fr,OUT:BENFLUOREX,False,cnops-out,mediator,MDTR
-MEDIBRONC ADULTE,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,medibronc adulte,MDBRNKDLT
-MEDIBRONC ENFANT,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,medibronc enfant,MDBRNKNFNT
+MEDIBRONC ADULTE,brand,fr,CARBOCYSTEINE,False,cnops,medibronc adulte,MDBRNKDLT
+MEDIBRONC ENFANT,brand,fr,CARBOCYSTEINE,False,cnops,medibronc enfant,MDBRNKNFNT
 MEDIVEINE,brand_other,fr,OUT:DIOSMINE,False,cnops-out,mediveine,MDFN
-MEDIZAPIN,brand_other,fr,OUT:OLANZAPINE,False,cnops-out,medizapin,MDSBN
+MEDIZAPIN,brand,fr,OLANZAPINE,False,cnops,medizapin,MDSBN
 MEDROL,brand_other,fr,OUT:METHYLPREDNISOLONE,False,cnops-out,medrol,MDRL
-MEFSAL,brand_other,fr,OUT:MELOXICAM,False,cnops-out,mefsal,MFSL
-MEGAFLOX,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,megaflox,MKFLKS
-MEGAFLOX IST,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,megaflox ist,MKFLKST
-MEGAFLOX IV,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,megaflox iv,MKFLKSF
+MEFSAL,brand,fr,MELOXICAM,False,cnops,mefsal,MFSL
+MEGAFLOX,brand,fr,CIPROFLOXACINE,False,cnops,megaflox,MKFLKS
+MEGAFLOX IST,brand,fr,CIPROFLOXACINE,False,cnops,megaflox ist,MKFLKST
+MEGAFLOX IV,brand,fr,CIPROFLOXACINE,False,cnops,megaflox iv,MKFLKSF
 MEGAMAG,brand_other,fr,OUT:ASPARTATE DE MAGNESIUM,False,cnops-out,megamag,MKMK
 MEGASFON,brand_other,fr,OUT:PHLOROGLUCINOL TRIMETHYLPHLOROGLUCINOL,False,cnops-out,megasfon,MKSFN
 MEIACT,brand_other,fr,OUT:CEFDITOREN PIVOXIL,False,cnops-out,meiact,MKT
 MELADININE,brand_other,fr,OUT:METHOXSALENE,False,cnops-out,meladinine,MLDN
 MELIX,brand_other,fr,OUT:GLIBENCLAMIDE,False,cnops-out,melix,MLKS
-MELOXAM,brand_other,fr,OUT:MELOXICAM,False,cnops-out,meloxam,MLKSM
-MELOXICAM GT,brand_other,fr,OUT:MELOXICAM,False,cnops-out,meloxicam gt,MLKSKMKT
-MENAELLE,brand_other,fr,OUT:PROGESTERONE,False,cnops-out,menaelle,MNL
+MELOXAM,brand,fr,MELOXICAM,False,cnops,meloxam,MLKSM
+MELOXICAM GT,brand,fr,MELOXICAM,False,cnops,meloxicam gt,MLKSKMKT
+MENAELLE,brand,fr,PROGESTERONE,False,cnops,menaelle,MNL
 MENCEVAX AC,brand_other,fr,OUT:VACCIN ANTIMENINGOCOCCIQUE A ET C,False,cnops-out,mencevax ac,MNSFKSK
 MENCEVAX ACWY,brand_other,fr,OUT:VACCIN ANTIMENINGOCOCCIQUE A C W135 ET Y,False,cnops-out,mencevax acwy,MNSFKSK
 MENOPUR,brand_other,fr,OUT:MENOTROPINE,False,cnops-out,menopur,MNBR
@@ -2324,40 +2324,40 @@ MENPOVAX A+C VACCIN MENINGOCOCCIQUE,brand_other,fr,OUT:VACCIN ANTIMENINGOCOCCIQU
 MERCILON,brand_other,fr,OUT:DESOGESTREL ETHINYLESTRADIOL,False,cnops-out,mercilon,MRSLN
 MERCRYL,brand_other,fr,OUT:CHLORURE DE BENZALKONIUM DIGLUCONATE DE CHLORHEXIDINE,False,cnops-out,mercryl,MRKRL
 MESTINON,brand_other,fr,OUT:PYRIDOSTIGMINE,False,cnops-out,mestinon,MSTN
-METAGLIZ,brand_other,fr,OUT:METOCLOPRAMIDE,False,cnops-out,metagliz,MTKLS
+METAGLIZ,brand,fr,METOCLOPRAMIDE,False,cnops,metagliz,MTKLS
 METALYSE,brand_other,fr,OUT:TENECTEPLASE,False,cnops-out,metalyse,MTLS
 METEOSPASMYL,brand_other,fr,OUT:ALVERINE SIMETHICONE,False,cnops-out,meteospasmyl,MTSBSML
 METHERGIN,brand_other,fr,OUT:METHYLERGOMETRINE,False,cnops-out,methergin,MTRKN
-METHOTREXATE BELLON,brand_other,fr,OUT:METHOTREXATE,False,cnops-out,methotrexate bellon,MTRKSTBLN
-METHOTREXATE BELLON (H),brand_other,fr,OUT:METHOTREXATE,False,cnops-out,methotrexate bellon h,MTRKSTBLN
-METHOTREXATE BIODIM,brand_other,fr,OUT:METHOTREXATE,False,cnops-out,methotrexate biodim,MTRKSTBDM
-METHOTREXATE MYLAN,brand_other,fr,OUT:METHOTREXATE,False,cnops-out,methotrexate mylan,MTRKSTMLN
+METHOTREXATE BELLON,brand,fr,METHOTREXATE,False,cnops,methotrexate bellon,MTRKSTBLN
+METHOTREXATE BELLON (H),brand,fr,METHOTREXATE,False,cnops,methotrexate bellon h,MTRKSTBLN
+METHOTREXATE BIODIM,brand,fr,METHOTREXATE,False,cnops,methotrexate biodim,MTRKSTBDM
+METHOTREXATE MYLAN,brand,fr,METHOTREXATE,False,cnops,methotrexate mylan,MTRKSTMLN
 METHYLPREDNISOLONE MYLAN,brand_other,fr,OUT:METHYLPREDNISOLONE,False,cnops-out,methylprednisolone mylan,MTLBRDNSLNMLN
 METILBETASONE,brand_other,fr,OUT:METHYLPREDNISOLONE,False,cnops-out,metilbetasone,MTLBTSN
 METOSPIR,brand_other,fr,OUT:SPIRAMYCINE METRONIDAZOLE,False,cnops-out,metospir,MTSBR
-METRONIDAZOLE BIEFFE MEDITAL,brand_other,fr,OUT:METRONIDAZOLE,False,cnops-out,metronidazole bieffe medital,MTRNDSLBFMDTL
-METRONIDAZOLE MYLAN,brand_other,fr,OUT:METRONIDAZOLE,False,cnops-out,metronidazole mylan,MTRNDSLMLN
-METROZAL,brand_other,fr,OUT:METRONIDAZOLE,False,cnops-out,metrozal,MTRSL
-MEXINE,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,mexine,MKSN
-MEZOR,brand_other,fr,OUT:ESOMEPRAZOLE,False,cnops-out,mezor,MSR
+METRONIDAZOLE BIEFFE MEDITAL,brand,fr,METRONIDAZOLE,False,cnops,metronidazole bieffe medital,MTRNDSLBFMDTL
+METRONIDAZOLE MYLAN,brand,fr,METRONIDAZOLE,False,cnops,metronidazole mylan,MTRNDSLMLN
+METROZAL,brand,fr,METRONIDAZOLE,False,cnops,metrozal,MTRSL
+MEXINE,brand,fr,CIPROFLOXACINE,False,cnops,mexine,MKSN
+MEZOR,brand,fr,ESOMEPRAZOLE,False,cnops,mezor,MSR
 MIACALCIC,brand_other,fr,OUT:CALCITONINE SYNTHETIQUE DE SAUMON,False,cnops-out,miacalcic,MKLSK
-MICARDIS,brand_other,fr,OUT:TELMISARTAN,False,cnops-out,micardis,MKRDS
+MICARDIS,brand,fr,TELMISARTAN,False,cnops,micardis,MKRDS
 MICARDIS PLUS,brand_other,fr,OUT:TELMISARTAN HYDROCHLOROTHIAZIDE,False,cnops-out,micardis plus,MKRDSBLS
 MICRODIOL,brand_other,fr,OUT:DESOGESTREL ETHINYLESTRADIOL,False,cnops-out,microdiol,MKRDL
 MICROGYNON,brand_other,fr,OUT:LEVONORGESTREL ETHINYLESTRADIOL,False,cnops-out,microgynon,MKRKN
 MICROLAX,brand_other,fr,OUT:SORBITOL CITRATE DE SODIUM,False,cnops-out,microlax,MKRLKS
-MICROPAKINE LP,brand_other,fr,OUT:VALPROATE DE SODIUM,False,cnops-out,micropakine lp,MKRBKNLB
+MICROPAKINE LP,brand,fr,VALPROATE DE SODIUM,False,cnops,micropakine lp,MKRBKNLB
 MICROPAQUE,brand_other,fr,OUT:SULFATE DE BARYUM,False,cnops-out,micropaque,MKRBK
 MICROPAQUE COLON,brand_other,fr,OUT:SULFATE DE BARYUM,False,cnops-out,micropaque colon,MKRBKLN
 MICROPAQUE SCANNER,brand_other,fr,OUT:SULFATE DE BARYUM,False,cnops-out,micropaque scanner,MKRBKSKNR
-MICROPHYLLINE,brand_other,fr,OUT:THEOPHYLLINE,False,cnops-out,microphylline,MKRFLN
+MICROPHYLLINE,brand,fr,THEOPHYLLINE,False,cnops,microphylline,MKRFLN
 MICROVAL,brand_other,fr,OUT:LEVONORGESTREL,False,cnops-out,microval,MKRFL
-MICROZIDE,brand_other,fr,OUT:GLICLAZIDE,False,cnops-out,microzide,MKRSD
+MICROZIDE,brand,fr,GLICLAZIDE,False,cnops,microzide,MKRSD
 MIDANIUM,brand_other,fr,OUT:MIDAZOLAM,False,cnops-out,midanium,MDNM
 MIDAZOLAM AGUETTANT,brand_other,fr,OUT:MIDAZOLAM,False,cnops-out,midazolam aguettant,MDSLMKTNT
 MIDAZOLAM MYLAN,brand_other,fr,OUT:MIDAZOLAM,False,cnops-out,midazolam mylan,MDSLMLN
 MIFLASONE,brand_other,fr,OUT:BECLOMETASONE,False,cnops-out,miflasone,MFLSN
-MILIPREL,brand_other,fr,OUT:GLIMEPIRIDE,False,cnops-out,miliprel,MLBRL
+MILIPREL,brand,fr,GLIMEPIRIDE,False,cnops,miliprel,MLBRL
 MILLIGYNON,brand_other,fr,OUT:NORETHISTERONE,False,cnops-out,milligynon,MLKN
 MINALFENE,brand_other,fr,OUT:ALMINOPROFENE,False,cnops-out,minalfene,MNLFN
 MINIDIAB,brand_other,fr,OUT:GLIPIZIDE,False,cnops-out,minidiab,MNDB
@@ -2367,21 +2367,21 @@ MINIRIN SPRAY,brand_other,fr,OUT:DESMOPRESSINE,False,cnops-out,minirin spray,MNR
 MINOTREX,brand_other,fr,OUT:MINOCYCLINE,False,cnops-out,minotrex,MNTRKS
 MINULET,brand_other,fr,OUT:GESTODENE ETHINYLESTRADIOL,False,cnops-out,minulet,MNLT
 MIOCAMEN,brand_other,fr,OUT:MIOCAMYCINE,False,cnops-out,miocamen,MKMN
-MIOREL,brand_other,fr,OUT:THIOCOLCHICOSIDE,False,cnops-out,miorel,MRL
+MIOREL,brand,fr,THIOCOLCHICOSIDE,False,cnops,miorel,MRL
 MIRCERA,brand_other,fr,OUT:EPOETINE BETA,False,cnops-out,mircera,MRSR
 MIRENA,brand_other,fr,OUT:LEVONORGESTREL,False,cnops-out,mirena,MRN
 MITOSYL IRRITATIONS,brand_other,fr,OUT:FOIE DE POISSON ZINC,False,cnops-out,mitosyl irritations,MTSLRTNS
 MITOXANTRONE EBEWE,brand_other,fr,OUT:MITOXANTRONE,False,cnops-out,mitoxantrone ebewe,MTKSNTRNB
 MIVACRON,brand_other,fr,OUT:MIVACURIUM,False,cnops-out,mivacron,MFKRN
-MOBIC,brand_other,fr,OUT:MELOXICAM,False,cnops-out,mobic,MBK
+MOBIC,brand,fr,MELOXICAM,False,cnops,mobic,MBK
 MODECATE,brand_other,fr,OUT:FLUPHENAZINE,False,cnops-out,modecate,MDKT
 MODINE,brand_other,fr,OUT:NIMODIPINE,False,cnops-out,modine,MDN
 MODITEN,brand_other,fr,OUT:FLUPHENAZINE,False,cnops-out,moditen,MDTN
 MODOPAR,brand_other,fr,OUT:LEVODOPA BENSERAZIDE,False,cnops-out,modopar,MDBR
 MODURETIC,brand_other,fr,OUT:AMILORIDE HYDROCHLOROTHIAZIDE,False,cnops-out,moduretic,MDRTK
-MOLGAM,brand_other,fr,OUT:ACIDE TIAPROFENIQUE,False,cnops-out,molgam,MLKM
+MOLGAM,brand,fr,ACIDE TIAPROFENIQUE,False,cnops,molgam,MLKM
 MONEVA,brand_other,fr,OUT:GESTODENE ETHINYLESTRADIOL,False,cnops-out,moneva,MNF
-MONO-TILDIEM LP,brand_other,fr,OUT:DILTIAZEM,False,cnops-out,mono tildiem lp,MNTLDMLB
+MONO-TILDIEM LP,brand,fr,DILTIAZEM,False,cnops,mono tildiem lp,MNTLDMLB
 MONONITRIL,brand_other,fr,OUT:ISOSORBIDE MONONITRATE,False,cnops-out,mononitril,MNTRL
 MONURIL ADULTE,brand_other,fr,OUT:FOSFOMYCINE,False,cnops-out,monuril adulte,MNRLDLT
 MORBILVAX VACCIN,brand_other,fr,OUT:VACCIN ANTIROUGEOLEUX,False,cnops-out,morbilvax vaccin,MRBLFKSFKSN
@@ -2390,20 +2390,20 @@ MORPHINE SOTHEMA,brand_other,fr,OUT:MORPHINE,False,cnops-out,morphine sothema,MR
 MORUPAR,brand_other,fr,OUT:VACCIN R O R,False,cnops-out,morupar,MRBR
 MOSCONTIN,brand_other,fr,OUT:MORPHINE,False,cnops-out,moscontin,MSKNTN
 MOVICOL,brand_other,fr,OUT:MACROGOL 3350,False,cnops-out,movicol,MFKL
-MUCICLAR ADULTE,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,muciclar adulte,MSKLRDLT
-MUCICLAR ENFANT NOURRISSON,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,muciclar enfant nourrisson,MSKLRNFNTNRSN
-MUCILAR ADULTES,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,mucilar adultes,MSLRDLTS
-MUCILAR ENFANTS ET NOURISSONS,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,mucilar enfants et nourissons,MSLRNFNTSTNRSNS
+MUCICLAR ADULTE,brand,fr,CARBOCYSTEINE,False,cnops,muciclar adulte,MSKLRDLT
+MUCICLAR ENFANT NOURRISSON,brand,fr,CARBOCYSTEINE,False,cnops,muciclar enfant nourrisson,MSKLRNFNTNRSN
+MUCILAR ADULTES,brand,fr,CARBOCYSTEINE,False,cnops,mucilar adultes,MSLRDLTS
+MUCILAR ENFANTS ET NOURISSONS,brand,fr,CARBOCYSTEINE,False,cnops,mucilar enfants et nourissons,MSLRNFNTSTNRSNS
 MUCINUM A,brand_other,fr,OUT:SENE CASCARA,False,cnops-out,mucinum a,MSNM
-MUCOCIL AD,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,mucocil ad,MKSLD
-MUCOCIL ENF,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,mucocil enf,MKSLNF
+MUCOCIL AD,brand,fr,CARBOCYSTEINE,False,cnops,mucocil ad,MKSLD
+MUCOCIL ENF,brand,fr,CARBOCYSTEINE,False,cnops,mucocil enf,MKSLNF
 MUCOLATOR,brand_other,fr,OUT:ACETYLCYSTEINE,False,cnops-out,mucolator,MKLTR
-MUCOSTEINE,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,mucosteine,MKSTN
+MUCOSTEINE,brand,fr,CARBOCYSTEINE,False,cnops,mucosteine,MKSTN
 MUSARIL,brand_other,fr,OUT:TETRAZEPAM,False,cnops-out,musaril,MSRL
 MUTESA,brand_other,fr,OUT:OXETACAINE OXYDE DE MAGNESIUM OXYDE D ALUMINIUM,False,cnops-out,mutesa,MTS
 MUXOL,brand_other,fr,OUT:AMBROXOL,False,cnops-out,muxol,MKSL
 MYCODERME,brand_other,fr,OUT:ECONAZOLE,False,cnops-out,mycoderme,MKDRM
-MYCOFLU,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,mycoflu,MKFL
+MYCOFLU,brand,fr,FLUCONAZOLE,False,cnops,mycoflu,MKFL
 MYCOLOG,brand_other,fr,OUT:TRIAMCINOLONE NEOMYCINE,False,cnops-out,mycolog,MKLK
 MYCOPHARM,brand_other,fr,OUT:NYSTATINE,False,cnops-out,mycopharm,MKFRM
 MYCOSIL,brand_other,fr,OUT:AMPHOLYTE G,False,cnops-out,mycosil,MKSL
@@ -2413,7 +2413,7 @@ MYCOSTATINE,brand_other,fr,OUT:NYSTATINE,False,cnops-out,mycostatine,MKSTN
 MYCOSTER,brand_other,fr,OUT:CICLOPIROXOLAMINE,False,cnops-out,mycoster,MKSTR
 MYDRIATICUM,brand_other,fr,OUT:TROPICAMIDE,False,cnops-out,mydriaticum,MDRTKM
 MYFORTIC,brand_other,fr,OUT:ACIDE MYCOPHENOLIQUE,False,cnops-out,myfortic,MFRTK
-MYNAZOL,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,mynazol,MNSL
+MYNAZOL,brand,fr,FLUCONAZOLE,False,cnops,mynazol,MNSL
 MYNOCINE,brand_other,fr,OUT:MINOCYCLINE,False,cnops-out,mynocine,MNSN
 MYOLASTAN,brand_other,fr,OUT:TETRAZEPAM,False,cnops-out,myolastan,MLSTN
 MYRIN,brand_other,fr,OUT:THALIDOMIDE,False,cnops-out,myrin,MRN
@@ -2435,12 +2435,12 @@ NAZAIR,brand_other,fr,OUT:FLUTICASONE,False,cnops-out,nazair,NSR
 NEALGYL,brand_other,fr,OUT:PHLOROGLUCINOL,False,cnops-out,nealgyl,NLKL
 NEBILET,brand_other,fr,OUT:NEBIVOLOL,False,cnops-out,nebilet,NBLT
 NEKAR,brand_other,fr,OUT:KETOTIFENE,False,cnops-out,nekar,NKR
-NEO-CODION,brand_other,fr,OUT:CODEINE,False,cnops-out,neo codion,NKDN
-NEO-CODION ADULTES,brand_other,fr,OUT:CODEINE,False,cnops-out,neo codion adultes,NKDNDLTS
-NEO-CODION ENFANTS,brand_other,fr,OUT:CODEINE,False,cnops-out,neo codion enfants,NKDNFNTS
+NEO-CODION,brand,fr,CODEINE,False,cnops,neo codion,NKDN
+NEO-CODION ADULTES,brand,fr,CODEINE,False,cnops,neo codion adultes,NKDNDLTS
+NEO-CODION ENFANTS,brand,fr,CODEINE,False,cnops,neo codion enfants,NKDNFNTS
 NEO-CODION NOURRISSONS,brand_other,fr,OUT:BENZOATE DE SODIUM GRINDELIA,False,cnops-out,neo codion nourrissons,NKDNRSNS
 NEO-MERCAZOLE,brand_other,fr,OUT:CARBIMAZOLE,False,cnops-out,neo mercazole,NMRKSL
-NEOCIP,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,neocip,NSB
+NEOCIP,brand,fr,CIPROFLOXACINE,False,cnops,neocip,NSB
 NEOCORT,brand_other,fr,OUT:NEOMYCINE HYDROCORTISONE,False,cnops-out,neocort,NKRT
 NEOFORTAN,brand_other,fr,OUT:PHLOROGLUCINOL,False,cnops-out,neofortan,NFRTN
 NEORAL,brand_other,fr,OUT:CICLOSPORINE,False,cnops-out,neoral,NRL
@@ -2449,7 +2449,7 @@ NEOXIDIL,brand_other,fr,OUT:MINOXIDIL,False,cnops-out,neoxidil,NKSDL
 NETROMICINE,brand_other,fr,OUT:NETILMICINE,False,cnops-out,netromicine,NTRMSN
 NEULEPTIL,brand_other,fr,OUT:PROPERICIAZINE,False,cnops-out,neuleptil,NLBTL
 NEUPOGEN,brand_other,fr,OUT:FILGRASTIM,False,cnops-out,neupogen,NBKN
-NEURLEP,brand_other,fr,OUT:SULPIRIDE,False,cnops-out,neurlep,NRLB
+NEURLEP,brand,fr,SULPIRIDE,False,cnops,neurlep,NRLB
 NEUROBION,brand_other,fr,OUT:THIAMINE VITAMINE B1 PYRIDOXINE VITAMINE B6,False,cnops-out,neurobion,NRBN
 NEUROCYNESINE,brand_other,fr,OUT:SOUCHE HOMEOPATHIQUE,False,cnops-out,neurocynesine,NRKNSN
 NEURONTIN,brand_other,fr,OUT:GABAPENTINE,False,cnops-out,neurontin,NRNTN
@@ -2460,9 +2460,9 @@ NEXAVAR,brand_other,fr,OUT:SORAFENIB,False,cnops-out,nexavar,NKSFR
 NIBIOL,brand_other,fr,OUT:NITROXOLINE,False,cnops-out,nibiol,NBL
 NICOPASS,brand_other,fr,OUT:NICOTINE,False,cnops-out,nicopass,NKBS
 NICOPATCH,brand_other,fr,OUT:NICOTINE,False,cnops-out,nicopatch,NKBTS
-NIDAZOL,brand_other,fr,OUT:METRONIDAZOLE,False,cnops-out,nidazol,NDSL
-NIFARM,brand_other,fr,OUT:NIFEDIPINE,False,cnops-out,nifarm,NFRM
-NIFEGEN,brand_other,fr,OUT:NIFEDIPINE,False,cnops-out,nifegen,NFKN
+NIDAZOL,brand,fr,METRONIDAZOLE,False,cnops,nidazol,NDSL
+NIFARM,brand,fr,NIFEDIPINE,False,cnops,nifarm,NFRM
+NIFEGEN,brand,fr,NIFEDIPINE,False,cnops,nifegen,NFKN
 NIFLURIL,brand_other,fr,OUT:ACIDE NIFLUMIQUE,False,cnops-out,nifluril,NFLRL
 NIFROZID,brand_other,fr,OUT:NIFUROXAZIDE,False,cnops-out,nifrozid,NFRSD
 NIMBEX,brand_other,fr,OUT:CISATRACURIUM,False,cnops-out,nimbex,NMBKS
@@ -2471,14 +2471,14 @@ NITRODERM TTS,brand_other,fr,OUT:TRINITRINE,False,cnops-out,nitroderm tts,NTRDRM
 NITROGLICERINE PH&T,brand_other,fr,OUT:TRINITRINE,False,cnops-out,nitroglicerine ph t,NTRKLSRNFT
 NIVAQUINE,brand_other,fr,OUT:CHLOROQUINE,False,cnops-out,nivaquine,NFKN
 NIZORAL,brand_other,fr,OUT:KETOCONAZOLE,False,cnops-out,nizoral,NSRL
-NO-DEP,brand_other,fr,OUT:SERTRALINE,False,cnops-out,no dep,NDB
+NO-DEP,brand,fr,SERTRALINE,False,cnops,no dep,NDB
 NO-SPA,brand_other,fr,OUT:DROTAVERINE,False,cnops-out,no spa,NSB
-NOCAND,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,nocand,NKND
-NOCOL,brand_other,fr,OUT:SIMVASTATINE,False,cnops-out,nocol,NKL
+NOCAND,brand,fr,FLUCONAZOLE,False,cnops,nocand,NKND
+NOCOL,brand,fr,SIMVASTATINE,False,cnops,nocol,NKL
 NOFLOXINE,brand_other,fr,OUT:NORFLOXACINE,False,cnops-out,nofloxine,NFLKSN
 NOLVADEX,brand_other,fr,OUT:TAMOXIFENE,False,cnops-out,nolvadex,NLFDKS
-NOMADOL,brand_other,fr,OUT:TRAMADOL,False,cnops-out,nomadol,NMDL
-NOMYC,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,nomyc,NMK
+NOMADOL,brand,fr,TRAMADOL,False,cnops,nomadol,NMDL
+NOMYC,brand,fr,FLUCONAZOLE,False,cnops,nomyc,NMK
 NONAN,brand_other,fr,OUT:MULTIPLE,False,cnops-out,nonan,N
 NOOTROPYL,brand_other,fr,OUT:PIRACETAM,False,cnops-out,nootropyl,NTRBL
 NOPOROSE,brand_other,fr,OUT:RISEDRONATE,False,cnops-out,noporose,NBRS
@@ -2496,8 +2496,8 @@ NORMACIDE,brand_other,fr,OUT:RANITIDINE,False,cnops-out,normacide,NRMSD
 NORMACOL,brand_other,fr,OUT:GOMME DE STERCULIA,False,cnops-out,normacol,NRMKL
 NORMACOL LAVEMENT AD,brand_other,fr,OUT:PHOSPHATE MONOSODIQUE PHOSPHATE DISODIQUE,False,cnops-out,normacol lavement ad,NRMKLFMNTD
 NORMACOL LAVEMENT ENF,brand_other,fr,OUT:PHOSPHATE DISODIQUE PHOSPHATE MONOSODIQUE,False,cnops-out,normacol lavement enf,NRMKLFMNTNF
-NORMATENS,brand_other,fr,OUT:ATENOLOL,False,cnops-out,normatens,NRMTNS
-NORMET,brand_other,fr,OUT:ATENOLOL,False,cnops-out,normet,NRMT
+NORMATENS,brand,fr,ATENOLOL,False,cnops,normatens,NRMTNS
+NORMET,brand,fr,ATENOLOL,False,cnops,normet,NRMT
 NORMOGASTRYL,brand_other,fr,OUT:BICARBONATE DE SODIUM SULFATE DE SODIUM,False,cnops-out,normogastryl,NRMKSTRL
 NOROXINE,brand_other,fr,OUT:NORFLOXACINE,False,cnops-out,noroxine,NRKSN
 NOVALGINE,brand_other,fr,OUT:METAMIZOLE,False,cnops-out,novalgine,NFLKN
@@ -2505,20 +2505,20 @@ NOVANTRONE,brand_other,fr,OUT:MITOXANTRONE,False,cnops-out,novantrone,NFNTRN
 NOVEX,brand_other,fr,OUT:ENOXAPARINE,False,cnops-out,novex,NFKS
 NOVOFEM,brand_other,fr,OUT:ESTRADIOL NORETHISTERONE,False,cnops-out,novofem,NFM
 NOVOMIX,brand_other,fr,OUT:INSULINE HUMAINE,False,cnops-out,novomix,NFMKS
-NOVONORM,brand_other,fr,OUT:REPAGLINIDE,False,cnops-out,novonorm,NFNRM
+NOVONORM,brand,fr,REPAGLINIDE,False,cnops,novonorm,NFNRM
 NOVORAPID FLEXPEN,brand_other,fr,OUT:INSULINE HUMAINE,False,cnops-out,novorapid flexpen,NFRBDFLKSBN
 NOVORAPID PENFILL,brand_other,fr,OUT:INSULINE HUMAINE,False,cnops-out,novorapid penfill,NFRBDBNFL
 NOVOSEVEN,brand_other,fr,OUT:EPTACOG ALPHA ACTIVE R FVII,False,cnops-out,novoseven,NFSFN
 NOZINAN,brand_other,fr,OUT:LEVOMEPROMAZINE,False,cnops-out,nozinan,NSN
 NUPENTIN,brand_other,fr,OUT:GABAPENTINE,False,cnops-out,nupentin,NBNTN
-NURABOL,brand_other,fr,OUT:CYPROHEPTADINE,False,cnops-out,nurabol,NRBL
+NURABOL,brand,fr,CYPROHEPTADINE,False,cnops,nurabol,NRBL
 NURAVIT,brand_other,fr,OUT:CYPROHEPTADINE THIAMINE VITAMINE B1,False,cnops-out,nuravit,NRFT
 OCET,brand_other,fr,OUT:OFLOXACINE,False,cnops-out,ocet,ST
 OCTANATE,brand_other,fr,OUT:FACTEUR VIII,False,cnops-out,octanate,KTNT
-ODIA,brand_other,fr,OUT:GLIMEPIRIDE,False,cnops-out,odia,D
+ODIA,brand,fr,GLIMEPIRIDE,False,cnops,odia,D
 ODRIK,brand_other,fr,OUT:TRANDOLAPRIL,False,cnops-out,odrik,DRK
-OESTRODOSE,brand_other,fr,OUT:ESTRADIOL,False,cnops-out,oestrodose,STRDS
-OESTROGEL,brand_other,fr,OUT:OESTRADIOL,False,cnops-out,oestrogel,STRKL
+OESTRODOSE,brand,fr,ESTRADIOL,False,cnops,oestrodose,STRDS
+OESTROGEL,brand,fr,ESTRADIOL,False,cnops,oestrogel,STRKL
 OFLOCET,brand_other,fr,OUT:OFLOXACINE,False,cnops-out,oflocet,FLST
 OFLUREX,brand_other,fr,OUT:OFLOXACINE,False,cnops-out,oflurex,FLRKS
 OFTALAR,brand_other,fr,OUT:PRANOPROFENE,False,cnops-out,oftalar,FTLR
@@ -2538,26 +2538,26 @@ OLMETEC,brand_other,fr,OUT:OLMESARTAN,False,cnops-out,olmetec,LMTK
 OLOXINE,brand_other,fr,OUT:OFLOXACINE,False,cnops-out,oloxine,LKSN
 OMACOR,brand_other,fr,OUT:ESTERS ETHYLIQUES D ACIDES OMEGA 3 ALPHA TOCOPHEROL,False,cnops-out,omacor,MKR
 ONCOVIN,brand_other,fr,OUT:VINCRISTINE,False,cnops-out,oncovin,NKFN
-ONDANSETRON AGUETTANT,brand_other,fr,OUT:ONDANSETRON,False,cnops-out,ondansetron aguettant,NDNSTRNKTNT
-ONDANSETRON GT,brand_other,fr,OUT:ONDANSETRON,False,cnops-out,ondansetron gt,NDNSTRNKT
-ONDANSETRON MYLAN,brand_other,fr,OUT:ONDANSETRON,False,cnops-out,ondansetron mylan,NDNSTRNMLN
+ONDANSETRON AGUETTANT,brand,fr,ONDANSETRON,False,cnops,ondansetron aguettant,NDNSTRNKTNT
+ONDANSETRON GT,brand,fr,ONDANSETRON,False,cnops,ondansetron gt,NDNSTRNKT
+ONDANSETRON MYLAN,brand,fr,ONDANSETRON,False,cnops,ondansetron mylan,NDNSTRNMLN
 ONGECIN,brand_other,fr,OUT:GEMCITABINE,False,cnops-out,ongecin,NKSN
-ONIFINE,brand_other,fr,OUT:TERBINAFINE,False,cnops-out,onifine,NFN
-ONSET,brand_other,fr,OUT:ONDANSETRON,False,cnops-out,onset,NST
+ONIFINE,brand,fr,TERBINAFINE,False,cnops,onifine,NFN
+ONSET,brand,fr,ONDANSETRON,False,cnops,onset,NST
 OPATAMOL,brand_other,fr,OUT:OLAPATADINE,False,cnops-out,opatamol,BTML
 OPTICILLINE,brand_other,fr,OUT:AMPICILLINE,False,cnops-out,opticilline,BTSLN
 OPTICRON,brand_other,fr,OUT:CROMOGLYCATE DE SODIUM,False,cnops-out,opticron,BTKRN
 ORACEFAL,brand_other,fr,OUT:CEFADROXIL,False,cnops-out,oracefal,RSFL
 ORACILLINE,brand_other,fr,OUT:PHENOXYMETHYLPENICILLINE,False,cnops-out,oracilline,RSLN
-ORADEXON,brand_other,fr,OUT:DEXAMETHASONE,False,cnops-out,oradexon,RDKSN
-ORADEXON ELIXIR,brand_other,fr,OUT:DEXAMETHASONE,False,cnops-out,oradexon elixir,RDKSNLKSR
+ORADEXON,brand,fr,DEXAMETHASONE,False,cnops,oradexon,RDKSN
+ORADEXON ELIXIR,brand,fr,DEXAMETHASONE,False,cnops,oradexon elixir,RDKSNLKSR
 ORAGIN,brand_other,fr,OUT:SPIRAMYCINE METRONIDAZOLE,False,cnops-out,oragin,RKN
 ORELOX,brand_other,fr,OUT:CEFPODOXIME,False,cnops-out,orelox,RLKS
 OREX,brand_other,fr,OUT:CEFALEXINE,False,cnops-out,orex,RKS
 ORGALUTRAN,brand_other,fr,OUT:GANIRELIX,False,cnops-out,orgalutran,RKLTRN
-OROKEN,brand_other,fr,OUT:CEFIXIME,False,cnops-out,oroken,RKN
+OROKEN,brand,fr,CEFIXIME,False,cnops,oroken,RKN
 OROTREX,brand_other,fr,OUT:ISOTRETINOINE,False,cnops-out,orotrex,RTRKS
-ORUVAIL,brand_other,fr,OUT:KETOPROFENE,False,cnops-out,oruvail,RFL
+ORUVAIL,brand,fr,KETOPROFENE,False,cnops,oruvail,RFL
 OSCILLOCCINUM,brand_other,fr,OUT:SOUCHE HOMEOPATHIQUE,False,cnops-out,oscilloccinum,SLKSNM
 OSMOLAX,brand_other,fr,OUT:LACTULOSE,False,cnops-out,osmolax,SMLKS
 OSMOSINE,brand_other,fr,OUT:HYDROXYDE DE MAGNESIUM,False,cnops-out,osmosine,SMSN
@@ -2573,7 +2573,7 @@ OVITRELLE,brand_other,fr,OUT:CHORIOGONADOTROPINE ALPHA,False,cnops-out,ovitrelle
 OXALIPLATINE WIN,brand_other,fr,OUT:OXALIPLATINE,False,cnops-out,oxaliplatine win,KSLBLTN
 OXALISIN,brand_other,fr,OUT:OXALIPLATINE,False,cnops-out,oxalisin,KSLSN
 OXAPLATINE MYLAN,brand_other,fr,OUT:OXALIPLATINE,False,cnops-out,oxaplatine mylan,KSBLTNMLN
-OXIDEN,brand_other,fr,OUT:PIROXICAM,False,cnops-out,oxiden,KSDN
+OXIDEN,brand,fr,PIROXICAM,False,cnops,oxiden,KSDN
 OXIFLOR,brand_other,fr,OUT:OFLOXACINE,False,cnops-out,oxiflor,KSFLR
 OXONE,brand_other,fr,OUT:CEFTRIAXONE,False,cnops-out,oxone,KSN
 OXYBUT,brand_other,fr,OUT:OXYBUTININE,False,cnops-out,oxybut,KSBT
@@ -2591,15 +2591,15 @@ PARAPSYLLIUM,brand_other,fr,OUT:TEGUMENT MUCILAGINEUX DE GRAINE DE PSYLIUM PARAF
 PARFENAC,brand_other,fr,OUT:BUFEXAMAC,False,cnops-out,parfenac,BRFNK
 PARGINE,brand_other,fr,OUT:ASPARTATE D ARGININE,False,cnops-out,pargine,BRKN
 PARLODEL,brand_other,fr,OUT:BROMOCRIPTINE,False,cnops-out,parlodel,BRLDL
-PAROXETINE GT,brand_other,fr,OUT:PAROXETINE,False,cnops-out,paroxetine gt,BRKSTNKT
-PAROXETINE WIN,brand_other,fr,OUT:PAROXETINE,False,cnops-out,paroxetine win,BRKSTN
+PAROXETINE GT,brand,fr,PAROXETINE,False,cnops,paroxetine gt,BRKSTNKT
+PAROXETINE WIN,brand,fr,PAROXETINE,False,cnops,paroxetine win,BRKSTN
 PAVULON,brand_other,fr,OUT:PANCURONIUM,False,cnops-out,pavulon,BFLN
 PAXEL,brand_other,fr,OUT:PACLITAXEL,False,cnops-out,paxel,BKSL
 PAXELADINE,brand_other,fr,OUT:OXELADINE,False,cnops-out,paxeladine,BKSLDN
-PAXIL CR,brand_other,fr,OUT:PAROXETINE,False,cnops-out,paxil cr,BKSLKR
+PAXIL CR,brand,fr,PAROXETINE,False,cnops,paxil cr,BKSLKR
 PECTRYL,brand_other,fr,OUT:BROMHEXINE SULFOGAICOLE,False,cnops-out,pectryl,BKTRL
 PEDIAZOLE,brand_other,fr,OUT:ERYTHROMYCINE SULFAFURAZOLE,False,cnops-out,pediazole,BDSL
-PEDOVEX,brand_other,fr,OUT:CLOPIDOGREL,False,cnops-out,pedovex,BDFKS
+PEDOVEX,brand,fr,CLOPIDOGREL,False,cnops,pedovex,BDFKS
 PEGASYS,brand_other,fr,OUT:INTERFERON ALFA 2A PEGYLE,False,cnops-out,pegasys,BKS
 PENICILLINE,brand_other,fr,OUT:BENZYLPENICILLINE,False,cnops-out,penicilline,BNSLN
 PENITARD,brand_other,fr,OUT:BENZATHINE BENZYLPENICILLINE,False,cnops-out,penitard,BNTRD
@@ -2607,18 +2607,18 @@ PENTASA,brand_other,fr,OUT:MESALAZINE,False,cnops-out,pentasa,BNTS
 PENTAXIM,brand_other,fr,OUT:VACCIN D T COQ P HIB,False,cnops-out,pentaxim,BNTKSM
 PEP-RANI,brand_other,fr,OUT:RANITIDINE,False,cnops-out,pep rani,BRN
 PERCUTALGINE,brand_other,fr,OUT:DEXAMETHASONE SALICYLAMIDE,False,cnops-out,percutalgine,BRKTLKN
-PERDEX LP,brand_other,fr,OUT:INDAPAMIDE,False,cnops-out,perdex lp,BRDKSLB
-PERIACTINE,brand_other,fr,OUT:CYPROHEPTADINE,False,cnops-out,periactine,BRKTN
+PERDEX LP,brand,fr,INDAPAMIDE,False,cnops,perdex lp,BRDKSLB
+PERIACTINE,brand,fr,CYPROHEPTADINE,False,cnops,periactine,BRKTN
 PERIANEST,brand_other,fr,OUT:BUPIVACAINE,False,cnops-out,perianest,BRNST
 PERMIXON,brand_other,fr,OUT:EXTRAIT LIPIDOSTEROLIQUE DE SERENOA REPENS,False,cnops-out,permixon,BRMKSN
-PERNABOL,brand_other,fr,OUT:CYPROHEPTADINE,False,cnops-out,pernabol,BRNBL
+PERNABOL,brand,fr,CYPROHEPTADINE,False,cnops,pernabol,BRNBL
 PERSANTINE,brand_other,fr,OUT:DIPYRIDAMOL,False,cnops-out,persantine,BRSNTN
 PERVITAL,brand_other,fr,OUT:CYPROHEPTADINE VITAMINES,False,cnops-out,pervital,BRFTL
 PEVAGINE,brand_other,fr,OUT:ECONAZOLE,False,cnops-out,pevagine,BFKN
 PEVARYL,brand_other,fr,OUT:ECONAZOLE,False,cnops-out,pevaryl,BFRL
 PHAEVA,brand_other,fr,OUT:GESTODENE ETHINYLESTRADIOL,False,cnops-out,phaeva,F
 PHARMACRISTINE,brand_other,fr,OUT:VINCRISTINE,False,cnops-out,pharmacristine,FRMKRSTN
-PHARMADIPINE,brand_other,fr,OUT:NIFEDIPINE,False,cnops-out,pharmadipine,FRMDBN
+PHARMADIPINE,brand,fr,NIFEDIPINE,False,cnops,pharmadipine,FRMDBN
 PHARMAETHYL,brand_other,fr,OUT:TETRAFLUOROETHANE,False,cnops-out,pharmaethyl,FRMTL
 PHARMATEX,brand_other,fr,OUT:BENZALKONIUM,False,cnops-out,pharmatex,FRMTKS
 PHARMAURACIL,brand_other,fr,OUT:FLUOROURACIL,False,cnops-out,pharmauracil,FRMRSL
@@ -2632,14 +2632,14 @@ PILO,brand_other,fr,OUT:PILOCARPINE,False,cnops-out,pilo,BL
 PIMAFUCORT,brand_other,fr,OUT:NATAMYCINE NEOMYCINE,False,cnops-out,pimafucort,BMFKRT
 PIPERACILLINE MYLAN,brand_other,fr,OUT:PIPERACILLINE,False,cnops-out,piperacilline mylan,BRSLNMLN
 PIPORTIL,brand_other,fr,OUT:PIPOTIAZINE,False,cnops-out,piportil,BRTL
-PIROCAM SOTHEMA,brand_other,fr,OUT:PIROXICAM,False,cnops-out,pirocam sothema,BRKMSTM
-PIROXAM,brand_other,fr,OUT:PIROXICAM,False,cnops-out,piroxam,BRKSM
+PIROCAM SOTHEMA,brand,fr,PIROXICAM,False,cnops,pirocam sothema,BRKMSTM
+PIROXAM,brand,fr,PIROXICAM,False,cnops,piroxam,BRKSM
 PIVALONE,brand_other,fr,OUT:TIXOCORTOL,False,cnops-out,pivalone,BFLN
 PIZEDA,brand_other,fr,OUT:PYRAZINAMIDE,False,cnops-out,pizeda,BSD
 PLASMION,brand_other,fr,OUT:GELATINE FLUIDE MODIFIEE,False,cnops-out,plasmion,BLSMN
 PLASTENAN NEO,brand_other,fr,OUT:ACIDE ACEXAMIQUE NEOMYCINE,False,cnops-out,plastenan neo,BLSTN
 PLATAMINE,brand_other,fr,OUT:CISPLATINE,False,cnops-out,platamine,BLTMN
-PLAVIX,brand_other,fr,OUT:CLOPIDOGREL,False,cnops-out,plavix,BLFKS
+PLAVIX,brand,fr,CLOPIDOGREL,False,cnops,plavix,BLFKS
 PNEUMO,brand_other,fr,OUT:VACCIN ANTI STREPTOCOCCUS PNEUMONIAE,False,cnops-out,pneumo,BNM
 PNEUMOREL,brand_other,fr,OUT:FENSPIRIDE,False,cnops-out,pneumorel,BNMRL
 POLARAMINE,brand_other,fr,OUT:DEXCHLORPHENIRAMINE,False,cnops-out,polaramine,BLRMN
@@ -2658,10 +2658,10 @@ POSTE PENGHA,brand_other,fr,OUT:IODOFORME,False,cnops-out,poste pengha,BSTBNK
 POTASSIUM,brand_other,fr,OUT:GLUCONATE DE POTASSIUM,False,cnops-out,potassium,BTSM
 POTASSIUM CHLORURE,brand_other,fr,OUT:CHLORURE DE POTASSIUM,False,cnops-out,potassium chlorure,BTSMSLR
 POTEX,brand_other,fr,OUT:EPOETINE ALFA,False,cnops-out,potex,BTKS
-PRAMIDOL,brand_other,fr,OUT:METOCLOPRAMIDE,False,cnops-out,pramidol,BRMDL
-PRASTENOR,brand_other,fr,OUT:PRAVASTATINE,False,cnops-out,prastenor,BRSTNR
-PRAVASTATINE GT,brand_other,fr,OUT:PRAVASTATINE,False,cnops-out,pravastatine gt,BRFSTNKT
-PRAVATOR,brand_other,fr,OUT:PRAVASTATINE,False,cnops-out,pravator,BRFTR
+PRAMIDOL,brand,fr,METOCLOPRAMIDE,False,cnops,pramidol,BRMDL
+PRASTENOR,brand,fr,PRAVASTATINE,False,cnops,prastenor,BRSTNR
+PRAVASTATINE GT,brand,fr,PRAVASTATINE,False,cnops,pravastatine gt,BRFSTNKT
+PRAVATOR,brand,fr,PRAVASTATINE,False,cnops,pravator,BRFTR
 PRAXILENE,brand_other,fr,OUT:NAFTIDROFURYL,False,cnops-out,praxilene,BRKSLN
 PREGNYL,brand_other,fr,OUT:GONADOTROPHINE CHORIONIQUE HUMAINE HCG,False,cnops-out,pregnyl,BRKNL
 PREMOCEFAL,brand_other,fr,OUT:CEFADROXIL,False,cnops-out,premocefal,BRMSFL
@@ -2669,36 +2669,36 @@ PREPACOL,brand_other,fr,OUT:BISACODYL PHOSPHATE DISODIQUE PHOSPHATE MONOSODIQUE,
 PRESTOLE,brand_other,fr,OUT:TRIAMTERENE HYDROCHLOROTHIAZIDE,False,cnops-out,prestole,BRSTL
 PRETERAX,brand_other,fr,OUT:INDAPAMIDE PERINDOPRIL,False,cnops-out,preterax,BRTRKS
 PREVENAR,brand_other,fr,OUT:POLYOSIDES PNEUMOCOCCIQUES,False,cnops-out,prevenar,BRFNR
-PREZAR,brand_other,fr,OUT:LOSARTAN,False,cnops-out,prezar,BRSR
-PRILVAS,brand_other,fr,OUT:ENALAPRIL,False,cnops-out,prilvas,BRLFS
+PREZAR,brand,fr,LOSARTAN,False,cnops,prezar,BRSR
+PRILVAS,brand,fr,ENALAPRIL,False,cnops,prilvas,BRLFS
 PRIMALAN,brand_other,fr,OUT:MEQUITAZINE,False,cnops-out,primalan,BRMLN
 PRIMOLUT-NOR,brand_other,fr,OUT:NORETHISTERONE,False,cnops-out,primolut nor,BRMLTNR
-PRIMPERAN,brand_other,fr,OUT:METOCLOPRAMIDE,False,cnops-out,primperan,BRMBRN
+PRIMPERAN,brand,fr,METOCLOPRAMIDE,False,cnops,primperan,BRMBRN
 PRINCI-B FORT,brand_other,fr,OUT:PYRIDOXINE VITAMINE B6 THIAMINE VITAMINE B1,False,cnops-out,princi b fort,BRNSBFRT
 PRIORIX,brand_other,fr,OUT:VACCIN R O R,False,cnops-out,priorix,BRKS
-PRISDAL,brand_other,fr,OUT:RISPERIDONE,False,cnops-out,prisdal,BRSDL
+PRISDAL,brand,fr,RISPERIDONE,False,cnops,prisdal,BRSDL
 PROCTO GLYVENOL,brand_other,fr,OUT:TRIBENOSIDE LIDOCAINE,False,cnops-out,procto glyvenol,BRKTKLFNL
 PROCTOLOG,brand_other,fr,OUT:TRIMEBUTINE RUSCOGENINE,False,cnops-out,proctolog,BRKTLK
-PROFENID,brand_other,fr,OUT:KETOPROFENE,False,cnops-out,profenid,BRFND
-PROFENID I.M,brand_other,fr,OUT:KETOPROFENE,False,cnops-out,profenid i m,BRFNDM
-PROFENID LP,brand_other,fr,OUT:KETOPROFENE,False,cnops-out,profenid lp,BRFNDLB
-PROFLOX,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,proflox,BRFLKS
+PROFENID,brand,fr,KETOPROFENE,False,cnops,profenid,BRFND
+PROFENID I.M,brand,fr,KETOPROFENE,False,cnops,profenid i m,BRFNDM
+PROFENID LP,brand,fr,KETOPROFENE,False,cnops,profenid lp,BRFNDLB
+PROFLOX,brand,fr,CIPROFLOXACINE,False,cnops,proflox,BRFLKS
 PROGESTERONE RETARD PHARLON,brand_other,fr,OUT:HYDROXYPROGESTERONE,False,cnops-out,progesterone retard pharlon,BRKSTRNRTRDFRLN
-PROGESTOGEL,brand_other,fr,OUT:PROGESTERONE,False,cnops-out,progestogel,BRKSTKL
-PROGOR,brand_other,fr,OUT:DILTIAZEM,False,cnops-out,progor,BRKR
+PROGESTOGEL,brand,fr,PROGESTERONE,False,cnops,progestogel,BRKSTKL
+PROGOR,brand,fr,DILTIAZEM,False,cnops,progor,BRKR
 PROGRAF,brand_other,fr,OUT:TACROLIMUS,False,cnops-out,prograf,BRKRF
 PROLIFEN,brand_other,fr,OUT:CLOMIFENE,False,cnops-out,prolifen,BRLFN
-PROMET,brand_other,fr,OUT:METRONIDAZOLE,False,cnops-out,promet,BRMT
+PROMET,brand,fr,METRONIDAZOLE,False,cnops,promet,BRMT
 PROPOFOL MYLAN,brand_other,fr,OUT:PROPOFOL,False,cnops-out,propofol mylan,BRBFLMLN
 PROSTIGMINE,brand_other,fr,OUT:NEOSTIGMINE,False,cnops-out,prostigmine,BRSTKMN
 PROTAMINE CHOAY,brand_other,fr,OUT:PROTAMINE,False,cnops-out,protamine choay,BRTMNS
 PROTOS,brand_other,fr,OUT:RANELATE DE STRONTIUM,False,cnops-out,protos,BRTS
 PROVIRON,brand_other,fr,OUT:MESTEROLONE,False,cnops-out,proviron,BRFRN
-PROZAC,brand_other,fr,OUT:FLUOXETINE,False,cnops-out,prozac,BRSK
+PROZAC,brand,fr,FLUOXETINE,False,cnops,prozac,BRSK
 PRUREX,brand_other,fr,OUT:CROTAMITON,False,cnops-out,prurex,BRKS
-PSYTRAL,brand_other,fr,OUT:SERTRALINE,False,cnops-out,psytral,BSTRL
-PULMICORT,brand_other,fr,OUT:BUDESONIDE,False,cnops-out,pulmicort,BLMKRT
-PULMICORT TURBUHALER,brand_other,fr,OUT:BUDESONIDE,False,cnops-out,pulmicort turbuhaler,BLMKRTRBLR
+PSYTRAL,brand,fr,SERTRALINE,False,cnops,psytral,BSTRL
+PULMICORT,brand,fr,BUDESONIDE,False,cnops,pulmicort,BLMKRT
+PULMICORT TURBUHALER,brand,fr,BUDESONIDE,False,cnops,pulmicort turbuhaler,BLMKRTRBLR
 PULMOFLUIDE AD,brand_other,fr,OUT:BENZOATE DE SODIUM TERPINE,False,cnops-out,pulmofluide ad,BLMFLD
 PULMOFLUIDE ENF,brand_other,fr,OUT:GUAIFENESINE PHOLCODINE,False,cnops-out,pulmofluide enf,BLMFLDNF
 PULPERYL,brand_other,fr,OUT:PROCAINE,False,cnops-out,pulperyl,BLBRL
@@ -2718,7 +2718,7 @@ R.O.R / TRIMOVAX,brand_other,fr,OUT:VACCIN R O R,False,cnops-out,r o r trimovax,
 RABIPUR,brand_other,fr,OUT:VACCIN ANTIRABIQUE,False,cnops-out,rabipur,RBR
 RADIOSELECTAN URINAIRE,brand_other,fr,OUT:AMIDOTRIZOATE DE MEGLUMINE ET DE SODIUM,False,cnops-out,radioselectan urinaire,RDSLKTNRNR
 RADIOSELECTAN URINAIRE ET VASCULAIRE,brand_other,fr,OUT:AMIDOTRIZOATE DE MEGLUMINE ET DE SODIUM,False,cnops-out,radioselectan urinaire et vasculaire,RDSLKTNRNRTFSKLR
-RAMIPRIL WIN,brand_other,fr,OUT:RAMIPRIL,False,cnops-out,ramipril win,RMBRLN
+RAMIPRIL WIN,brand,fr,RAMIPRIL,False,cnops,ramipril win,RMBRLN
 RAMIPRIL/HCTZ GT,brand_other,fr,OUT:RAMIPRIL HYDROCHLOROTHIAZIDE,False,cnops-out,ramipril hctz gt,RMBRLKTSKT
 RAMIPRIL/HYDROCHLOROTHIAZIDE GT,brand_other,fr,OUT:RAMIPRIL HYDROCHLOROTHIAZIDE,False,cnops-out,ramipril hydrochlorothiazide gt,RMBRLDRSLRTSDKT
 RANIMAT,brand_other,fr,OUT:RANITIDINE,False,cnops-out,ranimat,RNMT
@@ -2731,26 +2731,26 @@ REBETOL,brand_other,fr,OUT:RIBAVIRINE,False,cnops-out,rebetol,RBTL
 REBIF,brand_other,fr,OUT:INTERFERON BETA 1A,False,cnops-out,rebif,RBF
 RECOFOL,brand_other,fr,OUT:PROPOFOL,False,cnops-out,recofol,RKFL
 RECORMON,brand_other,fr,OUT:EPOETINE BETA,False,cnops-out,recormon,RKRMN
-REDLIP,brand_other,fr,OUT:SIMVASTATINE,False,cnops-out,redlip,RDLB
+REDLIP,brand,fr,SIMVASTATINE,False,cnops,redlip,RDLB
 REGULAX,brand_other,fr,OUT:TEGUMENTS DISPAGHULL,False,cnops-out,regulax,RKLKS
 REJUVA-A,brand_other,fr,OUT:TRETINOINE,False,cnops-out,rejuva a,RKF
 RELENZA,brand_other,fr,OUT:ZANAMIVIR,False,cnops-out,relenza,RLNS
 RELPAX,brand_other,fr,OUT:ELETRIPTAN,False,cnops-out,relpax,RLBKS
 REMERON,brand_other,fr,OUT:MIRTAZAPINE,False,cnops-out,remeron,RMRN
 REMICADE,brand_other,fr,OUT:INFLIXIMAB,False,cnops-out,remicade,RMKD
-REMOX,brand_other,fr,OUT:PIROXICAM,False,cnops-out,remox,RMKS
-RENITEC,brand_other,fr,OUT:ENALAPRIL,False,cnops-out,renitec,RNTK
+REMOX,brand,fr,PIROXICAM,False,cnops,remox,RMKS
+RENITEC,brand,fr,ENALAPRIL,False,cnops,renitec,RNTK
 RENNIE,brand_other,fr,OUT:CARBONATE DE CALCIUM CARBONATE DE MAGNESIUM,False,cnops-out,rennie,RN
 REQUIP,brand_other,fr,OUT:ROPINIROLE,False,cnops-out,requip,RKB
 RESINCALCIO,brand_other,fr,OUT:CALCIUM POLYSTYRENE SULFONATE,False,cnops-out,resincalcio,RSNKLS
 RESINSODIO,brand_other,fr,OUT:SODIUM POLYSTYRENE SULFONATE,False,cnops-out,resinsodio,RSNSD
 RESORCELL,brand_other,fr,OUT:CELLULOSE OXYDEE,False,cnops-out,resorcell,RSRSL
 RETACNYL,brand_other,fr,OUT:TRETINOINE,False,cnops-out,retacnyl,RTKNL
-RETALZEM,brand_other,fr,OUT:DILTIAZEM,False,cnops-out,retalzem,RTLSM
+RETALZEM,brand,fr,DILTIAZEM,False,cnops,retalzem,RTLSM
 RETIMAX,brand_other,fr,OUT:PENTOXIFYLLINE,False,cnops-out,retimax,RTMKS
 RETISOL-A,brand_other,fr,OUT:TRETINOINE,False,cnops-out,retisol a,RTSL
 RETROVIR,brand_other,fr,OUT:ZIDOVUDINE,False,cnops-out,retrovir,RTRFR
-REVATIO,brand_other,fr,OUT:SILDENAFIL,False,cnops-out,revatio,RFT
+REVATIO,brand,fr,SILDENAFIL,False,cnops,revatio,RFT
 REVLIMID,brand_other,fr,OUT:LENALIDOMIDE,False,cnops-out,revlimid,RFLMD
 REVOCIR,brand_other,fr,OUT:ACICLOVIR,False,cnops-out,revocir,RFSR
 REVOLADE,brand_other,fr,OUT:ELTROMBOPAG,False,cnops-out,revolade,RFLD
@@ -2758,13 +2758,13 @@ RHESONATIV,brand_other,fr,OUT:IMMUNOGLOBULINES HUMAINES ANTI D,False,cnops-out,r
 RHEUMON,brand_other,fr,OUT:ETOFENAMATE,False,cnops-out,rheumon,RMN
 RHEUMON IM,brand_other,fr,OUT:ETOFENAMATE,False,cnops-out,rheumon im,RMNM
 RHINALLERGY,brand_other,fr,OUT:SOUCHE HOMEOPATHIQUE,False,cnops-out,rhinallergy,RNLRK
-RHINATHIOL ADULTES EXPECTORANT,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,rhinathiol adultes expectorant,RNTLDLTSKSBKTRNT
-RHINATHIOL ENFANT ET NOURRISSON,brand_other,fr,OUT:CARBOCYSTEINE,False,cnops-out,rhinathiol enfant et nourrisson,RNTLNFNTNRSN
+RHINATHIOL ADULTES EXPECTORANT,brand,fr,CARBOCYSTEINE,False,cnops,rhinathiol adultes expectorant,RNTLDLTSKSBKTRNT
+RHINATHIOL ENFANT ET NOURRISSON,brand,fr,CARBOCYSTEINE,False,cnops,rhinathiol enfant et nourrisson,RNTLNFNTNRSN
 RHINATHIOL PROMETHAZINE,brand_other,fr,OUT:CARBOCYSTEINE PROMETHAZINE,False,cnops-out,rhinathiol promethazine,RNTLBRMTSN
-RHINOCORT,brand_other,fr,OUT:BUDESONIDE,False,cnops-out,rhinocort,RNKRT
+RHINOCORT,brand,fr,BUDESONIDE,False,cnops,rhinocort,RNKRT
 RHINOFLUIMUCIL,brand_other,fr,OUT:ACETYLCYSTEINE SULFATE DE TUAMINOHEPTANE,False,cnops-out,rhinofluimucil,RNFLMSL
 RIABAL ENF,brand_other,fr,OUT:PRIFINIUM,False,cnops-out,riabal enf,RBLNF
-RIACEN,brand_other,fr,OUT:PIROXICAM,False,cnops-out,riacen,RSN
+RIACEN,brand,fr,PIROXICAM,False,cnops,riacen,RSN
 RIBOMICIN,brand_other,fr,OUT:GENTAMICINE,False,cnops-out,ribomicin,RBMSN
 RIFAMPICINE PHARMA,brand_other,fr,OUT:RIFAMPICINE,False,cnops-out,rifampicine pharma,RFMBSNFRM
 RIFOREIL,brand_other,fr,OUT:RIFAMYCINE,False,cnops-out,riforeil,RFRL
@@ -2775,10 +2775,10 @@ RINGER LACTATE SOTHEMA,brand_other,fr,OUT:CHLORURE DE SODIUM CHLORURE DE POTASSI
 RINIAZIDE,brand_other,fr,OUT:RIFAMPICINE ISONIAZIDE,False,cnops-out,riniazide,RNSD
 RINOCLENIL,brand_other,fr,OUT:BECLOMETASONE,False,cnops-out,rinoclenil,RNKLNL
 RISORDAN,brand_other,fr,OUT:ISOSORBIDE DINITRATE,False,cnops-out,risordan,RSRDN
-RISPERDAL,brand_other,fr,OUT:RISPERIDONE,False,cnops-out,risperdal,RSBRDL
-RISPERDAL ORO,brand_other,fr,OUT:RISPERIDONE,False,cnops-out,risperdal oro,RSBRDLR
-RISPERDALCONSTA LP,brand_other,fr,OUT:RISPERIDONE,False,cnops-out,risperdalconsta lp,RSBRDLKNSTLB
-RISPERDALORO,brand_other,fr,OUT:RISPERIDONE,False,cnops-out,risperdaloro,RSBRDLR
+RISPERDAL,brand,fr,RISPERIDONE,False,cnops,risperdal,RSBRDL
+RISPERDAL ORO,brand,fr,RISPERIDONE,False,cnops,risperdal oro,RSBRDLR
+RISPERDALCONSTA LP,brand,fr,RISPERIDONE,False,cnops,risperdalconsta lp,RSBRDLKNSTLB
+RISPERDALORO,brand,fr,RISPERIDONE,False,cnops,risperdaloro,RSBRDLR
 ROACCUTANE,brand_other,fr,OUT:ISOTRETINOINE,False,cnops-out,roaccutane,RKTN
 ROCEPHIN,brand_other,fr,OUT:CEFTRIAXONE,False,cnops-out,rocephin,RSFN
 ROCEPHIN IM,brand_other,fr,OUT:CEFTRIAXONE,False,cnops-out,rocephin im,RSFNM
@@ -2789,22 +2789,22 @@ RODAL,brand_other,fr,OUT:CEFADROXIL,False,cnops-out,rodal,RDL
 RODOGYL,brand_other,fr,OUT:SPIRAMYCINE METRONIDAZOLE,False,cnops-out,rodogyl,RDKL
 ROFERON-A,brand_other,fr,OUT:INTERFERON ALFA 2A,False,cnops-out,roferon a,RFRN
 ROMAC,brand_other,fr,OUT:ROXITHROMYCINE,False,cnops-out,romac,RMK
-RONIC,brand_other,fr,OUT:DEXAMETHASONE,False,cnops-out,ronic,RNK
+RONIC,brand,fr,DEXAMETHASONE,False,cnops,ronic,RNK
 ROTARIX,brand_other,fr,OUT:ROTAVIRUS HUMAIN SOUCHE RIX4414,False,cnops-out,rotarix,RTRKS
 ROTATEQ,brand_other,fr,OUT:VACCIN PENTAVALENT CONTRE 5 ROTAVIRUS REASSORTANTS G1 G3 G4 ET P1,False,cnops-out,rotateq,RTK
 ROUVAX,brand_other,fr,OUT:VACCIN ANTIROUGEOLEUX,False,cnops-out,rouvax,RFKS
-ROVAMYCINE,brand_other,fr,OUT:SPIRAMYCINE,False,cnops-out,rovamycine,RFMSN
-ROXAM,brand_other,fr,OUT:PIROXICAM,False,cnops-out,roxam,RKSM
+ROVAMYCINE,brand,fr,SPIRAMYCINE,False,cnops,rovamycine,RFMSN
+ROXAM,brand,fr,PIROXICAM,False,cnops,roxam,RKSM
 ROXID,brand_other,fr,OUT:NIFUROXAZIDE,False,cnops-out,roxid,RKSD
 ROXOLID,brand_other,fr,OUT:ROXITHROMYCINE,False,cnops-out,roxolid,RKSLD
 ROYEN,brand_other,fr,OUT:ACETATE DE CALCIUM,False,cnops-out,royen,RN
-ROZEX,brand_other,fr,OUT:METRONIDAZOLE,False,cnops-out,rozex,RSKS
+ROZEX,brand,fr,METRONIDAZOLE,False,cnops,rozex,RSKS
 RULID,brand_other,fr,OUT:ROXITHROMYCINE,False,cnops-out,rulid,RLD
 RUPTON,brand_other,fr,OUT:BROMPHENIRAMINE PHENYLPROPANOLAMINE,False,cnops-out,rupton,RBTN
 RYTHMODAN,brand_other,fr,OUT:DISOPYRAMIDE,False,cnops-out,rythmodan,RTMDN
-S-CITAP,brand_other,fr,OUT:ESCITALOPRAM,False,cnops-out,s citap,STB
+S-CITAP,brand,fr,ESCITALOPRAM,False,cnops,s citap,STB
 SAFLU,brand_other,fr,OUT:FLUTICASONE SALMETEROL,False,cnops-out,saflu,SFL
-SAGADREPS,brand_other,fr,OUT:BICLOTYMOL,False,cnops-out,sagadreps,SKDRBS
+SAGADREPS,brand,fr,BICLOTYMOL,False,cnops,sagadreps,SKDRBS
 SAIZEN CLICKEAZY,brand_other,fr,OUT:SOMATROPINE,False,cnops-out,saizen clickeazy,SNKLKS
 SALAZOPYRIN,brand_other,fr,OUT:SULFASALAZINE,False,cnops-out,salazopyrin,SLSBRN
 SANDIMMUN,brand_other,fr,OUT:CICLOSPORINE,False,cnops-out,sandimmun,SNDMN
@@ -2820,11 +2820,11 @@ SEBIVO,brand_other,fr,OUT:TELBIVUDINE,False,cnops-out,sebivo,SBF
 SECTRAL,brand_other,fr,OUT:ACEBUTOLOL,False,cnops-out,sectral,SKTRL
 SEDATIF PC,brand_other,fr,OUT:SOUCHE HOMEOPATHIQUE,False,cnops-out,sedatif pc,SDTFBK
 SEDONASE,brand_other,fr,OUT:STREPTOKINASE,False,cnops-out,sedonase,SDNS
-SEGLOR,brand_other,fr,OUT:DIHYDROERGOTAMINE,False,cnops-out,seglor,SKLR
+SEGLOR,brand,fr,DIHYDROERGOTAMINE,False,cnops,seglor,SKLR
 SELEXID,brand_other,fr,OUT:CHLORHYDRATE DE PIVMECILLINAM,False,cnops-out,selexid,SLKSD
 SELSUN,brand_other,fr,OUT:SULFURE DE SELENIUM,False,cnops-out,selsun,SLSN
 SENOPHILE,brand_other,fr,OUT:OXYDE DE ZINC BENZOATE DE CHOLESTEROL,False,cnops-out,senophile,SNFL
-SEPCEN,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,sepcen,SBSN
+SEPCEN,brand,fr,CIPROFLOXACINE,False,cnops,sepcen,SBSN
 SEPTANEST ADRENALINEE,brand_other,fr,OUT:ARTICAINE,False,cnops-out,septanest adrenalinee,SBTNSTDRNLN
 SEPTANEST ADRENLINEE,brand_other,fr,OUT:ARTICAINE,False,cnops-out,septanest adrenlinee,SBTNSTDRNLN
 SEPTAZIDE,brand_other,fr,OUT:NIFUROXAZIDE,False,cnops-out,septazide,SBTSD
@@ -2832,37 +2832,37 @@ SEPTEAL,brand_other,fr,OUT:CHLORHEXIDINE,False,cnops-out,septeal,SBTL
 SEPTIL,brand_other,fr,OUT:POLYVIDONE IODEE,False,cnops-out,septil,SBTL
 SEPTIVON,brand_other,fr,OUT:TRICLOCARBAN,False,cnops-out,septivon,SBTFN
 SERC,brand_other,fr,OUT:BETAHISTINE,False,cnops-out,serc,SRK
-SERDEP,brand_other,fr,OUT:FLUOXETINE,False,cnops-out,serdep,SRDB
+SERDEP,brand,fr,FLUOXETINE,False,cnops,serdep,SRDB
 SERETIDE,brand_other,fr,OUT:FLUTICASONE SALMETEROL,False,cnops-out,seretide,SRTD
 SEREVENT,brand_other,fr,OUT:SALMETEROL,False,cnops-out,serevent,SRFNT
 SEROHALE,brand_other,fr,OUT:SALMETEROL FLUTICASONE,False,cnops-out,serohale,SRL
-SEROPLEX,brand_other,fr,OUT:ESCITALOPRAM,False,cnops-out,seroplex,SRBLKS
-SERTRALINE GT,brand_other,fr,OUT:SERTRALINE,False,cnops-out,sertraline gt,SRTRLNKT
+SEROPLEX,brand,fr,ESCITALOPRAM,False,cnops,seroplex,SRBLKS
+SERTRALINE GT,brand,fr,SERTRALINE,False,cnops,sertraline gt,SRTRLNKT
 SERUM ANTITETANIQUE,brand_other,fr,OUT:IMMUNOGLOBULINES ANTITETANIQUES,False,cnops-out,serum antitetanique,SRMNTNK
 SEVORANE (H),brand_other,fr,OUT:SEVOFLURANE,False,cnops-out,sevorane h,SFRN
 SEVREDOL,brand_other,fr,OUT:MORPHINE,False,cnops-out,sevredol,SFRDL
 SICCAFLUID,brand_other,fr,OUT:CARBOMERE 474 P,False,cnops-out,siccafluid,SKFLD
 SICCAPROTECT,brand_other,fr,OUT:DEXPANTHENOL ALCOOL POLYVINYLIQUE,False,cnops-out,siccaprotect,SKBRTKT
 SIFROL,brand_other,fr,OUT:PRAMIPEXOLE,False,cnops-out,sifrol,SFRL
-SILDENAFIL WIN,brand_other,fr,OUT:SILDENAFIL,False,cnops-out,sildenafil win,SLDNFLN
-SIMVASTATINE GT,brand_other,fr,OUT:SIMVASTATINE,False,cnops-out,simvastatine gt,SMFSTNKT
-SIMVASTATINE WIN,brand_other,fr,OUT:SIMVASTATINE,False,cnops-out,simvastatine win,SMFSTN
+SILDENAFIL WIN,brand,fr,SILDENAFIL,False,cnops,sildenafil win,SLDNFLN
+SIMVASTATINE GT,brand,fr,SIMVASTATINE,False,cnops,simvastatine gt,SMFSTNKT
+SIMVASTATINE WIN,brand,fr,SIMVASTATINE,False,cnops,simvastatine win,SMFSTN
 SINGULAIR,brand_other,fr,OUT:MONTELUKAST,False,cnops-out,singulair,SNKLR
 SINTROM,brand_other,fr,OUT:ACENOCOUMAROL,False,cnops-out,sintrom,SNTRM
 SIRDALUD,brand_other,fr,OUT:TIZANIDINE,False,cnops-out,sirdalud,SRDLD
 SK-F,brand_other,fr,OUT:CONCENTRE POUR HEMODIALYSE,False,cnops-out,sk f,SKF
 SKIACOL,brand_other,fr,OUT:CYCLOPENTOLATE,False,cnops-out,skiacol,SKL
 SKINOSALIC,brand_other,fr,OUT:BETAMETHASONE ACIDE SALICYLIQUE,False,cnops-out,skinosalic,SKNSLK
-SKINOSONE,brand_other,fr,OUT:BETAMETHASONE,False,cnops-out,skinosone,SKNSN
+SKINOSONE,brand,fr,BETAMETHASONE,False,cnops,skinosone,SKNSN
 SKINOSONE NEOMYCINE,brand_other,fr,OUT:BETAMETHASONE NEOMYCINE,False,cnops-out,skinosone neomycine,SKNSNMSN
 SMECTA,brand_other,fr,OUT:DIOSMECTITE,False,cnops-out,smecta,SMKT
 SODIUM CHLORURE PROMOPHARM,brand_other,fr,OUT:CHLORURE DE SODIUM,False,cnops-out,sodium chlorure promopharm,SDMSLRBRMFRM
-SODRIX,brand_other,fr,OUT:INDAPAMIDE,False,cnops-out,sodrix,SDRKS
-SODRIX LP,brand_other,fr,OUT:INDAPAMIDE,False,cnops-out,sodrix lp,SDRKSLB
+SODRIX,brand,fr,INDAPAMIDE,False,cnops,sodrix,SDRKS
+SODRIX LP,brand,fr,INDAPAMIDE,False,cnops,sodrix lp,SDRKSLB
 SOLACY,brand_other,fr,OUT:L CYSTINE SOUFFRE PRECIPITE,False,cnops-out,solacy,SLK
 SOLACY PEDIATRIQUE,brand_other,fr,OUT:L CYSTINE SOUFFRE PRECIPITE,False,cnops-out,solacy pediatrique,SLKBDTRK
-SOLIAN,brand_other,fr,OUT:AMISULPRIDE,False,cnops-out,solian,SLN
-SOLICAM,brand_other,fr,OUT:PIROXICAM,False,cnops-out,solicam,SLKM
+SOLIAN,brand,fr,AMISULPRIDE,False,cnops,solian,SLN
+SOLICAM,brand,fr,PIROXICAM,False,cnops,solicam,SLKM
 SOLU MEDROL,brand_other,fr,OUT:METHYLPREDNISOLONE,False,cnops-out,solu medrol,SLMDRL
 SOLUBACTER,brand_other,fr,OUT:TRICLOCARBAN,False,cnops-out,solubacter,SLBKTR
 SOLUGEL,brand_other,fr,OUT:PEROXYDE DE BENZOYLE,False,cnops-out,solugel,SLKL
@@ -2878,9 +2878,9 @@ SPASMOPAN,brand_other,fr,OUT:N BUTYL HYOSCINE,False,cnops-out,spasmopan,SBSMBN
 SPASMOPLUS,brand_other,fr,OUT:PROPYPHENAZONE CODEINE,False,cnops-out,spasmoplus,SBSMBLS
 SPASMOPRIV,brand_other,fr,OUT:MEBEVERINE,False,cnops-out,spasmopriv,SBSMBRF
 SPASMYL,brand_other,fr,OUT:TRIMEBUTINE,False,cnops-out,spasmyl,SBSML
-SPECTRUM,brand_other,fr,OUT:CIPROFLOXACINE,False,cnops-out,spectrum,SBKTRM
-SPIBAC,brand_other,fr,OUT:SPIRAMYCINE,False,cnops-out,spibac,SBK
-SPIRALIDE,brand_other,fr,OUT:SPIRAMYCINE,False,cnops-out,spiralide,SBRLD
+SPECTRUM,brand,fr,CIPROFLOXACINE,False,cnops,spectrum,SBKTRM
+SPIBAC,brand,fr,SPIRAMYCINE,False,cnops,spibac,SBK
+SPIRALIDE,brand,fr,SPIRAMYCINE,False,cnops,spiralide,SBRLD
 SPIRAZOLE,brand_other,fr,OUT:SPIRAMYCINE METRONIDAZOLE,False,cnops-out,spirazole,SBRSL
 SPIRIVA,brand_other,fr,OUT:TIOTROPIUM,False,cnops-out,spiriva,SBRF
 SPREGAL,brand_other,fr,OUT:ESDEPALLETHRINE BUTOXYDE DE PIPERONYLE,False,cnops-out,spregal,SBRKL
@@ -2890,18 +2890,18 @@ STALEVO,brand_other,fr,OUT:ENTACAPONE LEVODOPA CARBIDOPA,False,cnops-out,stalevo
 STAPHYMYCINE,brand_other,fr,OUT:OXACILLINE,False,cnops-out,staphymycine,STFMSN
 STAPHYPEN,brand_other,fr,OUT:FLUCLOXACILLINE,False,cnops-out,staphypen,STFBN
 STARPEN,brand_other,fr,OUT:PHENOXYMETHYLPENICILLINE BENZATHINE,False,cnops-out,starpen,STRBN
-STARZOL,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,starzol,STRSL
-STATICOL,brand_other,fr,OUT:SIMVASTATINE,False,cnops-out,staticol,STKL
-STATOR,brand_other,fr,OUT:SIMVASTATINE,False,cnops-out,stator,STR
+STARZOL,brand,fr,FLUCONAZOLE,False,cnops,starzol,STRSL
+STATICOL,brand,fr,SIMVASTATINE,False,cnops,staticol,STKL
+STATOR,brand,fr,SIMVASTATINE,False,cnops,stator,STR
 STEDIRIL,brand_other,fr,OUT:NORGESTREL ETHINYLESTRADIOL,False,cnops-out,stediril,STDRL
 STERDEX,brand_other,fr,OUT:DEXAMETHASONE OXYTETRACYCLINE,False,cnops-out,sterdex,STRDKS
 STEROGYL,brand_other,fr,OUT:ERGOCALCIFEROL VITAMINE D2,False,cnops-out,sterogyl,STRKL
 STEROGYL GOUTTES,brand_other,fr,OUT:ERGOCALCIFEROL VITAMINE D2,False,cnops-out,sterogyl gouttes,STRKLKTS
 STIEVAMYCINE,brand_other,fr,OUT:TRETINOINE ERYTHROMYCINE,False,cnops-out,stievamycine,STFMSN
-STILNOX,brand_other,fr,OUT:ZOLPIDEM,False,cnops-out,stilnox,STLNKS
-STILNOX CR,brand_other,fr,OUT:ZOLPIDEM,False,cnops-out,stilnox cr,STLNKSKR
+STILNOX,brand,fr,ZOLPIDEM,False,cnops,stilnox,STLNKS
+STILNOX CR,brand,fr,ZOLPIDEM,False,cnops,stilnox cr,STLNKSKR
 STIMOL,brand_other,fr,OUT:CITRULINE MALEATE,False,cnops-out,stimol,STML
-STIMYCINE,brand_other,fr,OUT:ERYTHROMYCINE,False,cnops-out,stimycine,STMSN
+STIMYCINE,brand,fr,ERYTHROMYCINE,False,cnops,stimycine,STMSN
 STOCRIN,brand_other,fr,OUT:EFAVIRENZ,False,cnops-out,stocrin,STKRN
 STODAL,brand_other,fr,OUT:SOUCHE HOMEOPATHIQUE,False,cnops-out,stodal,STDL
 STRATTERA,brand_other,fr,OUT:ATOMOXETINE,False,cnops-out,strattera,STRTR
@@ -2911,12 +2911,12 @@ STRESAM,brand_other,fr,OUT:ETIFOXINE,False,cnops-out,stresam,STRSM
 STRUCTUM,brand_other,fr,OUT:CHONDROITINE,False,cnops-out,structum,STRKTM
 SUFENTA,brand_other,fr,OUT:SUFENTANIL,False,cnops-out,sufenta,SFNT
 SULFA-BLEU,brand_other,fr,OUT:SULFACETAMIDE TETRAMETHYLTHIONINE,False,cnops-out,sulfa bleu,SLFBL
-SULFAM,brand_other,fr,OUT:GLICLAZIDE,False,cnops-out,sulfam,SLFM
+SULFAM,brand,fr,GLICLAZIDE,False,cnops,sulfam,SLFM
 SULFAPRIM,brand_other,fr,OUT:SULFAMETHOXAZOLE TRIMETHOPRIME,False,cnops-out,sulfaprim,SLFBRM
 SULFAPRIM FORT,brand_other,fr,OUT:SULFAMETHOXAZOLE TRIMETHOPRIME,False,cnops-out,sulfaprim fort,SLFBRMFRT
 SULFOBACTIN,brand_other,fr,OUT:THIAMPHENICOL,False,cnops-out,sulfobactin,SLFBKTN
-SULPIDAL,brand_other,fr,OUT:SULPIRIDE,False,cnops-out,sulpidal,SLBDL
-SULRID,brand_other,fr,OUT:SULPIRIDE,False,cnops-out,sulrid,SLRD
+SULPIDAL,brand,fr,SULPIRIDE,False,cnops,sulpidal,SLBDL
+SULRID,brand,fr,SULPIRIDE,False,cnops,sulrid,SLRD
 SUPANGINE,brand_other,fr,OUT:CHLORAMPHENICOL BISMUTH SUCCINATE,False,cnops-out,supangine,SBNKN
 SUPPOSEDAL ADULTE,brand_other,fr,OUT:NIAOULI GRINDELIA GELSEMIUM,False,cnops-out,supposedal adulte,SBSDLDLT
 SUPPOSEDAL ENFANT,brand_other,fr,OUT:NIAOULI GRINDELIA GELSEMIUM,False,cnops-out,supposedal enfant,SBSDLNFNT
@@ -2924,9 +2924,9 @@ SUPPOSEDAL NOURRISSON,brand_other,fr,OUT:NIAOULI GRINDELIA GELSEMIUM,False,cnops
 SUPRADYNE PRONATAL,brand_other,fr,OUT:MULTIVITAMINES ET MINERAUX,False,cnops-out,supradyne pronatal,SBRDNBRNTL
 SUPRADYNE SANS SUCRE,brand_other,fr,OUT:MULTIVITAMINES ET MINERAUX,False,cnops-out,supradyne sans sucre,SBRDNSNSKR
 SUPRALOX,brand_other,fr,OUT:HYDROXYDE D ALUMINIUM HYDROXYDE DE MAGNESIUM,False,cnops-out,supralox,SBRLKS
-SUPRIMASE,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,suprimase,SBRMS
-SUPRIMASE DUO,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,suprimase duo,SBRMSD
-SURGAM,brand_other,fr,OUT:ACIDE TIAPROFENIQUE,False,cnops-out,surgam,SRKM
+SUPRIMASE,brand,fr,FLUCONAZOLE,False,cnops,suprimase,SBRMS
+SUPRIMASE DUO,brand,fr,FLUCONAZOLE,False,cnops,suprimase duo,SBRMSD
+SURGAM,brand,fr,ACIDE TIAPROFENIQUE,False,cnops,surgam,SRKM
 SURGESTONE,brand_other,fr,OUT:PROMEGESTONE,False,cnops-out,surgestone,SRKSTN
 SURMONTIL,brand_other,fr,OUT:TRIMIPRAMINE,False,cnops-out,surmontil,SRMNTL
 SUSTANON,brand_other,fr,OUT:TESTOSTERONE TESTOSTERONE,False,cnops-out,sustanon,STN
@@ -2944,15 +2944,15 @@ TADENAN,brand_other,fr,OUT:PYGEUM AFRICANUM,False,cnops-out,tadenan,TDN
 TAFEN,brand_other,fr,OUT:TAMOXIFENE,False,cnops-out,tafen,TFN
 TAGAMET,brand_other,fr,OUT:CIMETIDINE,False,cnops-out,tagamet,TKMT
 TAMIFLU,brand_other,fr,OUT:OSELTAMIVIR,False,cnops-out,tamiflu,TMFL
-TAMIK,brand_other,fr,OUT:DIHYDROERGOTAMINE,False,cnops-out,tamik,TMK
+TAMIK,brand,fr,DIHYDROERGOTAMINE,False,cnops,tamik,TMK
 TAMOXIFENE GT,brand_other,fr,OUT:TAMOXIFENE,False,cnops-out,tamoxifene gt,TMKSFNKT
 TAMOXIFENE MYLAN,brand_other,fr,OUT:TAMOXIFENE,False,cnops-out,tamoxifene mylan,TMKSFNMLN
 TANAKAN,brand_other,fr,OUT:EXTRAIT DE GINKGO BILOBA,False,cnops-out,tanakan,TNKN
 TANGANIL,brand_other,fr,OUT:ACETYLLEUCINE,False,cnops-out,tanganil,TNKNL
-TANZAAR,brand_other,fr,OUT:LOSARTAN,False,cnops-out,tanzaar,TNSR
+TANZAAR,brand,fr,LOSARTAN,False,cnops,tanzaar,TNSR
 TARCEVA,brand_other,fr,OUT:ERLOTINIB,False,cnops-out,tarceva,TRSF
 TARDYFERON,brand_other,fr,OUT:ACIDE FOLIQUE FER,False,cnops-out,tardyferon,TRDFRN
-TAREG,brand_other,fr,OUT:VALSARTAN,False,cnops-out,tareg,TRK
+TAREG,brand,fr,VALSARTAN,False,cnops,tareg,TRK
 TARGOCID,brand_other,fr,OUT:TEICOPLANINE,False,cnops-out,targocid,TRKSD
 TARMED,brand_other,fr,OUT:COAL TAR,False,cnops-out,tarmed,TRMD
 TASIGNA,brand_other,fr,OUT:NILOTINIB,False,cnops-out,tasigna,TSKN
@@ -2962,27 +2962,27 @@ TAXOL,brand_other,fr,OUT:PACLITAXEL,False,cnops-out,taxol,TKSL
 TAXOTERE,brand_other,fr,OUT:DOCETAXEL,False,cnops-out,taxotere,TKSTR
 TAZOCILLINE,brand_other,fr,OUT:PIPERACILLINE TAZOBACTAM,False,cnops-out,tazocilline,TSLN
 TECAN,brand_other,fr,OUT:IRINOTECAN,False,cnops-out,tecan,TKN
-TECPRIL,brand_other,fr,OUT:RAMIPRIL,False,cnops-out,tecpril,TKBRL
+TECPRIL,brand,fr,RAMIPRIL,False,cnops,tecpril,TKBRL
 TEGELINE,brand_other,fr,OUT:IMMUNOGLOBULINE HUMAINE NORMALE,False,cnops-out,tegeline,TKLN
 TEGRETOL,brand_other,fr,OUT:CARBAMAZEPINE,False,cnops-out,tegretol,TKRTL
 TEGRETOL LP,brand_other,fr,OUT:CARBAMAZEPINE,False,cnops-out,tegretol lp,TKRTLB
-TEGUMA,brand_other,fr,OUT:TERBINAFINE,False,cnops-out,teguma,TKM
+TEGUMA,brand,fr,TERBINAFINE,False,cnops,teguma,TKM
 TELEBRIX,brand_other,fr,OUT:IOXITALAMATE DE MEGLUMINE IOXITALAMATE DE SODIUM,False,cnops-out,telebrix,TLBRKS
 TELEBRIX GASTRO,brand_other,fr,OUT:IOXITALAMATE DE MEGLUMINE,False,cnops-out,telebrix gastro,TLBRKSKSTR
 TELEBRIX HYSTERO,brand_other,fr,OUT:IOXITALAMATE DE METHYLGLUCAMINE,False,cnops-out,telebrix hystero,TLBRKSTR
 TEMESTA,brand_other,fr,OUT:LORAZEPAM,False,cnops-out,temesta,TMST
 TEMGESIC,brand_other,fr,OUT:BUPRENORPHINE,False,cnops-out,temgesic,TMKSK
 TEMODAL,brand_other,fr,OUT:TEMOZOLOMIDE,False,cnops-out,temodal,TMDL
-TENOCAN,brand_other,fr,OUT:ATENOLOL,False,cnops-out,tenocan,TNKN
+TENOCAN,brand,fr,ATENOLOL,False,cnops,tenocan,TNKN
 TENORDATE,brand_other,fr,OUT:NIFEDIPINE ATENOLOL,False,cnops-out,tenordate,TNRDT
 TENORETIC,brand_other,fr,OUT:ATENOLOL CHLORTALIDONE,False,cnops-out,tenoretic,TNRTK
-TENORMINE,brand_other,fr,OUT:ATENOLOL,False,cnops-out,tenormine,TNRMN
-TENSIOTEC,brand_other,fr,OUT:RAMIPRIL,False,cnops-out,tensiotec,TNSTK
+TENORMINE,brand,fr,ATENOLOL,False,cnops,tenormine,TNRMN
+TENSIOTEC,brand,fr,RAMIPRIL,False,cnops,tensiotec,TNSTK
 TEPHACYCLINE,brand_other,fr,OUT:TETRACYCLINE,False,cnops-out,tephacycline,TFKLN
 TERALITHE,brand_other,fr,OUT:LITHIUM,False,cnops-out,teralithe,TRLT
-TERBINAFINE GT,brand_other,fr,OUT:TERBINAFINE,False,cnops-out,terbinafine gt,TRBNFNKT
-TERFINE,brand_other,fr,OUT:TERBINAFINE,False,cnops-out,terfine,TRFN
-TERIX,brand_other,fr,OUT:TERBINAFINE,False,cnops-out,terix,TRKS
+TERBINAFINE GT,brand,fr,TERBINAFINE,False,cnops,terbinafine gt,TRBNFNKT
+TERFINE,brand,fr,TERBINAFINE,False,cnops,terfine,TRFN
+TERIX,brand,fr,TERBINAFINE,False,cnops,terix,TRKS
 TERLOMEXIN,brand_other,fr,OUT:FENTICONAZOLE,False,cnops-out,terlomexin,TRLMKSN
 TERPONE,brand_other,fr,OUT:TERPINE,False,cnops-out,terpone,TRBN
 TETANEA,brand_other,fr,OUT:IMMUNOGLOBULINE TETANIQUE EQUINE,False,cnops-out,tetanea,TN
@@ -2991,33 +2991,33 @@ TETRACYCLINE LAPROPHAN,brand_other,fr,OUT:TETRACYCLINE,False,cnops-out,tetracycl
 TETRALYSAL,brand_other,fr,OUT:LYMECYCLINE,False,cnops-out,tetralysal,TRLSL
 TETRAMIL,brand_other,fr,OUT:TETRAHYDROZOLINE,False,cnops-out,tetramil,TRML
 TETRAXIM,brand_other,fr,OUT:VACCIN D T COQ P,False,cnops-out,tetraxim,TRKSM
-THEOPHYLLINE BRUNEAU ADULTE,brand_other,fr,OUT:THEOPHYLLINE,False,cnops-out,theophylline bruneau adulte,TFLNBRNDLT
-THEOPHYLLINE BRUNEAU ENFANT,brand_other,fr,OUT:THEOPHYLLINE,False,cnops-out,theophylline bruneau enfant,TFLNBRNFNT
-THEOSTAT LP,brand_other,fr,OUT:THEOPHYLLINE,False,cnops-out,theostat lp,TSTLB
+THEOPHYLLINE BRUNEAU ADULTE,brand,fr,THEOPHYLLINE,False,cnops,theophylline bruneau adulte,TFLNBRNDLT
+THEOPHYLLINE BRUNEAU ENFANT,brand,fr,THEOPHYLLINE,False,cnops,theophylline bruneau enfant,TFLNBRNFNT
+THEOSTAT LP,brand,fr,THEOPHYLLINE,False,cnops,theostat lp,TSTLB
 THERALENE,brand_other,fr,OUT:ALIMEMAZINE,False,cnops-out,theralene,TRLN
 THERALENE PEC. BB,brand_other,fr,OUT:ALIMEMAZINE,False,cnops-out,theralene pec bb,TRLNBKB
 THERMO-RHEUMON,brand_other,fr,OUT:ETOFENAMATE,False,cnops-out,thermo rheumon,TRMRMN
 THIAM,brand_other,fr,OUT:THIAMPHENICOL,False,cnops-out,thiam,TM
-THIAZILIX,brand_other,fr,OUT:INDAPAMIDE,False,cnops-out,thiazilix,TSLKS
+THIAZILIX,brand,fr,INDAPAMIDE,False,cnops,thiazilix,TSLKS
 THIOBACTIN,brand_other,fr,OUT:THIAMPHENICOL,False,cnops-out,thiobactin,TBKTN
 THIOPENTAL BIOCHEMIE,brand_other,fr,OUT:THIOPENTAL,False,cnops-out,thiopental biochemie,TBNTLBSM
 THROMBOPAT,brand_other,fr,OUT:TICLOPIDINE,False,cnops-out,thrombopat,TRMBT
 THYMOGLOBULINE,brand_other,fr,OUT:IMMUNOGLOBULINES DE LAPIN ANTITHYMOCYTES HUMAINS,False,cnops-out,thymoglobuline,TMKLBLN
-TIAFLAM,brand_other,fr,OUT:ACIDE TIAPROFENIQUE,False,cnops-out,tiaflam,TFLM
-TIAGAM,brand_other,fr,OUT:ACIDE TIAPROFENIQUE,False,cnops-out,tiagam,TKM
-TIASUREX LP,brand_other,fr,OUT:INDAPAMIDE,False,cnops-out,tiasurex lp,TSRKSLB
-TIAZEM,brand_other,fr,OUT:DILTIAZEM,False,cnops-out,tiazem,TSM
+TIAFLAM,brand,fr,ACIDE TIAPROFENIQUE,False,cnops,tiaflam,TFLM
+TIAGAM,brand,fr,ACIDE TIAPROFENIQUE,False,cnops,tiagam,TKM
+TIASUREX LP,brand,fr,INDAPAMIDE,False,cnops,tiasurex lp,TSRKSLB
+TIAZEM,brand,fr,DILTIAZEM,False,cnops,tiazem,TSM
 TIBERAL,brand_other,fr,OUT:ORNIDAZOLE,False,cnops-out,tiberal,TBRL
 TICLID,brand_other,fr,OUT:TICLOPIDINE,False,cnops-out,ticlid,TKLD
 TIEMOZYL,brand_other,fr,OUT:TIEMONIUM IODURE DIPROPHYLLINE,False,cnops-out,tiemozyl,TMSL
 TIENAM,brand_other,fr,OUT:IMIPENEME CILASTATINE,False,cnops-out,tienam,TNM
 TILCOTIL,brand_other,fr,OUT:TENOXICAM,False,cnops-out,tilcotil,TLKTL
-TILDIEM,brand_other,fr,OUT:DILTIAZEM,False,cnops-out,tildiem,TLDM
-TIMABAK,brand_other,fr,OUT:TIMOLOL,False,cnops-out,timabak,TMBK
-TIMO-COMOD,brand_other,fr,OUT:TIMOLOL,False,cnops-out,timo comod,TMKMD
-TIMOLOL-POS,brand_other,fr,OUT:TIMOLOL,False,cnops-out,timolol pos,TMLBS
-TIMOPTOL,brand_other,fr,OUT:TIMOLOL,False,cnops-out,timoptol,TMBTL
-TIMOPTOL LP,brand_other,fr,OUT:TIMOLOL,False,cnops-out,timoptol lp,TMBTLB
+TILDIEM,brand,fr,DILTIAZEM,False,cnops,tildiem,TLDM
+TIMABAK,brand,fr,TIMOLOL,False,cnops,timabak,TMBK
+TIMO-COMOD,brand,fr,TIMOLOL,False,cnops,timo comod,TMKMD
+TIMOLOL-POS,brand,fr,TIMOLOL,False,cnops,timolol pos,TMLBS
+TIMOPTOL,brand,fr,TIMOLOL,False,cnops,timoptol,TMBTL
+TIMOPTOL LP,brand,fr,TIMOLOL,False,cnops,timoptol lp,TMBTLB
 TITANOREINE,brand_other,fr,OUT:CARRAGHENATES DIOXYDE DE TITANE,False,cnops-out,titanoreine,TNRN
 TOBRADEX,brand_other,fr,OUT:TOBRAMYCINE DEXAMETHASONE,False,cnops-out,tobradex,TBRDKS
 TOBREX,brand_other,fr,OUT:TOBRAMYCINE,False,cnops-out,tobrex,TBRKS
@@ -3030,7 +3030,7 @@ TOPAAL,brand_other,fr,OUT:ACIDE ALGINIQUE ALUMINIUM HYDROXYDE,False,cnops-out,to
 TOPICORTE,brand_other,fr,OUT:DESOXIMETASONE,False,cnops-out,topicorte,TBKRT
 TOPIRAMATE GT,brand_other,fr,OUT:TOPIRAMATE,False,cnops-out,topiramate gt,TBRMTKT
 TOPLEXIL,brand_other,fr,OUT:OXOMEMAZINE GUAIFENESINE,False,cnops-out,toplexil,TBLKSL
-TOPREC,brand_other,fr,OUT:KETOPROFENE,False,cnops-out,toprec,TBRK
+TOPREC,brand,fr,KETOPROFENE,False,cnops,toprec,TBRK
 TOPSYNE,brand_other,fr,OUT:FLUOCINONIDE,False,cnops-out,topsyne,TBSN
 TOPSYNE APG,brand_other,fr,OUT:FLUOCINONIDE,False,cnops-out,topsyne apg,TBSNBK
 TOPSYNE GRAS,brand_other,fr,OUT:FLUOCINONIDE,False,cnops-out,topsyne gras,TBSNKRS
@@ -3039,24 +3039,24 @@ TOTAPEN,brand_other,fr,OUT:AMPICILLINE,False,cnops-out,totapen,TBN
 TOTHEMA,brand_other,fr,OUT:FER MANGANESE,False,cnops-out,tothema,TM
 TOTIFEN,brand_other,fr,OUT:KETOTIFENE,False,cnops-out,totifen,TFN
 TRACRIUM,brand_other,fr,OUT:ATRACURIUM,False,cnops-out,tracrium,TRKRM
-TRAMADOL NORMON,brand_other,fr,OUT:TRAMADOL,False,cnops-out,tramadol normon,TRMDLNRMN
-TRAMAL,brand_other,fr,OUT:TRAMADOL,False,cnops-out,tramal,TRML
-TRAMIUM,brand_other,fr,OUT:TRAMADOL,False,cnops-out,tramium,TRM
+TRAMADOL NORMON,brand,fr,TRAMADOL,False,cnops,tramadol normon,TRMDLNRMN
+TRAMAL,brand,fr,TRAMADOL,False,cnops,tramal,TRML
+TRAMIUM,brand,fr,TRAMADOL,False,cnops,tramium,TRM
 TRANSILAC,brand_other,fr,OUT:LACTULOSE,False,cnops-out,transilac,TRNSLK
 TRANSILANE,brand_other,fr,OUT:HEMICELLULOSE DE PSYLLIUM,False,cnops-out,transilane,TRNSLN
 TRANXENE,brand_other,fr,OUT:CLORAZEPATE,False,cnops-out,tranxene,TRNKSN
 TRANXILIUM,brand_other,fr,OUT:CLORAZEPATE,False,cnops-out,tranxilium,TRNKSLM
 TRASYLOL,brand_other,fr,OUT:APROTININE,False,cnops-out,trasylol,TRSL
 TRAVATAN,brand_other,fr,OUT:TRAVOPROST,False,cnops-out,travatan,TRFTN
-TRE-ZEN,brand_other,fr,OUT:PAROXETINE,False,cnops-out,tre zen,TRSN
-TREMADOL,brand_other,fr,OUT:TRAMADOL,False,cnops-out,tremadol,TRMDL
+TRE-ZEN,brand,fr,PAROXETINE,False,cnops,tre zen,TRSN
+TREMADOL,brand,fr,TRAMADOL,False,cnops,tremadol,TRMDL
 TRESORIX,brand_other,fr,OUT:CYPROHEPTADINE VITAMINES,False,cnops-out,tresorix,TRSRKS
 TRETACNE,brand_other,fr,OUT:ISOTRETINOINE,False,cnops-out,tretacne,TRTKN
 TRI-MINULET,brand_other,fr,OUT:GESTODENE ETHINYLESTRADIOL,False,cnops-out,tri minulet,TRMNLT
 TRIACEPHINE,brand_other,fr,OUT:CEFTRIAXONE,False,cnops-out,triacephine,TRSFN
-TRIADOL,brand_other,fr,OUT:TRAMADOL,False,cnops-out,triadol,TRDL
-TRIATEC,brand_other,fr,OUT:RAMIPRIL,False,cnops-out,triatec,TRTK
-TRIATEC PROTECT,brand_other,fr,OUT:RAMIPRIL,False,cnops-out,triatec protect,TRTKBRTKT
+TRIADOL,brand,fr,TRAMADOL,False,cnops,triadol,TRDL
+TRIATEC,brand,fr,RAMIPRIL,False,cnops,triatec,TRTK
+TRIATEC PROTECT,brand,fr,RAMIPRIL,False,cnops,triatec protect,TRTKBRTKT
 TRIAXON,brand_other,fr,OUT:CEFTRIAXONE,False,cnops-out,triaxon,TRKSN
 TRIBUTINE,brand_other,fr,OUT:TRIMEBUTINE,False,cnops-out,tributine,TRBTN
 TRICEF IM,brand_other,fr,OUT:CEFTRIAXONE,False,cnops-out,tricef im,TRSFM
@@ -3067,14 +3067,14 @@ TRIELLA,brand_other,fr,OUT:NORETHISTERONE ETHINYLESTRADIOL,False,cnops-out,triel
 TRIFAX,brand_other,fr,OUT:CEFTRIAXONE,False,cnops-out,trifax,TRFKS
 TRIFAX IM,brand_other,fr,OUT:CEFTRIAXONE,False,cnops-out,trifax im,TRFKSM
 TRIFAX IV,brand_other,fr,OUT:CEFTRIAXONE,False,cnops-out,trifax iv,TRFKSF
-TRIFLUCAN,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,triflucan,TRFLKN
+TRIFLUCAN,brand,fr,FLUCONAZOLE,False,cnops,triflucan,TRFLKN
 TRIGYNON,brand_other,fr,OUT:LEVONORGESTREL ETHINYLESTRADIOL,False,cnops-out,trigynon,TRKN
 TRILEPTAL,brand_other,fr,OUT:OXCARBAZEPINE,False,cnops-out,trileptal,TRLBTL
 TRIMAREL,brand_other,fr,OUT:TRIMETAZIDINE,False,cnops-out,trimarel,TRMRL
 TRIMEDAT,brand_other,fr,OUT:TRIMEBUTINE,False,cnops-out,trimedat,TRMDT
 TRIMOX,brand_other,fr,OUT:SULFAMETHOXAZOLE TRIMETHOPRIME,False,cnops-out,trimox,TRMKS
 TRIMOX FORT,brand_other,fr,OUT:SULFAMETHOXAZOLE TRIMETHOPRIME,False,cnops-out,trimox fort,TRMKSFRT
-TRINOMYC,brand_other,fr,OUT:FLUCONAZOLE,False,cnops-out,trinomyc,TRNMK
+TRINOMYC,brand,fr,FLUCONAZOLE,False,cnops,trinomyc,TRNMK
 TRINORDIOL,brand_other,fr,OUT:LEVONORGESTREL ETHINYLESTRADIOL,False,cnops-out,trinordiol,TRNRDL
 TRIOMUNE,brand_other,fr,OUT:STAVUDINE LAMIVUDINE,False,cnops-out,triomune,TRMN
 TRISEQUENS,brand_other,fr,OUT:ESTRADIOL NORETHISTERONE,False,cnops-out,trisequens,TRSKNS
@@ -3085,13 +3085,13 @@ TRITAZIDE,brand_other,fr,OUT:RAMIPRIL HYDROCHLOROTHIAZIDE,False,cnops-out,tritaz
 TRIVASTAL,brand_other,fr,OUT:PIRIBEDIL,False,cnops-out,trivastal,TRFSTL
 TRIXAZOL FORT,brand_other,fr,OUT:SULFAMETHOXAZOLE TRIMETHOPRIME,False,cnops-out,trixazol fort,TRKSLFRT
 TROBICINE,brand_other,fr,OUT:SPECTINOMYCINE,False,cnops-out,trobicine,TRBSN
-TRONID,brand_other,fr,OUT:METRONIDAZOLE,False,cnops-out,tronid,TRND
+TRONID,brand,fr,METRONIDAZOLE,False,cnops,tronid,TRND
 TROPHIRES ADULTES,brand_other,fr,OUT:HUILE ESSENTIELLE DEUCALYPTUS TENOATE DE SODIUM,False,cnops-out,trophires adultes,TRFRSDLTS
 TROPHIRES ENFANTS,brand_other,fr,OUT:PHOLCODINE TENOATE DE SODIUM,False,cnops-out,trophires enfants,TRFRSNFNTS
 TROPHIRES NOURRISSONS,brand_other,fr,OUT:HUILE ESSENTIELLE DEUCALYPTUS TENOATE DE SODIUM,False,cnops-out,trophires nourrissons,TRFRSNRSNS
 TROXINE,brand_other,fr,OUT:ROXITHROMYCINE,False,cnops-out,troxine,TRKSN
-TRUSOPT,brand_other,fr,OUT:DORZOLAMIDE,False,cnops-out,trusopt,TRSBT
-TUNELUZ,brand_other,fr,OUT:FLUOXETINE,False,cnops-out,tuneluz,TNLS
+TRUSOPT,brand,fr,DORZOLAMIDE,False,cnops,trusopt,TRSBT
+TUNELUZ,brand,fr,FLUOXETINE,False,cnops,tuneluz,TNLS
 TUSSIFED,brand_other,fr,OUT:TRIPROLIDINE DEXTROMETHORPHANE,False,cnops-out,tussifed,TSFD
 TUSSIPHAN,brand_other,fr,OUT:CHLORPHENOXAMINE SULFOGAICOLE,False,cnops-out,tussiphan,TSFN
 TWINRIX (ADULTE),brand_other,fr,OUT:VACCIN ANTI HEPATITE A ET B,False,cnops-out,twinrix adulte,TNRKSDLT
@@ -3109,7 +3109,7 @@ ULTRA-LEVURE,brand_other,fr,OUT:SACCHAROMYCES BOULARDII,False,cnops-out,ultra le
 ULTRALAN,brand_other,fr,OUT:FLUOCORTOLONE,False,cnops-out,ultralan,LTRLN
 ULTRAVIST,brand_other,fr,OUT:IOPROMIDE,False,cnops-out,ultravist,LTRFST
 UMATROPE,brand_other,fr,OUT:SOMATROPINE,False,cnops-out,umatrope,MTRB
-UMAX,brand_other,fr,OUT:TAMSULOSINE,False,cnops-out,umax,MKS
+UMAX,brand,fr,TAMSULOSINE,False,cnops,umax,MKS
 UMILINE NPH PEN,brand_other,fr,OUT:INSULINE HUMAINE,False,cnops-out,umiline nph pen,MLNFBN
 UMILINE PROFIL,brand_other,fr,OUT:INSULINE HUMAINE,False,cnops-out,umiline profil,MLNBRFL
 UMULINE NPH,brand_other,fr,OUT:INSULINE HUMAINE,False,cnops-out,umuline nph,MLNF
@@ -3131,19 +3131,19 @@ UROMITEXAN,brand_other,fr,OUT:MESNA,False,cnops-out,uromitexan,RMTKSN
 UROSTA,brand_other,fr,OUT:OXYBUTININE,False,cnops-out,urosta,RST
 UROXINE,brand_other,fr,OUT:OFLOXACINE,False,cnops-out,uroxine,RKSN
 UTEPLEX,brand_other,fr,OUT:ACIDE URIDIQUE 5 TRIPHOSPHORIQUE,False,cnops-out,uteplex,TBLKS
-UTROGESTAN,brand_other,fr,OUT:PROGESTERONE,False,cnops-out,utrogestan,TRKSTN
+UTROGESTAN,brand,fr,PROGESTERONE,False,cnops,utrogestan,TRKSTN
 UVIMAG,brand_other,fr,OUT:MAGNESIUM PYRIDOXINE VITAMINE B6,False,cnops-out,uvimag,FMK
 VACC.D.T.C.P,brand_other,fr,OUT:VACCIN D T COQ P,False,cnops-out,vacc d t c p,FKDTKB
 VACCIN ATNTIDIPHTERIQUE ANTITETANIQUE,brand_other,fr,OUT:ANATOXINE TETANIQUE ANATOXINE DIPHTERIQUE,False,cnops-out,vaccin atntidiphterique antitetanique,FKSNTNTDFTRKNTNK
 VACCIN BCG SSI,brand_other,fr,OUT:LA TUBERCULOSE BCG,False,cnops-out,vaccin bcg ssi,FKSNBKS
 VACCIN POLYOSIDIQUE MENINGOCOCCIQUE,brand_other,fr,OUT:VACCIN ANTIMENINGOCOCCIQUE A ET C,False,cnops-out,vaccin polyosidique meningococcique,FKSNBLSDKMNKSK
 VACCIN RABIQUE HDCV,brand_other,fr,OUT:VACCIN ANTIRABIQUE,False,cnops-out,vaccin rabique hdcv,FKSNRBKDKF
-VAGIFEM,brand_other,fr,OUT:ESTRADIOL,False,cnops-out,vagifem,FKFM
+VAGIFEM,brand,fr,ESTRADIOL,False,cnops,vagifem,FKFM
 VALDOXAN,brand_other,fr,OUT:AGOMELATINE,False,cnops-out,valdoxan,FLDKSN
 VALEX,brand_other,fr,OUT:VALACICLOVIR,False,cnops-out,valex,FLKS
 VALIUM,brand_other,fr,OUT:DIAZEPAM,False,cnops-out,valium,FLM
-VALPAKINE,brand_other,fr,OUT:VALPROATE DE SODIUM,False,cnops-out,valpakine,FLBKN
-VALSARTAN WIN,brand_other,fr,OUT:VALSARTAN,False,cnops-out,valsartan win,FLSRTN
+VALPAKINE,brand,fr,VALPROATE DE SODIUM,False,cnops,valpakine,FLBKN
+VALSARTAN WIN,brand,fr,VALSARTAN,False,cnops,valsartan win,FLSRTN
 VANCOCINE,brand_other,fr,OUT:VANCOMYCINE,False,cnops-out,vancocine,FNKSN
 VANCOMYCINE MYLAN,brand_other,fr,OUT:VANCOMYCINE,False,cnops-out,vancomycine mylan,FNKMSNMLN
 VARILRIX,brand_other,fr,OUT:VACCIN ANTI VARICELLE,False,cnops-out,varilrix,FRLRKS
@@ -3155,7 +3155,7 @@ VASTAREL LM,brand_other,fr,OUT:TRIMETAZIDINE,False,cnops-out,vastarel lm,FSTRLM
 VASURIX,brand_other,fr,OUT:TRIMETAZIDINE,False,cnops-out,vasurix,FSRKS
 VAXIGRIP,brand_other,fr,OUT:VACCIN ANTIGRIPPAL,False,cnops-out,vaxigrip,FKSKRB
 VEINAMITOL,brand_other,fr,OUT:TROXERUTINE,False,cnops-out,veinamitol,FNMTL
-VELAXOR LP,brand_other,fr,OUT:VENLAFAXINE,False,cnops-out,velaxor lp,FLKSRLB
+VELAXOR LP,brand,fr,VENLAFAXINE,False,cnops,velaxor lp,FLKSRLB
 VELITENE,brand_other,fr,OUT:ACIDE ASCORBIQUE VITAMINE C ALPHATOCOFEROL,False,cnops-out,velitene,FLTN
 VENOFER,brand_other,fr,OUT:FER,False,cnops-out,venofer,FNFR
 VENULA,brand_other,fr,OUT:HYDROSMINE,False,cnops-out,venula,FNL
@@ -3167,18 +3167,18 @@ VERTIS,brand_other,fr,OUT:BETAHISTINE,False,cnops-out,vertis,FRTS
 VERZOL,brand_other,fr,OUT:ALBENDAZOLE,False,cnops-out,verzol,FRSL
 VEXOL,brand_other,fr,OUT:RIMEXOLONE,False,cnops-out,vexol,FKSL
 VFEND,brand_other,fr,OUT:VORICONAZOLE,False,cnops-out,vfend,FND
-VIAGRA,brand_other,fr,OUT:SILDENAFIL,False,cnops-out,viagra,FKR
+VIAGRA,brand,fr,SILDENAFIL,False,cnops,viagra,FKR
 VIBRA,brand_other,fr,OUT:DOXYCYCLINE,False,cnops-out,vibra,FBR
 VIBRAMYCINE,brand_other,fr,OUT:DOXYCYCLINE,False,cnops-out,vibramycine,FBRMSN
 VICTRELIS,brand_other,fr,OUT:BOCEPREVIR,False,cnops-out,victrelis,FKTRLS
 VIDAZA,brand_other,fr,OUT:AZACITIDINE,False,cnops-out,vidaza,FDS
 VIDEX,brand_other,fr,OUT:DIDANOSINE,False,cnops-out,videx,FDKS
-VIGOREX,brand_other,fr,OUT:SILDENAFIL,False,cnops-out,vigorex,FKRKS
+VIGOREX,brand,fr,SILDENAFIL,False,cnops,vigorex,FKRKS
 VINCRISTINE COOPER,brand_other,fr,OUT:VINCRISTINE,False,cnops-out,vincristine cooper,FNKRSTNKBR
 VIRACEPT,brand_other,fr,OUT:NELFINAVIR,False,cnops-out,viracept,FRSBT
 VIRAFERON PEG,brand_other,fr,OUT:INTERFERON ALFA 2B PEGYLE,False,cnops-out,viraferon peg,FRFRNBK
 VIRAFERONPEG,brand_other,fr,OUT:INTERFERON ALFA 2B PEGYLE,False,cnops-out,viraferonpeg,FRFRNBK
-VIRECTIL,brand_other,fr,OUT:SILDENAFIL,False,cnops-out,virectil,FRKTL
+VIRECTIL,brand,fr,SILDENAFIL,False,cnops,virectil,FRKTL
 VIRGAN,brand_other,fr,OUT:GANCICLOVIR,False,cnops-out,virgan,FRKN
 VISANNE,brand_other,fr,OUT:DIENOGEST,False,cnops-out,visanne,FSN
 VISCERALGINE,brand_other,fr,OUT:TIEMONIUM,False,cnops-out,visceralgine,FSRLKN
@@ -3196,31 +3196,31 @@ VIVALAN,brand_other,fr,OUT:VILOXAZINE,False,cnops-out,vivalan,FLN
 VIVALAN LP,brand_other,fr,OUT:VILOXAZINE,False,cnops-out,vivalan lp,FLNLB
 VIVAMYNE MULTI,brand_other,fr,OUT:MULTIVITAMINES ET MINERAUX,False,cnops-out,vivamyne multi,FMNMLT
 VOGALENE,brand_other,fr,OUT:METOPIMAZINE,False,cnops-out,vogalene,FKLN
-VOGASET,brand_other,fr,OUT:ONDANSETRON,False,cnops-out,vogaset,FKST
+VOGASET,brand,fr,ONDANSETRON,False,cnops,vogaset,FKST
 VOLUVEN,brand_other,fr,OUT:HYDROXYLETHYLAMIDON CHLORURE DE SODIUM,False,cnops-out,voluven,FLFN
-VOMISTOP,brand_other,fr,OUT:METOCLOPRAMIDE,False,cnops-out,vomistop,FMSTB
+VOMISTOP,brand,fr,METOCLOPRAMIDE,False,cnops,vomistop,FMSTB
 VOTRIENT,brand_other,fr,OUT:PAZOPANIB,False,cnops-out,votrient,FTRNT
-VOXCIB,brand_other,fr,OUT:CELECOXIB,False,cnops-out,voxcib,FKSB
+VOXCIB,brand,fr,CELECOXIB,False,cnops,voxcib,FKSB
 WARTEC,brand_other,fr,OUT:PODOPHYLLOTOXINE,False,cnops-out,wartec,RTK
 WELLBUTRIN XR,brand_other,fr,OUT:BUPROPION,False,cnops-out,wellbutrin xr,LBTRNKSR
 XALACOM,brand_other,fr,OUT:LATANOPROST TIMOLOL,False,cnops-out,xalacom,KSLKM
 XALATAN,brand_other,fr,OUT:LATANOPROST,False,cnops-out,xalatan,KSLTN
 XANAX,brand_other,fr,OUT:ALPRAZOLAM,False,cnops-out,xanax,KSNKS
-XANTHIUM LP,brand_other,fr,OUT:THEOPHYLLINE,False,cnops-out,xanthium lp,KSNTMLB
-XARELTO,brand_other,fr,OUT:RIVAROXABAN,False,cnops-out,xarelto,KSRLT
+XANTHIUM LP,brand,fr,THEOPHYLLINE,False,cnops,xanthium lp,KSNTMLB
+XARELTO,brand,fr,RIVAROXABAN,False,cnops,xarelto,KSRLT
 XATRAL,brand_other,fr,OUT:ALFUZOSINE,False,cnops-out,xatral,KSTRL
 XATRAL LP,brand_other,fr,OUT:ALFUZOSINE,False,cnops-out,xatral lp,KSTRLB
-XEDILOL,brand_other,fr,OUT:CARVEDILOL,False,cnops-out,xedilol,KSDL
+XEDILOL,brand,fr,CARVEDILOL,False,cnops,xedilol,KSDL
 XELODA,brand_other,fr,OUT:CAPECITABINE,False,cnops-out,xeloda,KSLD
 XENETIX,brand_other,fr,OUT:IOBITRIDOL,False,cnops-out,xenetix,KSNTKS
 XENICAL,brand_other,fr,OUT:ORLISTAT,False,cnops-out,xenical,KSNKL
-XERIUM,brand_other,fr,OUT:PAROXETINE,False,cnops-out,xerium,KSRM
+XERIUM,brand,fr,PAROXETINE,False,cnops,xerium,KSRM
 XOLAMOL,brand_other,fr,OUT:DORZOLAMIDE TIMOLOL,False,cnops-out,xolamol,KSLML
 XYLATIN,brand_other,fr,OUT:OXALIPLATINE,False,cnops-out,xylatin,KSLTN
 XYLOCAINE,brand_other,fr,OUT:LIDOCAINE NAPHAZOLINE,False,cnops-out,xylocaine,KSLKN
 XYLOCAINE VISQUEUSE,brand_other,fr,OUT:LIDOCAINE,False,cnops-out,xylocaine visqueuse,KSLKNFSKS
 XYLONOR SPRAY,brand_other,fr,OUT:LIDOCAINE CETRIMIDE,False,cnops-out,xylonor spray,KSLNRSBR
-XYTENOL,brand_other,fr,OUT:ATENOLOL,False,cnops-out,xytenol,KSTNL
+XYTENOL,brand,fr,ATENOLOL,False,cnops,xytenol,KSTNL
 XYZALL,brand_other,fr,OUT:LEVOCETIRIZINE,False,cnops-out,xyzall,KSL
 YOMESANE,brand_other,fr,OUT:NICLOSAMIDE,False,cnops-out,yomesane,MSN
 YRANICID ARSENICAL PATE,brand_other,fr,OUT:EPHEDRINE,False,cnops-out,yranicid arsenical pate,RNSDRSNKLBT
@@ -3232,7 +3232,7 @@ ZANOCIN OD,brand_other,fr,OUT:OFLOXACINE,False,cnops-out,zanocin od,SNSND
 ZANTAC,brand_other,fr,OUT:RANITIDINE,False,cnops-out,zantac,SNTK
 ZAREX,brand_other,fr,OUT:CARBOPLATINE,False,cnops-out,zarex,SRKS
 ZAVEDOS,brand_other,fr,OUT:IDARUBICINE,False,cnops-out,zavedos,SFDS
-ZEFFIX,brand_other,fr,OUT:LAMIVUDINE,False,cnops-out,zeffix,SFKS
+ZEFFIX,brand,fr,LAMIVUDINE,False,cnops,zeffix,SFKS
 ZELDOX,brand_other,fr,OUT:ZIPRASIDONE,False,cnops-out,zeldox,SLDKS
 ZELITREX,brand_other,fr,OUT:VALACICLOVIR,False,cnops-out,zelitrex,SLTRKS
 ZELMAC,brand_other,fr,OUT:TEGASEROD,False,cnops-out,zelmac,SLMK
@@ -3242,32 +3242,32 @@ ZERIT,brand_other,fr,OUT:STAVUDINE,False,cnops-out,zerit,SRT
 ZIACAINE,brand_other,fr,OUT:LIDOCAINE,False,cnops-out,ziacaine,SKN
 ZIDIME,brand_other,fr,OUT:CEFTAZIDIME,False,cnops-out,zidime,SDM
 ZIDOVIR,brand_other,fr,OUT:ZIDOVUDINE,False,cnops-out,zidovir,SDFR
-ZILDAM,brand_other,fr,OUT:PIROXICAM,False,cnops-out,zildam,SLDM
-ZILDEN,brand_other,fr,OUT:DILTIAZEM,False,cnops-out,zilden,SLDN
+ZILDAM,brand,fr,PIROXICAM,False,cnops,zildam,SLDM
+ZILDEN,brand,fr,DILTIAZEM,False,cnops,zilden,SLDN
 ZINACEF,brand_other,fr,OUT:CEFUROXIME,False,cnops-out,zinacef,SNSF
 ZINNAT,brand_other,fr,OUT:CEFUROXIME,False,cnops-out,zinnat,SNT
 ZINOXIME,brand_other,fr,OUT:CEFUROXIME,False,cnops-out,zinoxime,SNKSM
 ZINSKIN,brand_other,fr,OUT:SULFATE DE ZINC,False,cnops-out,zinskin,SNSKN
-ZOCOR,brand_other,fr,OUT:SIMVASTATINE,False,cnops-out,zocor,SKR
-ZOFORA,brand_other,fr,OUT:PIROXICAM,False,cnops-out,zofora,SFR
-ZOFRAN,brand_other,fr,OUT:ONDANSETRON,False,cnops-out,zofran,SFRN
+ZOCOR,brand,fr,SIMVASTATINE,False,cnops,zocor,SKR
+ZOFORA,brand,fr,PIROXICAM,False,cnops,zofora,SFR
+ZOFRAN,brand,fr,ONDANSETRON,False,cnops,zofran,SFRN
 ZOLADEX,brand_other,fr,OUT:GOSERELINE,False,cnops-out,zoladex,SLDKS
 ZOLAM,brand_other,fr,OUT:LANSOPRAZOLE,False,cnops-out,zolam,SLM
-ZOLOFT,brand_other,fr,OUT:SERTRALINE,False,cnops-out,zoloft,SLFT
-ZOLTAN,brand_other,fr,OUT:SILDENAFIL,False,cnops-out,zoltan,SLTN
+ZOLOFT,brand,fr,SERTRALINE,False,cnops,zoloft,SLFT
+ZOLTAN,brand,fr,SILDENAFIL,False,cnops,zoltan,SLTN
 ZOMETA,brand_other,fr,OUT:ACIDE ZOLEDRONIQUE,False,cnops-out,zometa,SMT
 ZOMIG,brand_other,fr,OUT:ZOLMITRIPTAN,False,cnops-out,zomig,SMK
-ZOPIDOX,brand_other,fr,OUT:ZOLPIDEM,False,cnops-out,zopidox,SBDKS
+ZOPIDOX,brand,fr,ZOLPIDEM,False,cnops,zopidox,SBDKS
 ZORAC,brand_other,fr,OUT:TAZAROTENE,False,cnops-out,zorac,SRK
-ZOTROL,brand_other,fr,OUT:ATENOLOL,False,cnops-out,zotrol,STRL
-ZOVAS,brand_other,fr,OUT:SIMVASTATINE,False,cnops-out,zovas,SFS
+ZOTROL,brand,fr,ATENOLOL,False,cnops,zotrol,STRL
+ZOVAS,brand,fr,SIMVASTATINE,False,cnops,zovas,SFS
 ZOVIRAX,brand_other,fr,OUT:ACICLOVIR,False,cnops-out,zovirax,SFRKS
 ZOXAN LP,brand_other,fr,OUT:DOXAZOSINE,False,cnops-out,zoxan lp,SKSNLB
 ZYBAN,brand_other,fr,OUT:BUPROPION,False,cnops-out,zyban,SBN
 ZYLORIC,brand_other,fr,OUT:ALLOPURINOL,False,cnops-out,zyloric,SLRK
-ZYPREXA,brand_other,fr,OUT:OLANZAPINE,False,cnops-out,zyprexa,SBRKS
-ZYRDOL,brand_other,fr,OUT:METRONIDAZOLE,False,cnops-out,zyrdol,SRDL
-ZYRDOL-GYN,brand_other,fr,OUT:METRONIDAZOLE,False,cnops-out,zyrdol gyn,SRDLKN
+ZYPREXA,brand,fr,OLANZAPINE,False,cnops,zyprexa,SBRKS
+ZYRDOL,brand,fr,METRONIDAZOLE,False,cnops,zyrdol,SRDL
+ZYRDOL-GYN,brand,fr,METRONIDAZOLE,False,cnops,zyrdol gyn,SRDLKN
 أميلو,brand_egypt,ar,AMLODIPINE,False,egypt+cnops,اميلو,ML
 أملوديبيني,brand_egypt,ar,AMLODIPINE,False,egypt+cnops,املوديبيني,MLDBN
 أموكسيل,brand_egypt,ar,AMOXICILLINE,False,egypt+cnops,اموكسيل,MKSL
@@ -4098,3 +4098,107 @@ ZITOXANAL,brand_egypt,en,DICLOFENAC,False,egypt,zitoxanal,STKSNL
 زيتوكسانال,brand_egypt,ar,DICLOFENAC,False,egypt,زيتوكسانال,STKSNL
 ZMAXE,brand_egypt,en,AZITHROMYCINE,False,egypt,zmaxe,SMKS
 زماكسي,brand_egypt,ar,AZITHROMYCINE,False,egypt,زماكسي,SMKS
+hydrochlorothiazid,dci,fr/en,HYDROCHLOROTHIAZIDE,False,scope-extra,hydrochlorothiazid,DRSLRTSD
+hctz,dci,fr/en,HYDROCHLOROTHIAZIDE,False,scope-extra,hctz,KTS
+هيدروكلوروثيازيد,dci,ar,HYDROCHLOROTHIAZIDE,False,scope-extra-REVIEW,هيدروكلوروثيازيد,DRKLRTSD
+فالسارتان,dci,ar,VALSARTAN,False,scope-extra-REVIEW,فالسارتان,SRTN
+ciprofloxacin,dci,fr/en,CIPROFLOXACINE,False,scope-extra,ciprofloxacin,SBRFLKSN
+سيبروفلوكساسين,dci,ar,CIPROFLOXACINE,False,scope-extra-REVIEW,سيبروفلوكساسين,SBRFLKSN
+لوسارتان,dci,ar,LOSARTAN,False,scope-extra-REVIEW,لوسارتان,LSRTN
+rosuvastatin,dci,fr/en,ROSUVASTATINE,False,scope-extra,rosuvastatin,RSFSTN
+روسوفاستاتين,dci,ar,ROSUVASTATINE,False,scope-extra-REVIEW,روسوفاستاتين,RSFSTN
+carbocisteine,dci,fr/en,CARBOCYSTEINE,False,scope-extra,carbocisteine,KRBSTN
+carbocistein,dci,fr/en,CARBOCYSTEINE,False,scope-extra,carbocistein,KRBSTN
+كاربوسيستيين,dci,ar,CARBOCYSTEINE,False,scope-extra-REVIEW,كاربوسيستيين,KRBSTN
+إسيتالوبرام,dci,ar,ESCITALOPRAM,False,scope-extra-REVIEW,اسيتالوبرام,STLBRM
+راميبريل,dci,ar,RAMIPRIL,False,scope-extra-REVIEW,راميبريل,RMBRL
+فلوكونازول,dci,ar,FLUCONAZOLE,False,scope-extra-REVIEW,فلوكونازول,FLKNSL
+تيمولول,dci,ar,TIMOLOL,False,scope-extra-REVIEW,تيمولول,TML
+ميترونيدازول,dci,ar,METRONIDAZOLE,False,scope-extra-REVIEW,ميترونيدازول,MTRNDSL
+أولانزابين,dci,ar,OLANZAPINE,False,scope-extra-REVIEW,اولانزابين,LNSBN
+simvastatin,dci,fr/en,SIMVASTATINE,False,scope-extra,simvastatin,SMFSTN
+سيمفاستاتين,dci,ar,SIMVASTATINE,False,scope-extra-REVIEW,سيمفاستاتين,SMFSTN
+quetiapine,dci,fr/en,QUETIAPINE,False,scope-extra,quetiapine,KTBN
+كيتيابين,dci,ar,QUETIAPINE,False,scope-extra-REVIEW,كيتيابين,KTBN
+إنداباميد,dci,ar,INDAPAMIDE,False,scope-extra-REVIEW,انداباميد,NDBMD
+كلوبيدوغريل,dci,ar,CLOPIDOGREL,False,scope-extra-REVIEW,كلوبيدوغريل,KLBDKRL
+ترامادول,dci,ar,TRAMADOL,False,scope-extra-REVIEW,ترامادول,TRMDL
+إيسوميبرازول,dci,ar,ESOMEPRAZOLE,False,scope-extra-REVIEW,ايسوميبرازول,SMBRSL
+ميلوكسيكام,dci,ar,MELOXICAM,False,scope-extra-REVIEW,ميلوكسيكام,MLKSKM
+ethinylestradiol,dci,fr/en,ETHINYLESTRADIOL,False,scope-extra,ethinylestradiol,TNLSTRDL
+ethinyloestradiol,dci,fr/en,ETHINYLESTRADIOL,False,scope-extra,ethinyloestradiol,TNLSTRDL
+إيثينيل إستراديول,dci,ar,ETHINYLESTRADIOL,False,scope-extra-REVIEW,ايثينيل استراديول,TNLSTRDL
+جليميبيريد,dci,ar,GLIMEPIRIDE,False,scope-extra-REVIEW,جليميبيريد,KLMBRD
+دورزولاميد,dci,ar,DORZOLAMIDE,False,scope-extra-REVIEW,دورزولاميد,DRSLMD
+ديلتيازيم,dci,ar,DILTIAZEM,False,scope-extra-REVIEW,ديلتيازيم,DLTSM
+سيلدينافيل,dci,ar,SILDENAFIL,False,scope-extra-REVIEW,سيلدينافيل,SLDNFL
+ريسبيريدون,dci,ar,RISPERIDONE,False,scope-extra-REVIEW,ريسبيريدون,RSBRDN
+ديكساميثازون,dci,ar,DEXAMETHASONE,False,scope-extra-REVIEW,ديكساميثازون,DKSMTSN
+تيربينافين,dci,ar,TERBINAFINE,False,scope-extra-REVIEW,تيربينافين,TRBNFN
+ريفاروكسابان,dci,ar,RIVAROXABAN,False,scope-extra-REVIEW,ريفاروكسابان,RFRKSBN
+valproate,dci,fr/en,VALPROATE DE SODIUM,False,scope-extra,valproate,FLBRT
+acide valproique,dci,fr/en,VALPROATE DE SODIUM,False,scope-extra,acide valproique,SDFLBRK
+فالبروات,dci,ar,VALPROATE DE SODIUM,False,scope-extra-REVIEW,فالبروات,BRT
+فالبروات الصوديوم,dci,ar,VALPROATE DE SODIUM,False,scope-extra-REVIEW,فالبروات الصوديوم,BRTSDM
+بيتاميثازون,dci,ar,BETAMETHASONE,False,scope-extra-REVIEW,بيتاميثازون,BTMTSN
+ميثوتريكسات,dci,ar,METHOTREXATE,False,scope-extra-REVIEW,ميثوتريكسات,MTRKST
+كارفيديلول,dci,ar,CARVEDILOL,False,scope-extra-REVIEW,كارفيديلول,KRFDL
+باروكسيتين,dci,ar,PAROXETINE,False,scope-extra-REVIEW,باروكسيتين,BRKSTN
+ketoprofen,dci,fr/en,KETOPROFENE,False,scope-extra,ketoprofen,KTBRFN
+كيتوبروفين,dci,ar,KETOPROFENE,False,scope-extra-REVIEW,كيتوبروفين,KTBRFN
+إستراديول,dci,ar,ESTRADIOL,False,scope-extra-REVIEW,استراديول,STRDL
+دونيبيزيل,dci,ar,DONEPEZIL,False,scope-extra-REVIEW,دونيبيزيل,DNBSL
+ليتروزول,dci,ar,LETROZOLE,False,scope-extra-REVIEW,ليتروزول,LTRSL
+أميسولبريد,dci,ar,AMISULPRIDE,False,scope-extra-REVIEW,اميسولبريد,MSLBRD
+كوديين,dci,ar,CODEINE,False,scope-extra-REVIEW,كوديين,KDN
+سبيراميسين,dci,ar,SPIRAMYCINE,False,scope-extra-REVIEW,سبيراميسين,SBRMSN
+أوندانسيترون,dci,ar,ONDANSETRON,False,scope-extra-REVIEW,اوندانسيترون,NDNSTRN
+tiaprofenique,dci,fr/en,ACIDE TIAPROFENIQUE,False,scope-extra,tiaprofenique,TBRFNK
+حمض تيابروفينيك,dci,ar,ACIDE TIAPROFENIQUE,False,scope-extra-REVIEW,حمض تيابروفينيك,MDTBRFNK
+جليكلازيد,dci,ar,GLICLAZIDE,False,scope-extra-REVIEW,جليكلازيد,KLKLSD
+بيروكسيكام,dci,ar,PIROXICAM,False,scope-extra-REVIEW,بيروكسيكام,BRKSKM
+زولبيديم,dci,ar,ZOLPIDEM,False,scope-extra-REVIEW,زولبيديم,SLBDM
+برافاستاتين,dci,ar,PRAVASTATINE,False,scope-extra-REVIEW,برافاستاتين,BRFSTN
+trimethoprime,dci,fr/en,TRIMETHOPRIME,False,scope-extra,trimethoprime,TRMTBRM
+trimethoprim,dci,fr/en,TRIMETHOPRIME,False,scope-extra,trimethoprim,TRMTBRM
+تريميثوبريم,dci,ar,TRIMETHOPRIME,False,scope-extra-REVIEW,تريميثوبريم,TRMTBRM
+لاميفودين,dci,ar,LAMIVUDINE,False,scope-extra-REVIEW,لاميفودين,LMFDN
+بروجيستيرون,dci,ar,PROGESTERONE,False,scope-extra-REVIEW,بروجيستيرون,BRKSTRN
+بوديزونيد,dci,ar,BUDESONIDE,False,scope-extra-REVIEW,بوديزونيد,BDSND
+ريباغلينيد,dci,ar,REPAGLINIDE,False,scope-extra-REVIEW,ريباغلينيد,RBKLND
+فنتانيل,dci,ar,FENTANYL,False,scope-extra-REVIEW,فنتانيل,FNTNL
+إيتوريكوكسيب,dci,ar,ETORICOXIB,False,scope-extra-REVIEW,ايتوريكوكسيب,TRKSB
+erythromycin,dci,fr/en,ERYTHROMYCINE,False,scope-extra,erythromycin,RTRMSN
+إريثروميسين,dci,ar,ERYTHROMYCINE,False,scope-extra-REVIEW,اريثروميسين,RTRMSN
+بيكالوتاميد,dci,ar,BICALUTAMIDE,False,scope-extra-REVIEW,بيكالوتاميد,BKLTMD
+سيبروهيبتادين,dci,ar,CYPROHEPTADINE,False,scope-extra-REVIEW,سيبروهيبتادين,SBRBTDN
+ديزوجيستريل,dci,ar,DESOGESTREL,False,scope-extra-REVIEW,ديزوجيستريل,DSKSTRL
+فلوكسيتين,dci,ar,FLUOXETINE,False,scope-extra-REVIEW,فلوكسيتين,FLKSTN
+نيفيديبين,dci,ar,NIFEDIPINE,False,scope-extra-REVIEW,نيفيديبين,NFDBN
+فيلداغليبتين,dci,ar,VILDAGLIPTINE,False,scope-extra-REVIEW,فيلداغليبتين,FLDKLBTN
+فينلافاكسين,dci,ar,VENLAFAXINE,False,scope-extra-REVIEW,فينلافاكسين,FNLFKSN
+تامسولوزين,dci,ar,TAMSULOSINE,False,scope-extra-REVIEW,تامسولوزين,TMSLSN
+سيرترالين,dci,ar,SERTRALINE,False,scope-extra-REVIEW,سيرترالين,SRTRLN
+indomethacine,dci,fr/en,INDOMETACINE,False,scope-extra,indomethacine,NDMTSN
+إندوميتاسين,dci,ar,INDOMETACINE,False,scope-extra-REVIEW,اندوميتاسين,NDMTSN
+هيدروكورتيزون,dci,ar,HYDROCORTISONE,False,scope-extra-REVIEW,هيدروكورتيزون,DRKRTSN
+أناستروزول,dci,ar,ANASTROZOLE,False,scope-extra-REVIEW,اناستروزول,NSTRSL
+أتينولول,dci,ar,ATENOLOL,False,scope-extra-REVIEW,اتينولول,TNL
+ديفيراسيروكس,dci,ar,DEFERASIROX,False,scope-extra-REVIEW,ديفيراسيروكس,DFRSRKS
+سيليكوكسيب,dci,ar,CELECOXIB,False,scope-extra-REVIEW,سيليكوكسيب,SLKSB
+بيكلوتيمول,dci,ar,BICLOTYMOL,False,scope-extra-REVIEW,بيكلوتيمول,BKLTML
+سيفيكسيم,dci,ar,CEFIXIME,False,scope-extra-REVIEW,سيفيكسيم,SFKSM
+تيلميسارتان,dci,ar,TELMISARTAN,False,scope-extra-REVIEW,تيلميسارتان,TLMSRTN
+ميتوكلوبراميد,dci,ar,METOCLOPRAMIDE,False,scope-extra-REVIEW,ميتوكلوبراميد,MTKLBRMD
+سولبيريد,dci,ar,SULPIRIDE,False,scope-extra-REVIEW,سولبيريد,SLBRD
+ثيوكولشيكوزيد,dci,ar,THIOCOLCHICOSIDE,False,scope-extra-REVIEW,ثيوكولشيكوزيد,TKLSKSD
+ثيوفيلين,dci,ar,THEOPHYLLINE,False,scope-extra-REVIEW,ثيوفيلين,TFLN
+فينوفيبرات,dci,ar,FENOFIBRATE,False,scope-extra-REVIEW,فينوفيبرات,FNFBRT
+إينالابريل,dci,ar,ENALAPRIL,False,scope-extra-REVIEW,اينالابريل,NLBRL
+ديهيدروإرغوتامين,dci,ar,DIHYDROERGOTAMINE,False,scope-extra-REVIEW,ديهيدروارغوتامين,DRKTMN
+acide ascorbique,dci,fr/en,ACIDE ASCORBIQUE,False,scope-extra,acide ascorbique,SDSKRBK
+vitamine c,dci,fr/en,ACIDE ASCORBIQUE,False,scope-extra,vitamine c,FTMNK
+ascorbic acid,dci,fr/en,ACIDE ASCORBIQUE,False,scope-extra,ascorbic acid,SKRBKSD
+فيتامين س,dci,ar,ACIDE ASCORBIQUE,False,scope-extra-REVIEW,فيتامين س,FTMNS
+فيتامين c,dci,ar,ACIDE ASCORBIQUE,False,scope-extra-REVIEW,فيتامين c,FTMNK
+حمض الأسكوربيك,dci,ar,ACIDE ASCORBIQUE,False,scope-extra-REVIEW,حمض الاسكوربيك,MDSKRBK

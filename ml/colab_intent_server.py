@@ -1,12 +1,29 @@
-"""Serveur d'intention XLM-R (127.0.0.1 uniquement ; exposé seulement via le proxy à jeton : POST /intent {"text": "..."} -> {"label","confidence","top":[[label,p],...]}).
-Usage : python intent_server.py <dossier best_model> <port> <max_len>"""
+"""Serveur d'intention XLM-R (127.0.0.1 uniquement ; exposé seulement via le proxy à jeton : POST /intent {"text": "..."} -> {"label","confidence","top":[[label,p],...]} ; POST /embed {"texts":[...]} -> {"vectors":[[...]]} pour l'entropie sémantique).
+Usage : python intent_server.py <dossier best_model> <port> <max_len> [hôte=127.0.0.1]
+(sur PC Windows + Docker Desktop : hôte 0.0.0.0 pour que le conteneur backend l'atteigne via host.docker.internal ; pare-feu : réseau privé uniquement)"""
 import http.server, socketserver, json, sys, threading, torch
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
 path, port, max_len = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
+host = sys.argv[4] if len(sys.argv) > 4 else "127.0.0.1"
 dev = "cuda" if torch.cuda.is_available() else "cpu"
 tok = AutoTokenizer.from_pretrained(path)
 m = AutoModelForSequenceClassification.from_pretrained(path, torch_dtype=torch.float32).to(dev).eval()
 lock = threading.Lock()
+EMB = {}                                   # modèle d'embeddings (entropie sémantique), chargé à la demande
+EMB_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+
+
+def embed(texts):
+    if not EMB:
+        from transformers import AutoModel
+        EMB["tok"] = AutoTokenizer.from_pretrained(EMB_NAME); EMB["m"] = AutoModel.from_pretrained(EMB_NAME).to(dev).eval()
+    enc = {k: v.to(dev) for k, v in EMB["tok"](texts, return_tensors="pt", truncation=True, max_length=256, padding=True).items()}
+    with lock, torch.no_grad():
+        h = EMB["m"](**enc).last_hidden_state
+        mask = enc["attention_mask"].unsqueeze(-1).float()
+        v = (h * mask).sum(1) / mask.sum(1).clamp(min=1)           # mean pooling
+        v = torch.nn.functional.normalize(v, dim=-1)
+    return [[round(float(x), 5) for x in r] for r in v.cpu()]
 
 
 class H(http.server.BaseHTTPRequestHandler):
@@ -19,6 +36,14 @@ class H(http.server.BaseHTTPRequestHandler):
         self._send(404, {})
 
     def do_POST(self):
+        if self.path == "/embed":
+            try:
+                n = int(self.headers.get("Content-Length", 0))
+                if n <= 0 or n > 20000: return self._send(413, {"error": "bad size"})
+                texts = [str(t)[:1500] for t in json.loads(self.rfile.read(n))["texts"]][:10]
+                return self._send(200, {"vectors": embed(texts)})
+            except Exception as e:
+                return self._send(400, {"error": type(e).__name__})
         if self.path != "/intent": return self._send(404, {})
         try:
             n = int(self.headers.get("Content-Length", 0))
@@ -39,5 +64,5 @@ class H(http.server.BaseHTTPRequestHandler):
 class S(socketserver.ThreadingMixIn, http.server.HTTPServer): daemon_threads = True
 
 
-print("intent server prêt sur", dev, flush=True)
-S(("127.0.0.1", port), H).serve_forever()
+print("intent server prêt sur", dev, host, port, flush=True)
+S((host, port), H).serve_forever()

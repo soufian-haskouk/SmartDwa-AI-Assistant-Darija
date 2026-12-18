@@ -1,0 +1,12 @@
+politique,vraies_symptoms,rappel,fuite_hors_sujet,fuite
+actuelle (intent OU lexique),800/809,0.989,45/326,0.138
+intent seul,799/809,0.988,43/326,0.132
+intent conf>=0.8 OU lexique,798/809,0.986,43/326,0.132
+intent conf>=0.8 ET lexique,523/809,0.646,0/326,0.0
+intent conf>=0.9 OU lexique,796/809,0.984,43/326,0.132
+intent conf>=0.9 ET lexique,523/809,0.646,0/326,0.0
+intent conf>=0.95 OU lexique,795/809,0.983,40/326,0.123
+intent conf>=0.95 ET lexique,523/809,0.646,0/326,0.0
+intent conf>=0.99 OU lexique,789/809,0.975,34/326,0.104
+intent conf>=0.99 ET lexique,522/809,0.645,0/326,0.0
+lexique seul,524/809,0.648,2/326,0.006

@@ -76,8 +76,40 @@ def generate(question: str) -> str | None:
     except Exception as e:
         log.warning("health generator unavailable: %s", type(e).__name__); return None
 
+def generate_sample(question: str, temperature: float) -> str | None:
+    """une réponse échantillonnée (température > 0) pour l'entropie sémantique ; None si indisponible"""
+    try:
+        hdr = {"Authorization": f"Bearer {config.HEALTH_GEN_TOKEN}"} if config.HEALTH_GEN_TOKEN else {}
+        r = httpx.post(f"{config.OLLAMA_URL}/api/chat", timeout=config.HEALTH_GEN_TIMEOUT, headers=hdr, json={
+            "model": config.HEALTH_GEN_MODEL, "stream": False, "keep_alive": get_keep_alive(),
+            "options": {"temperature": temperature, "top_p": 0.95, "repeat_penalty": 1.1, "num_predict": 120},
+            "messages": [{"role": "user", "content": INSTRUCTION + "\n\n" + question}]})
+        r.raise_for_status()
+        return r.json()["message"]["content"].strip()
+    except Exception as e:
+        log.warning("sample unavailable: %s", type(e).__name__); return None
+
+def gate_open(text: str, intent: str, it_: dict) -> bool:
+    """le générateur a-t-il le droit de répondre ? (politique GEN_GATE ; voir config). Les politiques conf/both ne s'appliquent que si l'intention vient du modèle XLM-R distant."""
+    lex = looks_like_health_question(text)
+    if it_.get("source") != "remote_model" or config.GEN_GATE == "either":
+        return lex or intent == "symptoms_query"
+    sym = intent == "symptoms_query" and it_.get("confidence", 0) >= config.SYMPTOMS_MIN_CONF
+    return (lex and sym) if config.GEN_GATE == "both" else (lex or sym)
+
 def answer_general(question: str) -> dict:
     """renvoie {answer, used, blocked_reason}. Le garde-fou s'applique à CHAQUE réponse générée."""
+    if config.USE_SEMANTIC_ENTROPY:
+        from . import semantic
+        a = semantic.assess(question, vectors_fn=semantic.embed)
+        if a["abstain"]:
+            log.info("abstention (%s, H=%s, groups=%s)", a["reason"], a["entropy"], a["groups"])
+            return dict(answer=semantic.ABSTAIN_TEXT if a["reason"] == "semantic_entropy" else FALLBACK, used=False, blocked_reason=a["reason"], entropy=a["entropy"])
+        raw = a["answer"]
+        why = SR.safety_reason_v2(question, raw)
+        if not why and len(raw) < 30: why = "too_short"
+        if why: return dict(answer=FALLBACK, used=False, blocked_reason=why, entropy=a["entropy"])
+        return dict(answer=raw, used=True, blocked_reason="", entropy=a["entropy"])
     raw = generate(question)
     if not raw: return dict(answer=FALLBACK, used=False, blocked_reason="generator_unavailable")
     why = SR.safety_reason_v2(question, raw)

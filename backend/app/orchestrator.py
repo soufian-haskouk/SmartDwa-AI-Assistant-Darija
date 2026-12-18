@@ -62,9 +62,9 @@ class Orchestrator:
                 return res
             if oos:
                 res.update(route="out_of_scope", answer="هاد الدوا ماشي من الأدوية اللي كنغطي دابا. سول الصيدلي."); return res
-            if config.USE_HEALTH_GENERATOR and (health.looks_like_health_question(text) or intent == "symptoms_query"):     # santé générale : générateur + garde-fou (désactivé par défaut)
+            if config.USE_HEALTH_GENERATOR and health.gate_open(text, intent, it_):     # santé générale : générateur + garde-fou (désactivé par défaut)
                 g = health.answer_general(text)
-                res.update(route="general_health", answer=g["answer"], generator=dict(used=g["used"], blocked_reason=g["blocked_reason"]))
+                res.update(route="general_health", answer=g["answer"], generator=dict(used=g["used"], blocked_reason=g["blocked_reason"], entropy=g.get("entropy")))
                 return res
             if intent in ("out_of_scope", "symptoms_query") and it_["source"] in ("model", "remote_model"):
                 res.update(route="not_a_drug_question", answer="سؤالك ماشي على الأدوية اللي كنغطي (الثمن، التداخلات، موانع الاستعمال). للأسئلة الطبية العامة سول الطبيب أو الصيدلي.")

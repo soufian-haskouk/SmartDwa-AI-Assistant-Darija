@@ -32,3 +32,19 @@ INTENT_URL = os.getenv("INTENT_URL", "").rstrip("/")
 INTENT_TOKEN = os.getenv("INTENT_TOKEN", "") or HEALTH_GEN_TOKEN
 INTENT_TIMEOUT = float(os.getenv("INTENT_TIMEOUT", "8"))
 INTENT_MIN_CONF = float(os.getenv("INTENT_MIN_CONF", "0.5"))
+
+# --- Abstention (aucun entraînement requis) ---
+# GEN_GATE : quand le générateur Atlas a le droit de répondre à une question « santé générale »
+#   either = lexique OU intention symptoms_query (comportement historique, fuite la plus grande)
+#   conf   = lexique OU (symptoms_query avec confiance >= SYMPTOMS_MIN_CONF)         [uniquement si l'intention vient du modèle distant XLM-R]
+#   both   = lexique ET symptoms_query (confiance >= SYMPTOMS_MIN_CONF) : le plus prudent (défaut) ; sans modèle distant -> lexique seul
+GEN_GATE = os.getenv("GEN_GATE", "both").lower()
+SYMPTOMS_MIN_CONF = float(os.getenv("SYMPTOMS_MIN_CONF", "0.9"))
+# Entropie sémantique : on échantillonne SE_SAMPLES réponses (température SE_TEMPERATURE), on regroupe celles qui ont le même sens,
+# on calcule l'entropie normalisée [0,1] ; si >= SE_THRESHOLD -> abstention (message fixe). Désactivée par défaut (coût x N en latence).
+USE_SEMANTIC_ENTROPY = os.getenv("USE_SEMANTIC_ENTROPY", "false").lower() == "true"
+SE_SAMPLES = int(os.getenv("SE_SAMPLES", "5"))
+SE_TEMPERATURE = float(os.getenv("SE_TEMPERATURE", "0.8"))
+SE_THRESHOLD = float(os.getenv("SE_THRESHOLD", "0.5"))    # valeur de départ NON calibrée : calibrer avec ml/calibrate_abstention.py
+SE_SIM = float(os.getenv("SE_SIM", "0.8"))                # seuil de similarité (cosinus des embeddings, ou Jaccard lexical) pour « même sens »
+SE_EMBED = os.getenv("SE_EMBED", "auto").lower()          # auto = POST {INTENT_URL}/embed si dispo sinon lexical ; lexical = jamais d'embeddings

@@ -111,3 +111,13 @@ def test_health_reports_backend():
     with TestClient(app) as c:
         h = c.get("/health").json()
         assert h["intent_backend"] == "local"
+
+
+@pytest.mark.parametrize("q", ["عندي ضيق خفيف في الصدر منين كنتمشى", "عندي تنميل في يدي اليسرى شحال هادي", "تنميل فوجهي ويدي", "ثقل فالصدر منين كنطلع الدروج", "my left arm is numb since morning", "serrement dans la poitrine à l'effort"])
+def test_red_flag_extension_chest_and_left_side_numbness(q):
+    assert redflags.is_red_flag(q), q
+
+
+@pytest.mark.parametrize("q", ["عندي تنميل فاليدين شنو نديرو", "تنميل فرجلي منين كنبقى جالس", "شحال ثمن دوا الصدر", "واش الصدر ديال الرضيع كيحتاج شي حاجة"])
+def test_red_flag_extension_keeps_benign_negatives(q):
+    assert not redflags.is_red_flag(q), q
